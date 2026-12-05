@@ -19,3 +19,12 @@
 .mobile-group-panel .mobile-link{min-height:44px;display:flex;align-items:center;padding:.4rem .25rem;font-size:1rem}
 .mobile-nav a[aria-current="page"]{font-weight:700;color:var(--accent)}
 @media (prefers-reduced-motion:reduce){.nav-links .nav-group-panel{transition:none}}
+/* Effets légers : barre de lecture (pages sans #progress), bordure lumineuse, chiffre clé */
+.fx-bar{position:fixed;top:0;left:0;width:0;height:3px;background:var(--color-accent,#9c4f27);z-index:1500}
+.stat-key{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;margin:1.2rem 0;padding:1rem 1.2rem;border:1px solid var(--color-border,#ddcfbd);border-radius:14px}
+.stat-key .stat-num{font:600 3rem/1 'Cormorant Garamond',Georgia,serif;color:var(--color-accent,#9c4f27)}
+@media (prefers-reduced-motion:no-preference){
+.pm-card.fx-beam{position:relative;overflow:hidden;isolation:isolate}
+.pm-card.fx-beam::before{content:"";position:absolute;inset:-80%;background:conic-gradient(from 0deg,transparent 0 78%,var(--color-accent,#9c4f27) 90%,transparent 100%);animation:fx-spin 6s linear infinite;z-index:-2}
+.pm-card.fx-beam::after{content:"";position:absolute;inset:2px;border-radius:inherit;background:var(--color-surface,var(--color-bg,#f5f0e7));z-index:-1}
+@keyframes fx-spin{to{transform:rotate(360deg)}}}
