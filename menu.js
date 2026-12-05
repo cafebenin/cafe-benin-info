@@ -30,3 +30,21 @@
     }
   });
 })();
+
+(() => {
+  'use strict';
+  const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!document.getElementById('progress') && document.querySelector('main')) {
+    const b = document.createElement('div'); b.className = 'fx-bar'; b.setAttribute('aria-hidden', 'true'); document.body.appendChild(b);
+    const u = () => { const m = document.documentElement.scrollHeight - innerHeight; b.style.width = (m > 0 ? Math.min(100, scrollY / m * 100) : 0) + '%'; };
+    addEventListener('scroll', u, { passive: true }); u();
+  }
+  if (!rm) document.querySelector('a.pm-card[href="benin.html"]')?.classList.add('fx-beam');
+  const n = document.querySelector('.stat-num[data-to]');
+  if (n && !rm && 'IntersectionObserver' in window) {
+    const to = parseFloat(n.dataset.to), dec = +n.dataset.dec || 0, fin = n.textContent;
+    const io = new IntersectionObserver((es, o) => { if (!es[0].isIntersecting) return; o.disconnect(); const t0 = performance.now();
+      (function f(x) { const p = Math.min(1, (x - t0) / 1200); n.textContent = (to * (1 - Math.pow(1 - p, 3))).toFixed(dec).replace('.', ','); if (p < 1) requestAnimationFrame(f); else n.textContent = fin; })(t0); }, { threshold: .6 });
+    io.observe(n);
+  }
+})();
