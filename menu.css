@@ -28,3 +28,21 @@
 .pm-card.fx-beam::before{content:"";position:absolute;inset:-80%;background:conic-gradient(from 0deg,transparent 0 78%,var(--color-accent,#9c4f27) 90%,transparent 100%);animation:fx-spin 6s linear infinite;z-index:-2}
 .pm-card.fx-beam::after{content:"";position:absolute;inset:2px;border-radius:inherit;background:var(--color-surface,var(--color-bg,#f5f0e7));z-index:-1}
 @keyframes fx-spin{to{transform:rotate(360deg)}}}
+
+/* Accueil, lot 4 : parcours, repères, lecture */
+.l4-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.l4-card{position:relative;display:block;padding:1.2rem 1.2rem 1rem;border:1px solid var(--border,#d9cbb7);border-radius:14px;background:var(--surface,#fffdf8);color:inherit;text-decoration:none;overflow:hidden}
+.l4-card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,#24473a,#b9884a)}
+.l4-card h3{margin:.4rem 0 .3rem;font-family:var(--font-display,serif);font-size:1.35rem}
+.l4-card p{margin:0 0 .7rem;color:var(--muted,#5b4a3a)}
+.l4-n{display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:#24473a;color:#fff;font-weight:700;font-size:.9rem}
+.l4-card ol{margin:0;padding:0;list-style:none;display:grid;gap:.35rem;counter-reset:l4}
+.l4-card ol li{counter-increment:l4;display:flex;gap:.6rem;align-items:center}
+.l4-card ol li::before{content:counter(l4);flex:none;width:1.4rem;height:1.4rem;border-radius:50%;border:1px solid #b9884a;font-size:.75rem;display:grid;place-items:center}
+.l4-card ol a{font-weight:600;padding:.25rem 0;min-height:44px;display:inline-flex;align-items:center}
+.l4-link:hover,.l4-card:hover{box-shadow:0 12px 28px rgba(60,35,15,.16)}
+.l4-go{font-weight:700;color:#24473a}
+.l4-stat-row{list-style:none;margin:0 0 .6rem;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;text-align:center}
+.l4-stat-row b{display:block;font:700 clamp(2.4rem,6vw,3.6rem)/1 var(--font-display,serif);color:#24473a}
+.l4-stat-row span{color:var(--muted,#5b4a3a)}
+@media (prefers-reduced-motion:no-preference){.l4-card{transition:transform .2s ease,box-shadow .2s ease}.l4-card:hover{transform:translateY(-3px)}}
