@@ -46,3 +46,10 @@
 .l4-stat-row b{display:block;font:700 clamp(2.4rem,6vw,3.6rem)/1 var(--font-display,serif);color:#24473a}
 .l4-stat-row span{color:var(--muted,#5b4a3a)}
 @media (prefers-reduced-motion:no-preference){.l4-card{transition:transform .2s ease,box-shadow .2s ease}.l4-card:hover{transform:translateY(-3px)}}
+
+/* Pliage mobile des sections longues */
+.sf-wrap{margin:.75rem 0 1.25rem}
+.sf-btn{min-height:44px;padding:.55rem 1rem;border:1px solid var(--color-accent,#8a4b1f);border-radius:10px;background:transparent;color:var(--color-accent,#8a4b1f);font:inherit;font-weight:700;font-size:.9rem;cursor:pointer}
+.sf-btn::after{content:" \25BE"}.sf-btn[aria-expanded="true"]::after{content:" \25B4"}
+[data-sf-body][hidden],[data-tl-body][hidden]{display:none!important}
+@media print{[data-sf-body][hidden],[data-tl-body][hidden]{display:block!important}.sf-wrap{display:none}}
