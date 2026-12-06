@@ -53,3 +53,6 @@
 .sf-btn::after{content:" \25BE"}.sf-btn[aria-expanded="true"]::after{content:" \25B4"}
 [data-sf-body][hidden],[data-tl-body][hidden]{display:none!important}
 @media print{[data-sf-body][hidden],[data-tl-body][hidden]{display:block!important}.sf-wrap{display:none}}
+
+/* Mobile : cartes compactes (plus de hauteur minimale de 230 px qui laissait du vide) */
+@media (max-width:767px){html body .portal-card,html body .tool-card,html body .chapter-card,html body .source-card,html body .info-card{min-height:0;padding:16px;gap:8px}html body .page-grid{gap:12px}}
