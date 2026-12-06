@@ -82,11 +82,12 @@ if(location.hash.length>1)try{openFor(document.getElementById(decodeURIComponent
 /* Listes très longues : les 4 premiers éléments restent visibles, les suivants se déplient. Rien n'est retiré. */
 (()=>{if(!matchMedia('(max-width:767px)').matches)return;
 if(/\/(confidentialite|mentions-legales|rgpd|conditions)(\.html)?\/?$/.test(location.pathname))return;
-const main=document.getElementById('main');if(!main)return;const en=document.documentElement.lang==='en';const KEEP=4;let n=0;const btns=[];
+const main=document.getElementById('main');if(!main)return;const en=document.documentElement.lang==='en';let n=0;const btns=[];
 const vis=e=>e.getBoundingClientRect().height>0;
-const run=()=>{const cands=[...main.querySelectorAll('div,ul,ol,section,dl')].filter(e=>!e.closest('[data-sf-body],[data-tl-body],[hidden],details,nav,header,footer,aside,[role=dialog]')&&!e.dataset.tl&&[...e.children].filter(vis).length>=KEEP+2&&e.getBoundingClientRect().height>1500);
+const KEEP0=4;const run=()=>{const cands=[...main.querySelectorAll('div,ul,ol,section,dl')].filter(e=>!e.closest('[data-sf-body],[data-tl-body],[hidden],details,nav,header,footer,aside,[role=dialog]')&&!e.dataset.tl&&[...e.children].filter(vis).length>=KEEP0+2&&e.getBoundingClientRect().height>1500);
 const deep=cands.filter(e=>!cands.some(o=>o!==e&&e.contains(o)));
-deep.forEach(e=>{e.dataset.tl='1';const kids=[...e.children].filter(k=>k instanceof HTMLElement&&!k.hasAttribute('data-sf-wrap')&&vis(k));const rest=kids.slice(KEEP);if(rest.length<2)return;n++;const id='tl'+n;
+const arts=[...main.querySelectorAll('article')].filter(e=>!e.dataset.tl&&!e.closest('[data-sf-body],[data-tl-body],[hidden],details')&&e.getBoundingClientRect().height>1000&&[...e.children].filter(vis).length>=5);
+[...deep.filter(e=>!arts.includes(e)),...arts].forEach(e=>{const KEEP=arts.includes(e)?3:4;e.dataset.tl='1';const kids=[...e.children].filter(k=>k instanceof HTMLElement&&!k.hasAttribute('data-sf-wrap')&&vis(k));const rest=kids.slice(KEEP);if(rest.length<2)return;n++;const id='tl'+n;
 rest.forEach(k=>{k.setAttribute('data-tl-body',id);k.hidden=true});
 const w=document.createElement('div');w.setAttribute('data-sf-wrap','1');w.className='sf-wrap';const b=document.createElement('button');b.type='button';b.className='sf-btn';b.setAttribute('aria-expanded','false');
 const hh=rest.map(k=>k.querySelector('h2,h3,h4')).find(Boolean);const ht=hh?hh.textContent.replace(/\s+/g,' ').trim().slice(0,38):'';
