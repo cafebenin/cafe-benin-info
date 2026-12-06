@@ -48,3 +48,7 @@
     io.observe(n);
   }
 })();
+
+/* Accueil lot 4 : compteurs des repères (final affiché sans JS, coupé si animations réduites) */
+(()=>{const els=document.querySelectorAll('.l4-count');if(!els.length||matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const to=+e.target.dataset.to,t0=performance.now();const f=(t)=>{const k=Math.min(1,(t-t0)/900);e.target.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})},{threshold:.4});els.forEach(e=>io.observe(e))})();
