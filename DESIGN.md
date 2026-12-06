@@ -175,3 +175,13 @@ Cartes crème à rayon 18px, padding 24px, titre en Cormorant Garamond. Jamais d
 
 - **Do :** crème, espresso, vert forêt, doré ; Cormorant Garamond pour les titres ; rayons 18px ; icônes dessinées chaleureuses.
 - **Don't :** bleu/violet corporate, néons, ombres dures, texte en capitales espacées, plus de deux polices.
+
+## Accueil en 8 blocs (6 décembre 2026)
+1. Héros. 2. Explorer par chapitre. 3. Six façons d'entrer. 4. **Trois parcours de lecture** (A, B, C, liens vers les pages existantes). 5. **L'atlas en repères** (10 chapitres, 310 termes, 6 portes, compteurs animés ; ce sont des repères de contenu, pas des statistiques de visite). 6. **Comment lire cette encyclopédie** (sources, manques dits, limites visibles). 7. Aller plus loin. 8. CaféBot local.
+- Cartes : rayon 14 px, bande or et vert en haut, pastille numérotée verte (#24473a), survol relevé.
+- Aucun chiffre inventé ; aucun contenu commercial ; pas de prénom, ville, photo ni adresse.
+
+## Accessibilité (règles)
+- Cibles tactiles d'au moins 44 px, focus visible, contraste AA.
+- `prefers-reduced-motion` coupe compteurs et survols animés ; les valeurs finales sont dans le HTML (lisibles sans JavaScript).
+- Chaque section de la page d'accueil a un titre h2 relié par `aria-labelledby`.
