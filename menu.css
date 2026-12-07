@@ -68,3 +68,6 @@
 #lang-suggest span{flex:1 1 12rem;font-size:.92rem}
 #lang-suggest button{font:inherit;font-weight:600;font-size:.88rem;border:1px solid var(--border,#d9cbb7);border-radius:999px;background:var(--surface-2,#efe6d8);color:var(--text,#221912);padding:.45rem .9rem;min-height:40px;cursor:pointer}
 #lang-suggest button:first-of-type{background:var(--accent,#8a4228);color:var(--on-accent,#fff);border-color:transparent}
+
+/* Sources : la liste des références ne doit jamais rester invisible en attendant l’animation d’apparition */
+.credits-grid .cb-reveal,.credits-grid .source-card{opacity:1!important;filter:none!important;transform:none!important}
