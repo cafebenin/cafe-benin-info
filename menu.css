@@ -56,3 +56,5 @@
 
 /* Mobile : cartes compactes (plus de hauteur minimale de 230 px qui laissait du vide) */
 @media (max-width:767px){html body .portal-card,html body .tool-card,html body .chapter-card,html body .source-card,html body .info-card{min-height:0;padding:16px;gap:8px}html body .page-grid{gap:12px}}
+
+[data-theme="dark"] .l4-go,[data-theme="dark"] .l4-stat-row b{color:#e0a06a}
