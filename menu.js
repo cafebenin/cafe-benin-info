@@ -112,3 +112,6 @@ const L=o=>en?(o?'Hide footer links':'Show footer links'):(o?'Masquer les liens 
 b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')!=='true';rest.forEach(k=>{k.hidden=!o});b.setAttribute('aria-expanded',String(o));b.textContent=L(o)});
 w.appendChild(b);kids[0].insertAdjacentElement('afterend',w);addEventListener('beforeprint',()=>rest.forEach(k=>{k.hidden=false}))};
 setTimeout(run,1200)})();
+
+/* Langues (fr, en, fon, yoruba) : voir lang.js */
+(()=>{const s=document.createElement('script');s.src='lang.js';document.head.appendChild(s)})();
