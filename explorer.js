@@ -2,6 +2,7 @@
   'use strict';
   const key = 'cb-reading-progress-v1';
   const cards = [...document.querySelectorAll('[data-chapter]')];
+  const numbered = cards.filter(c => !c.hasAttribute('data-section'));
   let read = [];
   try { const saved = JSON.parse(localStorage.getItem(key) || '[]'); if (Array.isArray(saved)) read = saved.filter(x => typeof x === 'string'); } catch {}
   const progress = document.getElementById('chapter-progress');
@@ -17,8 +18,9 @@
       button.textContent = done ? 'Marquer comme à lire' : 'Marquer comme lu';
       status.textContent = done ? 'Lu' : 'À découvrir';
     });
-    progress.value = read.length;
-    label.textContent = read.length + ' sur ' + cards.length + ' chapitres';
+    const done = numbered.filter(c => read.includes(c.dataset.chapter)).length;
+    progress.value = done;
+    label.textContent = done + ' sur ' + numbered.length + ' chapitres';
   };
   cards.forEach(card => card.querySelector('.chapter-read').addEventListener('click', () => {
     const id = card.dataset.chapter;
