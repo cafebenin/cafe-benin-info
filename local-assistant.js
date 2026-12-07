@@ -110,11 +110,18 @@
   }
 
   // Meilleur passage de la page pour les mots de la question ; null si aucun mot ne s'y trouve.
+  function pagePreferred(href, prefer) {
+    if (typeof window === 'undefined' || !window.SITE_CONTENT) return null;
+    const page = window.SITE_CONTENT.find(p => p.url === href);
+    return page ? (page.p.find(p => prefer.test(p.h)) || null) : null;
+  }
+
   function pagePassage(href, focused) {
     if (typeof window === 'undefined' || !window.SITE_CONTENT || focused.length === 0) return null;
     const page = window.SITE_CONTENT.find(p => p.url === href);
     if (!page) return null;
     let best = null;
+    const guidePage = href.startsWith('creer-un-cafe-');
     for (const p of page.p) {
       const withHeading = normalize(`${p.h} ${p.t}`);
       const textOnly = normalize(p.t);
@@ -123,8 +130,9 @@
         const re = new RegExp(`\\b${escapeRegExp(stem(qt))}`);
         if (re.test(textOnly)) score += 2;
         else if (re.test(withHeading)) score += 1;
+        if (guidePage && re.test(normalize(p.h))) score += 3;
       }
-      if (score > 0 && (!best || score > best.score)) best = { p, score };
+      if (score > 0 && (!best || score > best.score || (guidePage && score === best.score && p.t.length < best.p.t.length))) best = { p, score };
     }
     return best ? best.p : null;
   }
@@ -208,12 +216,12 @@
     return null;
   }
 
-  function pageResult(href, title, description, focused = []) {
+  function pageResult(href, title, description, focused = [], prefer = null) {
     if (contentState === 'loading') {
       // Index encore en transit : état d'attente, la réponse sera réévaluée à son arrivée.
       return { reply: 'Je consulte le texte des pages du site pour citer le passage exact…', links: [{ href, label: title }], source: 'local', pending: true };
     }
-    const passage = pagePassage(href, focused);
+    const passage = (prefer && pagePreferred(href, prefer)) || pagePassage(href, focused);
     if (passage) {
       const where = passage.h ? ` — ${passage.h}` : '';
       return {
@@ -304,7 +312,7 @@
     if (microGuide && focusedForPages.length > 0) return pageResult('creer-un-cafe-micro-budget.html', 'Stand à petit budget : café chaud avec 100 000 ou 50 000 FCFA', 'Démarrer un stand de café chaud à Cotonou avec 100 000 ou 50 000 FCFA : équipement, stock, emplacement, autorisations, ventes par jour, seuil de rentabilité, plan de 30 jours.', focusedForPages);
     // Guide « Aménager un café » : plan, prises, lumière, meubles et fréquentation passent avant le guide général.
     const amenagementGuide = /\b(prise|prises|electricite|eclairage|lumiere|lux|kva|chaise|chaises|mobilier|tabouret|tabourets|amenager|amenagement|agencement|passants|frequentation)\b/.test(query) && !/\b(origine|variete|espece|botanique|torrefaction)\b/.test(query);
-    if (amenagementGuide && focusedForPages.length > 0) return pageResult('creer-un-cafe-amenagement.html', 'Aménager un café : plan, prises, lumière, clients, meubles', 'Plan d’un café de 36 m² et d’un comptoir de 12 m², prises et circuits électriques, lumière, clients par semaine, prêts, chaises et meubles à Cotonou, à faire et à ne pas faire.', focusedForPages);
+    if (amenagementGuide && focusedForPages.length > 0) return pageResult('creer-un-cafe-amenagement.html', 'Aménager un café : plan, prises, lumière, clients, meubles', 'Plan d’un café de 36 m² et d’un comptoir de 12 m², prises et circuits électriques, lumière, clients par semaine, prêts, chaises et meubles à Cotonou, à faire et à ne pas faire.', focusedForPages, /combien/.test(query) && /\bprises?\b/.test(query) ? /^B6\./ : (/\b(ou|acheter|trouver)\b/.test(query) && /\b(chaise|chaises|meuble|meubles|mobilier|table|tables)\b/.test(query) ? /^G2\./ : null));
     const cotonouGuide = /\b(usure|rentabilite|microfinance)\b/.test(query) || /\b(creer|ouvrir|lancer)\b.*\bcafe\b.*\bcotonou\b/.test(query) || (/\bcotonou\b/.test(query) && /\b(financement|loyer|demarches|budget|investissement|seuil)\b/.test(query));
     if (cotonouGuide && focusedForPages.length > 0) return pageResult('creer-un-cafe-cotonou.html', 'Ouvrir un café à Cotonou au moindre coût', 'Guide chiffré et sourcé : quartier, plan touristique, matériel, coût d’une tasse, financements, démarches et calendrier pour ouvrir un petit café à Cotonou avec peu d’argent.', focusedForPages);
     const fromDictionary = dictionaryAnswer(query);
