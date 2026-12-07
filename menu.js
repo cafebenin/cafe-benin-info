@@ -115,3 +115,6 @@ setTimeout(run,1200)})();
 
 /* Langues (fr, en, fon, yoruba) : voir lang.js */
 (()=>{const s=document.createElement('script');s.src='lang.js';document.head.appendChild(s)})();
+
+/* Guides pratiques : navigation "Aller à" par besoin (guide-nav.js) */
+(()=>{if(!document.querySelector("section.cv-sec"))return;const s=document.createElement("script");s.src="guide-nav.js";document.head.appendChild(s)})();
