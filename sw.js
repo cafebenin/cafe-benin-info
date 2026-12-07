@@ -1,7 +1,7 @@
 'use strict';
 
-const SHELL_CACHE = 'cafe-benin-shell-v86';
-const RUNTIME_CACHE = 'cafe-benin-runtime-v86';
+const SHELL_CACHE = 'cafe-benin-shell-v87';
+const RUNTIME_CACHE = 'cafe-benin-runtime-v87';
 const MAX_RUNTIME_ENTRIES = 140;
 const scopeUrl = new URL(self.registration.scope);
 const shellFiles = [
