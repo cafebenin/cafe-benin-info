@@ -59,6 +59,7 @@
     ['chapitre-sensoriel.html', 'Dégustation et sensoriel', 'Goûter, c’est apprendre à nommer. La SCA a publié des normes de dégustation qui séparent la description objective de l’appréciation personnelle.'],
     ['chapitre-torrefaction.html', 'Torréfaction', 'La torréfaction transforme un grain vert en café aromatique. Elle suit des étapes thermiques repérables, dont les craquements.', ['torréfaction','torréfier','grain','vert','rôti']],
     ['explorer.html', 'Explorer les chapitres', 'Parcours en dix chapitres, de la plante à la tasse, avec progression conservée sur l’appareil.', ['explorer','carte','parcourir']],
+    ['creer-un-cafe-cotonou.html', 'Ouvrir un café à Cotonou au moindre coût', 'Guide chiffré et sourcé : quartier, plan touristique, matériel, coût d’une tasse, financements, démarches et calendrier pour ouvrir un petit café à Cotonou avec peu d’argent.', ['cotonou','ouvrir','créer','lancer','café','usure','seuil','rentabilité','microfinance','financement','démarches','loyer','budget','investissement']],
     ['benin.html', 'Dossier Bénin', 'Dossier documentaire sur le café au Bénin, ses sources, ses limites et les pistes de recherche.', ['bénin','ouèssè','dassa','kétou','paysan']],
     ['observatoire.html', 'Observatoire du café', 'Observatoire Café Bénin : données mondiales, série béninoise à confirmer, unités, frise historique, graphiques interactifs et méthode de vérification.', ['données','chiffres','statistiques','prix','production','observatoire']],
     ['recettes.html', 'Recettes du café', 'Huit recettes documentées et sourcées : tiramisu, café touba du Sénégal, cà phê sữa đá vietnamien, cold brew et dalgona, avec dosages, étapes et pièges.', ['recette','tiramisu','touba','vietnamien','cold brew','dalgona','dessert','cuisine']],
@@ -295,6 +296,9 @@
       const tokens = query.split(' ').filter(token => token.length >= 3 && !DICT_STOPWORDS.has(token) && !questionWords.has(token));
       return tokens.length > 1 ? tokens.filter(token => token !== 'cafe' && token !== 'coffee') : tokens;
     })();
+    // Guide « Ouvrir un café à Cotonou » : ses questions chiffrées passent avant le thème Bénin général.
+    const cotonouGuide = /\b(usure|rentabilite|microfinance)\b/.test(query) || /\b(creer|ouvrir|lancer)\b.*\bcafe\b.*\bcotonou\b/.test(query) || (/\bcotonou\b/.test(query) && /\b(financement|loyer|demarches|budget|investissement|seuil)\b/.test(query));
+    if (cotonouGuide && focusedForPages.length > 0) return pageResult('creer-un-cafe-cotonou.html', 'Ouvrir un café à Cotonou au moindre coût', 'Guide chiffré et sourcé : quartier, plan touristique, matériel, coût d’une tasse, financements, démarches et calendrier pour ouvrir un petit café à Cotonou avec peu d’argent.', focusedForPages);
     const fromDictionary = dictionaryAnswer(query);
     // Une fiche exacte prime toujours sur une réponse générale.
     if (fromDictionary && fromDictionary.kind === 'full') return formatEntry(fromDictionary.best, fromDictionary.related);
