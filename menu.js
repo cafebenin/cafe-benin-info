@@ -57,15 +57,16 @@ const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(!e.isIntersecting)ret
    Rien n'est retiré : le contenu reste dans la page (attribut hidden), un lien #ancre ou l'impression le rouvre. Sans JS, tout reste visible. */
 (()=>{if(!matchMedia('(max-width:767px)').matches)return;
 if(/\/(confidentialite|mentions-legales|rgpd|conditions)(\.html)?\/?$/.test(location.pathname))return;
-const main=document.getElementById('main');if(!main)return;
+const main=(document.getElementById('main')||document.getElementById('accueil'));if(!main)return;
 const secs=[...main.querySelectorAll(':scope > section')];if(secs.length<4)return;
 const en=document.documentElement.lang==='en';const T=en?['Show this section','Hide this section']:['Afficher cette section','Masquer cette section'];
 let n=0;const groups=[];
-secs.forEach((s,i)=>{if(i<2)return;const c=s.querySelector(':scope > .container')||s;const h=c.querySelector('h2');if(!h)return;
+const KS=main.getBoundingClientRect().height>6500?1:2;
+secs.forEach((s,i)=>{if(i<KS)return;const c=s.querySelector(':scope > .container')||s;const h=c.querySelector('h2');if(!h)return;
 let head=h;while(head.parentElement&&head.parentElement!==c)head=head.parentElement;
 let keepTo=head;const nx=head.nextElementSibling;if(nx&&nx.tagName==='P')keepTo=nx;
 const body=[];for(let e=keepTo.nextElementSibling;e;e=e.nextElementSibling)if(!e.hasAttribute('data-sf-wrap'))body.push(e);
-if(!body.length||body.reduce((a,e)=>a+e.getBoundingClientRect().height,0)<500)return;
+if(!body.length||body.reduce((a,e)=>a+e.getBoundingClientRect().height,0)<500){if(s.getBoundingClientRect().height<800||c.children.length<2)return;keepTo=c.children[0];body.length=0;for(let e=keepTo.nextElementSibling;e;e=e.nextElementSibling)if(!e.hasAttribute('data-sf-wrap'))body.push(e);if(!body.length)return}
 n++;const id='sf'+n;body.forEach(e=>{e.setAttribute('data-sf-body',id);e.hidden=true});
 const w=document.createElement('p');w.setAttribute('data-sf-wrap','1');w.className='sf-wrap';
 const b=document.createElement('button');b.type='button';b.className='sf-btn';b.setAttribute('aria-expanded','false');b.textContent=T[0];
@@ -82,12 +83,12 @@ if(location.hash.length>1)try{openFor(document.getElementById(decodeURIComponent
 /* Listes très longues : les 4 premiers éléments restent visibles, les suivants se déplient. Rien n'est retiré. */
 (()=>{if(!matchMedia('(max-width:767px)').matches)return;
 if(/\/(confidentialite|mentions-legales|rgpd|conditions)(\.html)?\/?$/.test(location.pathname))return;
-const main=document.getElementById('main');if(!main)return;const en=document.documentElement.lang==='en';let n=0;const btns=[];
+const main=(document.getElementById('main')||document.getElementById('accueil'));if(!main)return;const en=document.documentElement.lang==='en';let n=0;const btns=[];
 const vis=e=>e.getBoundingClientRect().height>0;
-const KEEP0=4;const run=()=>{const cands=[...main.querySelectorAll('div,ul,ol,section,dl')].filter(e=>!e.closest('[data-sf-body],[data-tl-body],[hidden],details,nav,header,footer,aside,[role=dialog]')&&!e.dataset.tl&&[...e.children].filter(vis).length>=KEEP0+2&&e.getBoundingClientRect().height>1500);
+const KEEP0=4;const run=()=>{const cands=[...main.querySelectorAll('div,ul,ol,section,dl')].filter(e=>!e.closest('[data-sf-body],[data-tl-body],[hidden],details,nav,header,footer,aside,[role=dialog]')&&!e.dataset.tl&&(([...e.children].filter(vis).length>=KEEP0+2&&e.getBoundingClientRect().height>1500)||([...e.children].filter(vis).length>=5&&e.getBoundingClientRect().height>1200&&e.getBoundingClientRect().height/e.children.length>200)));
 const deep=cands.filter(e=>!cands.some(o=>o!==e&&e.contains(o)));
 const arts=[...main.querySelectorAll('article')].filter(e=>!e.dataset.tl&&!e.closest('[data-sf-body],[data-tl-body],[hidden],details')&&e.getBoundingClientRect().height>1000&&[...e.children].filter(vis).length>=5);
-[...deep.filter(e=>!arts.includes(e)),...arts].forEach(e=>{const KEEP=arts.includes(e)?3:4;e.dataset.tl='1';const kids=[...e.children].filter(k=>k instanceof HTMLElement&&!k.hasAttribute('data-sf-wrap')&&vis(k));const rest=kids.slice(KEEP);if(rest.length<2)return;n++;const id='tl'+n;
+[...deep.filter(e=>!arts.includes(e)),...arts].forEach(e=>{const KEEP=arts.includes(e)?3:([...e.children].filter(vis).length>=6?4:3);e.dataset.tl='1';const kids=[...e.children].filter(k=>k instanceof HTMLElement&&!k.hasAttribute('data-sf-wrap')&&vis(k));const rest=kids.slice(KEEP);if(rest.length<2)return;n++;const id='tl'+n;
 rest.forEach(k=>{k.setAttribute('data-tl-body',id);k.hidden=true});
 const w=document.createElement('div');w.setAttribute('data-sf-wrap','1');w.className='sf-wrap';const b=document.createElement('button');b.type='button';b.className='sf-btn';b.setAttribute('aria-expanded','false');
 const hh=rest.map(k=>k.querySelector('h2,h3,h4')).find(Boolean);const ht=hh?hh.textContent.replace(/\s+/g,' ').trim().slice(0,38):'';
@@ -101,3 +102,13 @@ document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.clos
 addEventListener('beforeprint',()=>main.querySelectorAll('[data-tl-body]').forEach(e=>{e.hidden=false}));
 const go=()=>{run()};setTimeout(go,900);setTimeout(go,2500);
 })();
+
+/* Pied de page : replié sur téléphone derrière un bouton (liens conservés dans la page). */
+(()=>{if(!matchMedia('(max-width:767px)').matches)return;const f=document.querySelector('footer');if(!f)return;
+const run=()=>{if(f.dataset.sf)return;const c=f.querySelector(':scope > .container')||f;const kids=[...c.children].filter(k=>k.getBoundingClientRect().height>0);if(kids.length<2||f.getBoundingClientRect().height<700)return;f.dataset.sf='1';
+const en=document.documentElement.lang==='en';const rest=kids.slice(1);rest.forEach(k=>{k.setAttribute('data-sf-body','foot');k.hidden=true});
+const w=document.createElement('p');w.setAttribute('data-sf-wrap','1');w.className='sf-wrap';const b=document.createElement('button');b.type='button';b.className='sf-btn';b.setAttribute('aria-expanded','false');
+const L=o=>en?(o?'Hide footer links':'Show footer links'):(o?'Masquer les liens du pied de page':'Afficher les liens du pied de page');b.textContent=L(false);
+b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')!=='true';rest.forEach(k=>{k.hidden=!o});b.setAttribute('aria-expanded',String(o));b.textContent=L(o)});
+w.appendChild(b);kids[0].insertAdjacentElement('afterend',w);addEventListener('beforeprint',()=>rest.forEach(k=>{k.hidden=false}))};
+setTimeout(run,1200)})();
