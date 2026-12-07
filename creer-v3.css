@@ -1,0 +1,39 @@
+/* Café Bénin : série "Ouvrir un café", design v3 (bandeaux, En bref, chiffres clés, cartes de fiabilité) */
+:root{--cv-brown:#4a2e1b;--cv-gold:#b8862b;--cv-cream:#f6efe2;--cv-ink:#2b2118;--cv-ok:#2f7a4f;--cv-est:#8a5a14;--cv-hyp:#a9531f;--cv-calc:#4b5563;--cv-src:#2b5d94}
+[data-theme=dark]{--cv-cream:#2a221b;--cv-ink:#f1e8d8;--cv-brown:#5a3a22}
+.cv-sec{padding-top:1.4rem}
+.cv-band{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem .9rem;background:var(--cv-brown);color:#fffaf2;border-radius:14px;padding:.85rem 1.1rem;margin:0 0 .8rem;border-bottom:4px solid var(--cv-gold)}
+.cv-band h2{margin:0;color:#fffaf2;font-size:clamp(1.25rem,4.6vw,1.8rem);line-height:1.2}
+.cv-letter{flex:none;display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:10px;background:var(--cv-gold);color:var(--cv-brown);font:700 1.5rem/1 var(--font-display,serif)}
+.cv-part{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.cv-t{flex:1;min-width:0}.cv-band h2::before,.cv-band h2 svg{display:none!important}
+.cv-icons{flex-basis:100%;display:flex;justify-content:space-around;align-items:center;background:rgba(255,250,242,.12);border-radius:10px;padding:.5rem}
+.cv-ic{width:clamp(2.4rem,11vw,3.2rem);height:clamp(2.4rem,11vw,3.2rem);color:#e8c77a}
+.cv-ic svg{width:100%;height:100%}
+.cv-enbref .container{background:var(--cv-cream);border-left:5px solid var(--cv-gold);border-radius:14px;padding:1.1rem 1.2rem}
+.cv-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.6rem;margin:1rem 0}
+.cv-kpis div{background:#fffaf2;border:1px solid #e3d5ba;border-radius:12px;padding:.7rem .6rem;text-align:center}
+[data-theme=dark] .cv-kpis div{background:#1f1913;border-color:#4a3b2c}
+.cv-kpis b{display:block;font:700 1.55rem/1.15 var(--font-display,serif);color:var(--cv-gold)}
+.cv-kpis span{display:block;font-size:.82rem;line-height:1.3;color:var(--cv-ink);opacity:.85;margin-top:.15rem}
+details.cv-card{border:1px solid #e3d5ba;border-left:6px solid var(--c,#999);border-radius:12px;background:#fffdf8;margin:.7rem 0;overflow:hidden}
+[data-theme=dark] details.cv-card{background:#211a14;border-color:#4a3b2c;border-left-color:var(--c,#999)}
+details.cv-card summary{padding:.75rem .9rem;font-weight:700;cursor:pointer;line-height:1.3}
+details.cv-card summary::after{display:block;margin-top:.3rem;font-size:.68rem;letter-spacing:.08em;font-weight:700;color:var(--c)}
+details.cv-card .acc-body{padding:0 .9rem .8rem}
+details[data-s=ok]{--c:var(--cv-ok)}details[data-s=ok] summary::after{content:"● VÉRIFIÉ EN LIGNE"}
+details[data-s=est]{--c:var(--cv-est)}details[data-s=est] summary::after{content:"● ESTIMATION À VÉRIFIER"}
+details[data-s=hyp]{--c:var(--cv-hyp)}details[data-s=hyp] summary::after{content:"● HYPOTHÈSE"}
+details[data-s=calc]{--c:var(--cv-calc)}details[data-s=calc] summary::after{content:"● CALCUL"}
+details[data-s=src]{--c:var(--cv-src)}details[data-s=src] summary::after{content:"● SOURCE À ADAPTER"}
+.cv-sec .arch-fig{background:#fff;border:1px solid #e3d5ba;border-radius:14px;padding:.6rem;margin:1rem 0}
+.cv-sec .arch-fig img{max-width:100%;height:auto;border-radius:8px}
+.cv-sec table.tbl{width:100%;border-collapse:collapse;font-size:.92rem}
+.cv-sec table.tbl thead th{background:var(--cv-brown);color:#fffaf2;text-align:left}
+.cv-sec table.tbl tbody tr:nth-child(even){background:rgba(184,134,43,.08)}
+.cv-sec table.tbl th,.cv-sec table.tbl td{padding:.45rem .5rem;border:1px solid #e3d5ba;vertical-align:top}
+@media(max-width:640px){.cv-sec table.tbl{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.cv-band{padding:.7rem .8rem}}
+@media print{.cv-icons{display:none}}
+
+[data-theme=dark] .cv-letter{color:#1f1913}
+[data-theme=dark] .arch-fig{background:transparent}
