@@ -83,7 +83,7 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
-    renderFacts(); renderCharts(); renderTimeline(); renderEvidence(); setupFilters(); setupConverter(); setupDataTable();
+    [renderFacts, renderCharts, renderTimeline, renderEvidence, setupFilters, setupConverter, setupDataTable].forEach(fn => { try { fn(); } catch (error) { /* section absente de cette page */ } });
     const stamp = $('#observatory-updated'); if (stamp) stamp.textContent = data.updated;
   });
 })();
