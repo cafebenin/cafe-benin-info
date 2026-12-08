@@ -71,3 +71,7 @@
 
 /* Sources : la liste des références ne doit jamais rester invisible en attendant l’animation d’apparition */
 .credits-grid .cb-reveal,.credits-grid .source-card{opacity:1!important;filter:none!important;transform:none!important}
+
+/* en-tete collant (en flux) : pas de marge haute prevue pour un en-tete fixe */
+html.nav-sticky main.page-shell{padding-top:36px}
+@media(min-width:721px){html.nav-sticky main.page-shell{padding-top:48px}}
