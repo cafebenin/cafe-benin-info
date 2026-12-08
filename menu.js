@@ -118,3 +118,6 @@ setTimeout(run,1200)})();
 
 /* Guides pratiques : navigation "Aller à" par besoin (guide-nav.js) */
 (()=>{if(!document.querySelector("section.cv-sec"))return;const s=document.createElement("script");s.src="guide-nav.js";document.head.appendChild(s)})();
+
+/* Espace vide sous un en-tete collant : le page-shell compte un en-tete fixe */
+(()=>{const h=document.querySelector("header.nav,.nav");if(h&&getComputedStyle(h).position==="sticky")document.documentElement.classList.add("nav-sticky")})();
