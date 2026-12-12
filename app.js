@@ -9,6 +9,36 @@
     set(key, value) { try { localStorage.setItem(key, value); } catch { /* Stockage local non disponible. */ } }
   };
 
+  const loadedScripts = new Map();
+  const loadScript = src => {
+    if (!loadedScripts.has(src)) {
+      loadedScripts.set(src, new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.src = src;
+        script.onload = () => resolve();
+        script.onerror = () => reject(new Error(`Chargement impossible : ${src}`));
+        document.head.append(script);
+      }));
+    }
+    return loadedScripts.get(src);
+  };
+  // Le dictionnaire (173 Ko) et l'assistant local ne sont chargés qu'à la première utilisation.
+  const ensureDictionary = () => {
+    if (window.cafeBeninDictionary || document.documentElement.dataset.cbDictLoading === 'true') return;
+    document.documentElement.dataset.cbDictLoading = 'true';
+    loadScript('dictionary-v4.js').catch(() => { delete document.documentElement.dataset.cbDictLoading; });
+  };
+
+  // Lien d'évitement : déplacer le focus clavier sur la cible (Chrome ne le fait pas seul).
+  $$('.skip-link[href^="#"]').forEach(link => {
+    link.addEventListener('click', () => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (!target) return;
+      if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+      target.focus({ preventScroll: true });
+    });
+  });
+
   function setCanonical() {
     const canonical = $('link[rel="canonical"]');
     const pageUrl = canonical?.href || location.href.split('#')[0];
@@ -35,7 +65,7 @@
       const themeMeta = $('meta[name="theme-color"]');
       if (themeMeta) themeMeta.content = theme === 'dark' ? '#15110e' : '#f5f0e7';
       toggle.setAttribute('aria-pressed', String(theme === 'dark'));
-      toggle.setAttribute('aria-label', theme === 'dark' ? 'Activer le mode clair' : 'Activer le mode sombre');
+      toggle.setAttribute('aria-label', 'Mode sombre');
       const label = $('.theme-toggle-label', toggle);
       if (label) label.textContent = theme === 'dark' ? 'Clair' : 'Sombre';
       if (persist) safeStore.set('cb-theme', theme);
@@ -265,6 +295,12 @@
         note.textContent = 'Recherche ajustée : ' + corrections.map(c => `« ${c.from} » → « ${c.to} »`).join(', ') + '.';
         resultBox.append(note);
       }
+      if (!window.cafeBeninDictionary && document.documentElement.dataset.cbDictLoading === 'true') {
+        const loadingNote = document.createElement('p');
+        loadingNote.className = 'search-empty';
+        loadingNote.textContent = 'Chargement du dictionnaire…';
+        resultBox.append(loadingNote);
+      }
       if (!ranked.length) {
         const empty = document.createElement('p');
         empty.className = 'search-empty';
@@ -282,6 +318,7 @@
     };
     const open = () => {
       opener = document.activeElement;
+      ensureDictionary();
       modal.classList.add('open');
       modal.setAttribute('aria-hidden', 'false');
       document.body.classList.add('menu-open');
@@ -327,12 +364,11 @@
   function setupBot() {
     const form = $('#bot-form');
     const log = $('#bot-log');
-    const assistant = window.cafeBeninLocal;
     if (!form || !log) return;
     const append = (role, message, links = []) => {
       const bubble = document.createElement('div');
       bubble.className = `chat ${role}`;
-      const meta = document.createElement('small'); meta.textContent = role === 'user' ? 'Vous' : 'CaféBot local';
+      const meta = document.createElement('small'); meta.textContent = role === 'user' ? 'Vous' : 'Assistant documentaire';
       const text = document.createElement('p'); text.textContent = message;
       bubble.append(meta, text);
       if (links.length) {
@@ -344,7 +380,9 @@
       log.scrollTop = log.scrollHeight;
       return bubble;
     };
-    if (assistant && !form.dataset.ready) {
+    const initAssistantUi = () => {
+      const assistant = window.cafeBeninLocal;
+      if (!assistant || form.dataset.ready) return;
       form.dataset.ready = 'true';
       const note = document.createElement('p'); note.className = 'local-assistant-note'; note.textContent = 'Assistant de recherche local : réponses documentaires immédiates, sans compte ni clé API.';
       const suggestions = document.createElement('div'); suggestions.className = 'bot-suggestions';
@@ -354,36 +392,51 @@
         suggestions.append(button);
       });
       form.before(note, suggestions);
+    };
+    if (!form.dataset.bound) {
+      form.dataset.bound = 'true';
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        const input = $('#bot-input');
+        const question = input.value.trim();
+        if (!question || question.length > 4000) return;
+        input.value = '';
+        append('user', question);
+        const assistant = window.cafeBeninLocal;
+        if (!assistant) return append('assistant', 'La recherche locale est indisponible. Actualisez la page puis réessayez.');
+        const response = assistant.answer(question);
+        if (response && response.pending && assistant.whenReady) {
+          // Index de contenu encore en transit : bulle d'attente, puis réponse définitive à son arrivée.
+          const bubble = append('assistant', response.reply, response.links || []);
+          assistant.whenReady().then(() => {
+            const settled = assistant.answer(question);
+            const text = bubble.querySelector('p');
+            if (text) text.textContent = settled.reply;
+            const oldLinks = bubble.querySelector('.chat-links');
+            if (oldLinks) oldLinks.remove();
+            if (settled.links && settled.links.length) {
+              const related = document.createElement('p'); related.className = 'chat-links';
+              settled.links.forEach(link => { const anchor = document.createElement('a'); anchor.href = link.href; anchor.textContent = link.label; related.append(anchor); });
+              bubble.append(related);
+            }
+            log.scrollTop = log.scrollHeight;
+          });
+          return;
+        }
+        append('assistant', response.reply, response.links || []);
+      });
     }
-    form.addEventListener('submit', event => {
-      event.preventDefault();
-      const input = $('#bot-input');
-      const question = input.value.trim();
-      if (!question || question.length > 4000) return;
-      input.value = '';
-      append('user', question);
-      if (!assistant) return append('assistant', 'La recherche locale est indisponible. Actualisez la page puis réessayez.');
-      const response = assistant.answer(question);
-      if (response && response.pending && assistant.whenReady) {
-        // Index de contenu encore en transit : bulle d'attente, puis réponse définitive à son arrivée.
-        const bubble = append('assistant', response.reply, response.links || []);
-        assistant.whenReady().then(() => {
-          const settled = assistant.answer(question);
-          const text = bubble.querySelector('p');
-          if (text) text.textContent = settled.reply;
-          const oldLinks = bubble.querySelector('.chat-links');
-          if (oldLinks) oldLinks.remove();
-          if (settled.links && settled.links.length) {
-            const related = document.createElement('p'); related.className = 'chat-links';
-            settled.links.forEach(link => { const anchor = document.createElement('a'); anchor.href = link.href; anchor.textContent = link.label; related.append(anchor); });
-            bubble.append(related);
-          }
-          log.scrollTop = log.scrollHeight;
-        });
-        return;
-      }
-      append('assistant', response.reply, response.links || []);
-    });
+    if (window.cafeBeninLocal) { initAssistantUi(); return; }
+    // Chargement différé : l'assistant local et le relais de contact ne partent qu'à l'ouverture du panneau.
+    const panel = form.closest('details');
+    const loadAssistant = () => {
+      if (document.documentElement.dataset.cbBotLoading === 'true') return;
+      document.documentElement.dataset.cbBotLoading = 'true';
+      loadScript('local-assistant.js').then(initAssistantUi).catch(() => {});
+      loadScript('ask-cafe.js?v=local-only-109').catch(() => {});
+    };
+    if (panel) panel.addEventListener('toggle', () => { if (panel.open) loadAssistant(); });
+    else loadAssistant();
   }
 
   function setupRecommendation() {
@@ -395,7 +448,10 @@
       const mood = $('#mood').value.trim();
       const preferences = $('#prefs').value.split(',').map(value => value.trim()).filter(Boolean);
       if (!mood || mood.length > 200) return;
-      output.textContent = window.cafeBeninLocal?.recommend(mood, preferences) || 'Le conseil local est indisponible. Actualisez la page puis réessayez.';
+      const run = () => { output.textContent = window.cafeBeninLocal?.recommend(mood, preferences) || 'Le conseil local est indisponible. Actualisez la page puis réessayez.'; };
+      if (window.cafeBeninLocal) { run(); return; }
+      output.textContent = 'Chargement du conseil local…';
+      loadScript('local-assistant.js').then(run).catch(() => { output.textContent = 'Le conseil local est indisponible. Actualisez la page puis réessayez.'; });
     });
   }
 
@@ -582,7 +638,8 @@
     const top = document.createElement('button');
     top.type = 'button'; top.className = 'back-to-top'; top.textContent = '↑';
     top.setAttribute('aria-label', 'Retour en haut de page');
-    document.body.append(top);
+    const footer = $('.footer');
+    if (footer) footer.after(top); else document.body.append(top);
     const onScroll = () => top.classList.toggle('show', window.scrollY > window.innerHeight * 1.5);
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
@@ -633,7 +690,7 @@
   else init();
 })();
 
-;(function(){var s=document.createElement("script");s.src="dessins.js?v=1";s.defer=true;document.head.appendChild(s)})();
+;(function(){var s=document.createElement("script");s.src="dessins.js?v=2";s.defer=true;document.head.appendChild(s)})();
 ;(function(){function m(){var f=document.querySelector("footer");if(f&&!document.getElementById("footer-contact")){var d=document.createElement("div");d.className="container contact-row";d.id="footer-contact";d.innerHTML='<p class="contact-title">Contact</p><p class="contact-links"><a class="contact-mail" data-u="kevingiscard93" data-d="outlook.com" href="sources.html#contact">kevingiscard93 [arobase] outlook.com</a><a href="https://www.instagram.com/kevin48life/" target="_blank" rel="noopener noreferrer">Instagram @kevin48life</a><a href="https://www.tiktok.com/@cafedubenin" target="_blank" rel="noopener noreferrer">TikTok @cafedubenin</a><a href="sources.html#contact">Page Contact</a></p>';var r=f.querySelector(".support-row");if(r)f.insertBefore(d,r);else f.appendChild(d)}var c=document.getElementById("contribuer");if(c&&!document.getElementById("contact")){var t=document.createElement("section");t.id="contact";t.className="page-section";t.innerHTML='<h2>Contact</h2><p>Pour une question, une correction ou une proposition de partenariat, écrivez à l’équipe Café Bénin. Réponse selon disponibilité, sans délai garanti.</p><ul class="contact-list"><li>E-mail : <a class="contact-mail" data-u="kevingiscard93" data-d="outlook.com" href="#contact">kevingiscard93 [arobase] outlook.com</a></li><li>Instagram : <a href="https://www.instagram.com/kevin48life/" target="_blank" rel="noopener noreferrer">@kevin48life</a></li><li>TikTok : <a href="https://www.tiktok.com/@cafedubenin" target="_blank" rel="noopener noreferrer">@cafedubenin</a></li></ul><p class="small-note">Aucune donnée personnelle n’est collectée par ce bloc : ce sont de simples liens.</p>';c.parentNode.insertBefore(t,c);if(location.hash==="#contact")t.scrollIntoView()}document.querySelectorAll("a.contact-mail[data-u]").forEach(function(a){var e=a.dataset.u+"@"+a.dataset.d;a.href="mailto:"+e;a.textContent=e})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",m,{once:true});else m()})();
 
 /* ouvre le bloc des références quand on suit un renvoi (#ref-...) */
@@ -795,7 +852,7 @@ if (document.readyState === "loading") document.addEventListener("DOMContentLoad
     const rgpd = document.querySelector('.footer a[href="rgpd.html"]');
     if (rgpd && !document.querySelector('.footer a[href="registre-donnees.html"]')) {
       let after = rgpd;
-      for (const [h, t] of L) { const a = document.createElement('a'); a.href = h; a.textContent = t; after.after(a); after = a; }
+      for (const [h, t] of L) { const a = document.createElement('a'); a.href = h; a.textContent = t; const sep = document.createElement('span'); sep.setAttribute('aria-hidden', 'true'); sep.textContent = ' · '; after.after(sep, a); after = a; }
     }
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();

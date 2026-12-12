@@ -49,7 +49,7 @@
 
 /* Pliage mobile des sections longues */
 .sf-wrap{margin:.75rem 0 1.25rem}
-.sf-btn{min-height:44px;padding:.55rem 1rem;border:1px solid var(--color-accent,#8a4b1f);border-radius:10px;background:transparent;color:var(--color-accent,#8a4b1f);font:inherit;font-weight:700;font-size:.9rem;cursor:pointer}
+.sf-btn{min-height:44px;padding:.55rem 1rem;border:1px solid var(--color-accent,#8a4b1f);border-radius:10px;background:var(--surface,#fffdf8);color:var(--color-accent,#8a4b1f);font:inherit;font-weight:700;font-size:.9rem;cursor:pointer}
 .sf-btn::after{content:" \25BE"}.sf-btn[aria-expanded="true"]::after{content:" \25B4"}
 [data-sf-body][hidden],[data-tl-body][hidden]{display:none!important}
 @media print{[data-sf-body][hidden],[data-tl-body][hidden]{display:block!important}.sf-wrap{display:none}}
@@ -114,3 +114,112 @@ html.nav-sticky main.page-shell{padding-top:36px}
 :root[data-theme="dark"] .nav-group-panel,:root[data-theme="dark"] .mobile-group>div{background:#1d1713!important;border-color:#3a2e25!important}
 :root[data-theme="dark"] .nav-group-panel a{color:#f6eee2!important}
 :root[data-theme="dark"] .nav-group-panel a:hover,:root[data-theme="dark"] .nav-group-panel a:focus-visible{background:#2a1f17!important;color:#f0c58f!important}
+
+:root{--motion-surface-focus:#855326;--motion-surface-tint:#85532625;--motion-surface-tint-strong:#85532662}
+/* Lot 1 : retour immédiat aux gestes. Pas de JavaScript, de boucle ni de changement métier. */
+:root{--motion-surface-ease:cubic-bezier(.2,.72,.24,1);--motion-surface-fast:150ms}
+:where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :where(a[href],button,summary,[role="button"],[role="tab"],input,select,textarea):focus-visible{
+  outline:2px solid var(--motion-surface-focus);outline-offset:3px
+}
+:where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :where(input:not([type="hidden"]),select,textarea):focus-visible{
+  box-shadow:0 0 0 4px var(--motion-surface-tint)
+}
+:where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :where(button,summary,[role="button"],[role="tab"]):not(:disabled):not([aria-disabled="true"]):active{
+  box-shadow:inset 0 0 0 2px var(--motion-surface-tint-strong)
+}
+:where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :where(a[href]):active{text-decoration:underline;text-underline-offset:.25em}
+:where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :where(input[type="checkbox"],input[type="radio"],progress){accent-color:var(--motion-surface-focus)}
+@media (hover:hover){
+  :where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :where(a[href]):hover{text-decoration-thickness:max(.085em,1px);text-underline-offset:.19em}
+  :where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :where(button,summary,[role="button"],[role="tab"]):not(:disabled):not([aria-disabled="true"]):hover{
+    box-shadow:0 0 0 1px var(--motion-surface-tint-strong),0 2px 6px var(--motion-surface-tint)
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  :where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :where(button,summary,[role="button"],[role="tab"],input,select,textarea){
+    transition:box-shadow var(--motion-surface-fast) var(--motion-surface-ease),scale var(--motion-surface-fast) var(--motion-surface-ease),background-color var(--motion-surface-fast) var(--motion-surface-ease),border-color var(--motion-surface-fast) var(--motion-surface-ease)
+  }
+  :where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :where(button,summary,[role="button"],[role="tab"]):not(:disabled):not([aria-disabled="true"]):active{scale:.985}
+  :where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :where(a[href]):active{text-underline-offset:.25em}
+}
+@media(prefers-reduced-motion:reduce){
+  :where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :where(button,summary,[role="button"],[role="tab"],input,select,textarea){transition:none}
+}
+@media print{*{scale:none!important}}
+/* Repères persistants : pas de mouvement pour signaler les états utiles. */
+:where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) :is(summary,button,[role="tab"],[role="option"],[role="switch"]):is([aria-expanded="true"],[aria-pressed="true"],[aria-selected="true"]){box-shadow:inset 0 -2px var(--motion-surface-tint-strong)}
+:where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) details[open]>summary{box-shadow:inset 3px 0 var(--motion-surface-tint-strong)}
+:where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) [aria-current="page"]{text-decoration-line:underline;text-underline-offset:.24em;text-decoration-color:var(--motion-surface-tint-strong)}
+:where(header,main,footer,dialog,[role="dialog"]) :is([role="option"][aria-selected="true"],.search-result.active,.search-result:focus-visible){box-shadow:inset 3px 0 var(--motion-surface-tint-strong);background-color:var(--motion-surface-tint)}
+:where(main,[role="dialog"]) :is([role="status"],[role="alert"]):not(:empty){border-inline-start:2px solid var(--motion-surface-focus);padding-inline-start:.55em}
+:where(main,[role="dialog"]) :is(input,select,textarea)[aria-invalid="true"]{outline:2px solid #a62f35;outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){
+  @keyframes motion-surface-panel{from{translate:0 5px}to{translate:none}}
+  @keyframes motion-surface-mark{from{opacity:.35;scale:.72 1}to{opacity:1;scale:1}}
+  :where(main,header,footer) details[open]>:not(summary):first-of-type{animation:motion-surface-panel 195ms var(--motion-surface-ease) both}
+  :where(main,header) :is(.sf-btn,[data-state="open"][aria-expanded="true"],button[aria-expanded="true"]){text-decoration:underline;text-underline-offset:.22em}
+  :where(main,header,footer) :is([class*="rounded"],.btn,a[class*="card"],a[class*="tile"])[href]:not([aria-disabled="true"]):active{scale:.985}
+  #search-results>.search-result:first-child,.search-modal[aria-hidden="false"] .search-panel,.mobile-nav.open>.mobile-group:first-of-type,.nav-group[open]>.nav-group-panel,.mobile-group[open]>.mobile-group-panel,#cn-mobile-nav{animation:motion-surface-panel 210ms var(--motion-surface-ease) both}
+  :where(main,[role="dialog"]) :is([role="status"],[role="alert"]):not(:empty){animation:motion-surface-panel 170ms var(--motion-surface-ease) both}
+}
+@media(prefers-reduced-motion:reduce){
+  :where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu),:where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) *, :where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) *::before,:where(header,main,footer,dialog,[role="dialog"],.mobile-nav,.cb-mobile-menu) *::after{animation-duration:.01ms!important;animation-delay:0ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}
+}
+/* Remplace les anciens décors automatiques par un seul passage. */
+.hero::before,.hero-media img,.cb-steam,.cb-bean,.cb-pulse,.pm-card.fx-beam::before{animation-iteration-count:1!important}
+html[data-theme="dark"]{--motion-surface-focus:#edbc8a;--motion-surface-tint:#edbc8a27;--motion-surface-tint-strong:#edbc8a89}
+
+/* Contient le débordement de l’illustration pendant son seul passage. */
+.hero:has(.hero-img){overflow-x:clip}
+/* Les textes ne disparaissent pas pendant le mouvement : seules les surfaces bougent. */
+:where(main) :is(label:has(>input:checked),[role="listbox"] [aria-selected="true"],.kl-tstep[data-done="1"],.obs-filter[aria-pressed="true"]){box-shadow:inset 3px 0 var(--motion-surface-tint-strong)}
+:where(main) :is(a[download],a[href$=".pdf"]):is(:hover,:focus-visible){text-decoration-line:underline;text-underline-offset:.24em;text-decoration-thickness:.12em}
+:where(main) :is(svg g[tabindex],summary):focus-visible{outline:2px solid var(--motion-surface-focus);outline-offset:3px}
+:where(main) svg g[tabindex]:is(:hover,:focus-visible) rect{stroke:currentColor;stroke-width:2}
+:where(main) :is([role="tabpanel"],.obs-card,.obs-event,.kl-tstep,.vocab-group,.tf-why,.atlas-feature):focus-within{border-color:var(--motion-surface-focus)}
+@media(prefers-reduced-motion:no-preference){
+  @keyframes motion-surface-return{from{box-shadow:inset 4px 0 var(--motion-surface-tint-strong),0 0 0 3px var(--motion-surface-tint)}to{box-shadow:none}}
+  @keyframes motion-surface-chart{from{scale:1 .87}to{scale:1}}
+  @keyframes motion-surface-step{from{translate:0 4px}to{translate:none}}
+  :where(main) :is(.obs-chart,.obs-chart-wrap,#global-chart,#benin-chart) svg rect.bar{transform-box:fill-box;transform-origin:center bottom;animation:motion-surface-chart 430ms var(--motion-surface-ease) both}
+  :where(main) :is(.obs-event,.vocab-group,.sf-btn[aria-expanded="true"]){animation:motion-surface-step 170ms var(--motion-surface-ease) both}
+  :where(main) :is([role="tabpanel"]:not([hidden]),.tf-summary,[data-motion-step],.kl-tstep[data-done="1"]>button svg){animation:motion-surface-step 200ms var(--motion-surface-ease) both}
+  :where(main) :is([role="progressbar"]>div,progress,.obs-card,.obs-filter,.kl-tstep){transition:width 220ms var(--motion-surface-ease),background-color 170ms var(--motion-surface-ease),border-color 170ms var(--motion-surface-ease)}
+  :where(main,dialog,[role="dialog"]) [data-motion-feedback="true"]{animation:motion-surface-return 330ms var(--motion-surface-ease) both}
+}
+@media(prefers-reduced-motion:no-preference){
+  @keyframes motion-surface-figure{from{background-color:var(--motion-surface-tint)}to{background-color:transparent}}
+  .motion-surface-figure{animation:motion-surface-figure 440ms var(--motion-surface-ease) both}
+  .dict-detail[aria-hidden="false"] .dict-detail-panel,.mobile-nav.open>:first-child{animation:motion-surface-panel 190ms var(--motion-surface-ease) both}
+  main :is(.chapter-card,.atlas-feature,.obs-card) :is(figure,.chapter-media){overflow:clip}
+  main :is(a.chapter-card,.atlas-feature:has(a)) :is(figure,.chapter-media) img{transition:scale 230ms var(--motion-surface-ease)}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  main :is(a.chapter-card,.atlas-feature:has(a)):is(:hover,:focus-within) :is(figure,.chapter-media) img{scale:1.025}
+}
+/* Le tracé des anecdotes s'arrête après un passage ; le bouton relance à la demande. */
+.anec .flow{animation-iteration-count:1!important}
+/* Les menus gardent leurs commandes visibles, même avec les polices de secours. */
+@media(min-width:1024px) and (max-width:1390px){
+  #site-nav .nav-inner .nav-links{column-gap:clamp(.35rem,1vw,.85rem);font-size:clamp(.78rem,1.2vw,.9rem)}
+  #site-nav .nav-inner .nav-actions{gap:clamp(.25rem,.55vw,.5rem);flex-shrink:0}
+  #site-nav .nav-inner .nav-links>details>summary{font-size:inherit}
+  #site-nav .nav-inner .nav-actions .search-trigger{padding-inline:.56rem}
+}
+@media(min-width:1024px) and (max-width:1390px){
+  #site-nav .nav-inner .nav-links:has(>a[hreflang])>details>summary{white-space:normal}
+  #site-nav .nav-inner .nav-links{min-width:0;justify-content:flex-start}
+  #site-nav .nav-inner .nav-actions .search-trigger>span{display:none}
+}
+
+/* La suggestion de langue est secondaire et ne flotte jamais au-dessus de la lecture. */
+#lang-suggest{position:static;inset:auto;z-index:auto;margin:16px auto;max-width:min(calc(100% - 32px),64rem)}
+#accueil :is(a,button,input,select,summary):focus-visible{scroll-margin-block:100px 20px}
+@media(max-width:480px){#accueil>.hero .hero-text{padding-block-start:38px}#accueil>.hero h1{font-size:clamp(2.3rem,10vw,2.6rem)}#accueil>.hero .lead{font-size:1rem;line-height:1.5}}
+
+#cookie-banner{position:relative;inset:auto;z-index:auto;width:min(calc(100% - 32px),64rem);margin:16px auto;box-shadow:none}.cookie-actions button{white-space:normal}#cookie-banner :focus-visible{scroll-margin-block:100px 20px}
+
+#accueil .cb-card-title{display:block;font-size:inherit;line-height:1.2;margin:0 0 .35em}.pm-card .cb-card-title{font-size:1.45rem!important}.tiles .tile .cb-card-title{font-size:1.15rem!important}:root[data-theme="dark"] #accueil .cb-card-title{color:#f6eee2}
+
+/* Sur mobile le retour en haut reste disponible sans couvrir les liens du pied de page. */
+@media(max-width:720px){.footer + .back-to-top{position:static;inset:auto;transform:none;display:grid;place-items:center;opacity:1;visibility:visible;pointer-events:auto;margin:16px 16px 16px auto}}

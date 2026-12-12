@@ -11,3 +11,6 @@
 :root[data-theme="dark"] .cookie-banner p{color:#d9ccbc}
 :root[data-theme="dark"] .cookie-banner a{color:#e0a06a}
 :root[data-theme="dark"] .cookie-actions button#cookies-essential{color:#1b130e}
+
+/* Bandeau dans le flux : il ne couvre jamais le contenu ni le focus. */
+.cookie-banner{position:relative;inset:auto;z-index:auto;width:min(calc(100% - 32px),64rem);margin:16px auto;box-shadow:none}.cookie-actions button{white-space:normal}.cookie-banner :focus-visible{scroll-margin-block:90px 16px}
