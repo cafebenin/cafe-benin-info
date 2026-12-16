@@ -66,6 +66,11 @@
       "name": "Dictionnaire",
       "short_name": "Dictionnaire",
       "url": "dictionnaire.html"
+    },
+    {
+      "name": "Parcours 7 jours",
+      "short_name": "7 jours",
+      "url": "parcours-7-jours.html"
     }
   ]
 }
