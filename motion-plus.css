@@ -1,0 +1,13 @@
+/* Café Bénin — couche motion additive (GSAP + three.js, auto-hébergés).
+   Décoratif uniquement : aucun contenu ne dépend de cette couche.
+   prefers-reduced-motion et l'interrupteur DA coupent tout. */
+.cb-3d{margin-top:14px}
+.cb-3d [hidden]{display:none!important}
+.cb-3d-btn{cursor:pointer}
+.cb-3d-stage{margin-top:12px;max-width:420px;border-radius:18px;overflow:hidden;background:rgba(20,12,6,.55);border:1px solid rgba(255,235,200,.35)}
+.cb-3d-stage canvas{display:block;width:100%;height:260px}
+.cb-3d-cap{margin:0;padding:10px 14px;font-size:.85rem;color:#f3e7d3;background:rgba(20,12,6,.72)}
+.cb-3d-cap button{float:right;cursor:pointer;background:none;border:1px solid currentColor;border-radius:999px;color:inherit;padding:2px 10px;font:inherit}
+@media (prefers-reduced-motion: reduce){
+  .cb-3d-stage canvas{animation:none!important;transition:none!important}
+}
