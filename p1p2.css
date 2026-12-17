@@ -1,0 +1,23 @@
+/* P1/P2 2026-12-16 — parcours, carnet terrain, série vidéo, partage. DA existante, aucune bibliothèque. */
+.p1p2-grid{display:grid;gap:1rem;margin:1.25rem 0}
+@media(min-width:760px){.p1p2-grid{grid-template-columns:1fr 1fr}}
+.p1p2-card{background:var(--color-surface,#fffcf6);border:1px solid var(--color-border,#ddcfbd);border-radius:14px;padding:1rem 1.1rem}
+.p1p2-card h2,.p1p2-card h3{margin-top:.2rem}
+.p1p2-day{border:1px solid var(--color-border,#ddcfbd);border-radius:14px;padding:1rem 1.1rem;margin:1rem 0;background:var(--color-surface,#fffcf6)}
+.p1p2-day[done]{border-color:var(--color-focus,#315c4b)}
+.p1p2-progress{height:1rem;border:1px solid var(--color-border-strong,#bda98e);border-radius:999px;overflow:hidden;background:var(--color-surface-muted,#eee4d6)}
+.p1p2-progress-bar{height:100%;width:0;background:var(--color-focus,#315c4b);transition:width .35s ease}
+.p1p2-quiz{border:1px dashed var(--color-border-strong,#bda98e);border-radius:12px;padding:.8rem 1rem;margin:.8rem 0}
+.p1p2-quiz label{display:block;padding:.35rem .2rem;cursor:pointer}
+.p1p2-feedback{font-weight:600}
+.p1p2-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.p1p2-btn{cursor:pointer;border:1px solid var(--color-border-strong,#bda98e);background:var(--color-surface,#fffcf6);color:var(--color-text,#231a14);border-radius:999px;padding:.55rem 1rem;font:inherit}
+.p1p2-btn:hover{border-color:var(--color-accent,#9c4f27)}
+.p1p2-btn:focus-visible,.p1p2-quiz input:focus-visible,.p1p2-done input:focus-visible{outline:3px solid var(--color-focus,#315c4b);outline-offset:2px}
+.p1p2-done{display:flex;gap:.5rem;align-items:center;font-weight:600;cursor:pointer;padding:.4rem 0}
+.p1p2-template{white-space:pre-wrap;background:var(--color-surface-muted,#eee4d6);border-radius:12px;padding:1rem;overflow-x:auto}
+.p1p2-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.p1p2-table th,.p1p2-table td{border:1px solid var(--color-border,#ddcfbd);padding:.55rem .7rem;text-align:left;vertical-align:top}
+.p1p2-share{border-top:1px solid var(--color-border,#ddcfbd);margin-top:2rem;padding-top:1rem}
+@media(prefers-reduced-motion:reduce){.p1p2-progress-bar{transition:none}}
+@media print{.p1p2-actions,.p1p2-share{display:none}}
