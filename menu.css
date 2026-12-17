@@ -223,3 +223,12 @@ html[data-theme="dark"]{--motion-surface-focus:#edbc8a;--motion-surface-tint:#ed
 
 /* Sur mobile le retour en haut reste disponible sans couvrir les liens du pied de page. */
 @media(max-width:720px){.footer + .back-to-top{position:static;inset:auto;transform:none;display:grid;place-items:center;opacity:1;visibility:visible;pointer-events:auto;margin:16px 16px 16px auto}}
+
+/* P0 2026-12-16 — premier écran mobile : aucun bandeau ne couvre le contenu ni le focus.
+   Consentement et suggestion de langue restent dans le flux, après le contenu ;
+   le bouton préférences aussi. Le H1 et le CTA restent visibles sans rien fermer. */
+@media(max-width:720px){
+  #cookie-banner,#lang-suggest{position:static!important;inset:auto!important;z-index:auto!important;width:auto;max-width:calc(100% - 24px);margin:12px auto;box-shadow:none}
+  .cookie-preferences{position:static!important;inset:auto!important;margin:12px auto}
+  #cookie-banner :focus-visible,#lang-suggest :focus-visible{scroll-margin-block:96px 16px}
+}
