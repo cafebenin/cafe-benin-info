@@ -117,7 +117,15 @@
       if (!matches.length) { const empty = document.createElement('p'); empty.className = 'search-empty'; empty.textContent = 'Aucun résultat. Essayez « Arabica », « mouture » ou « fermentation ». '; results.append(empty); return; }
       matches.forEach(item => { const a = document.createElement('a'); a.className = 'search-result'; a.href = item.href; const small = document.createElement('small'); small.textContent = item.type; const title = document.createElement('b'); title.textContent = item.title; const description = document.createElement('span'); description.textContent = item.description; a.append(small, title, description); a.addEventListener('click', close); results.append(a); });
     };
-    const open = () => { modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false'); document.body.classList.add('menu-open'); draw(); input.focus(); input.select(); };
+    const ensureDictionary = () => {
+      if (window.cafeBeninDictionary || document.documentElement.dataset.cbDictLoading === 'true') return;
+      document.documentElement.dataset.cbDictLoading = 'true';
+      const script = document.createElement('script');
+      script.src = 'dictionary-v4.js';
+      script.onerror = () => { delete document.documentElement.dataset.cbDictLoading; };
+      document.head.append(script);
+    };
+    const open = () => { ensureDictionary(); modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false'); document.body.classList.add('menu-open'); draw(); input.focus(); input.select(); };
     trigger.onclick = open; closeButton.onclick = close; document.addEventListener('cafeb:dictionary-ready', draw); modal.addEventListener('click', event => { if (event.target === modal) close(); }); input.addEventListener('input', () => window.setTimeout(draw, 120)); document.addEventListener('keydown', event => { if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); open(); } if (event.key === 'Escape' && modal.classList.contains('open')) close(); });
     document.documentElement.dataset.cbSearchReady = 'true';
   };

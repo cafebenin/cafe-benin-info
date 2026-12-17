@@ -1,14 +1,14 @@
 'use strict';
 
-const SHELL_CACHE = 'cafe-benin-shell-v103';
-const RUNTIME_CACHE = 'cafe-benin-runtime-v102';
+const SHELL_CACHE = 'cafe-benin-shell-v116';
+const RUNTIME_CACHE = 'cafe-benin-runtime-v116';
 const MAX_RUNTIME_ENTRIES = 140;
 const scopeUrl = new URL(self.registration.scope);
 const shellFiles = [
   './', './index.html', './site.webmanifest', './favicon.svg', './404.html',
   './styles.css', './v4.css', './motion.css', './theme.css', './polish.css',
-  './portal.css', './atlas.css', './fonts.css', './fonts/dm-sans-latin.woff2', './fonts/dm-sans-latin-ext.woff2', './fonts/cormorant-garamond-latin.woff2', './fonts/cormorant-garamond-latin-ext.woff2', './app.js', './dictionary-v4.js', './local-assistant.js',
-  './experience.css', './premium.css', './print.css', './print-support.js', './content-index.js', './english-tools.js', './lang.js', './guide-nav.js', './cookie-consent.js', './cookie-consent.css', './search-fallback.js', './redesign.js', './redesign.css', './menu.css', './menu.js', './explorer.js', './map.js', './tools.js', './sitemap.xml'
+  './portal.css', './atlas.css', './fonts.css', './fonts/dm-sans-latin.woff2', './fonts/dm-sans-latin-ext.woff2', './fonts/cormorant-garamond-latin.woff2', './fonts/cormorant-garamond-latin-ext.woff2', './app.js', './dictionary-v4.js', './local-assistant.js', './ask-cafe.js', './ask-cafe.js?v=local-only-109',
+  './experience.css', './premium.css', './print.css', './print-support.js', './content-index.js', './english-tools.js', './lang.js', './guide-nav.js', './cookie-consent.js', './cookie-consent.css', './search-fallback.js', './redesign.js', './redesign.css', './menu.css', './menu.js', './explorer.js', './map.js', './tools.js', './sitemap.xml', './da-traversee.css', './da-traversee.js', './compagnons-du-cafe.html', './parcours-7-jours.html', './parcours-7-jours-en.html', './carnet-terrain-benin.html', './serie-video-compagnons.html', './p1p2.css', './p1p2.js'
 ];
 
 function isInsideScope(url) {
@@ -72,6 +72,8 @@ self.addEventListener('install', event => {
     } catch {
       // Le cache applicatif essentiel reste disponible sans sitemap.
     }
+    // Cette mise à jour de confidentialité remplace l’ancien cache dès qu’elle est prête.
+    await self.skipWaiting();
   })());
 });
 
@@ -141,9 +143,15 @@ async function staleWhileRevalidate(request) {
 
 self.addEventListener('fetch', event => {
   const request = event.request;
-  if (request.method !== 'GET' || request.url.startsWith('chrome-extension:')) return;
   const url = new URL(request.url);
   if (!isInsideScope(url)) return;
+
+  // Protège aussi un onglet qui exécute encore l’ancien assistant.
+  if (url.pathname === new URL('api/ai', scopeUrl).pathname) {
+    event.respondWith(new Response('{"error":"disabled"}', { status: 410, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } }));
+    return;
+  }
+  if (request.method !== 'GET') return;
 
   if (request.mode === 'navigate' || /\/(?:cookie-consent|stats[^/]*)\.js$/i.test(url.pathname)) {
     event.respondWith(networkFirst(request));

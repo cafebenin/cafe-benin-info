@@ -57,23 +57,15 @@
     }));
 
     const counters = $$('.atlas-count[data-target]');
+    counters.forEach(counter => { counter.textContent = `${counter.dataset.target}${counter.dataset.suffix || ''}`; });
     if ('IntersectionObserver' in window && !reduced()) {
       const observer = new IntersectionObserver(entries => entries.forEach(entry => {
         if (!entry.isIntersecting) return;
-        const element = entry.target;
-        const target = Number(element.dataset.target);
-        const suffix = element.dataset.suffix || '';
-        const start = performance.now();
-        const tick = now => {
-          const ratio = Math.min(1, (now - start) / 900);
-          element.textContent = `${Math.round(target * (1 - Math.pow(1 - ratio, 3)))}${suffix}`;
-          if (ratio < 1) requestAnimationFrame(tick);
-        };
-        requestAnimationFrame(tick);
-        observer.unobserve(element);
-      }), { threshold: .5 });
+        observer.unobserve(entry.target);
+        entry.target.classList.add('motion-surface-figure');
+      }), {threshold:.5});
       counters.forEach(counter => observer.observe(counter));
-    } else counters.forEach(counter => { counter.textContent = `${counter.dataset.target}${counter.dataset.suffix || ''}`; });
+    }
 
     $$('.atlas-feature-visual img, .atlas-gallery img').forEach(image => image.addEventListener('error', () => {
       image.closest('figure')?.classList.add('image-unavailable');

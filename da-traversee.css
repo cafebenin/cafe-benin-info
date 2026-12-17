@@ -1,0 +1,156 @@
+/* Café Bénin — Direction artistique « La Traversée du grain » (2026-12-12)
+   Couche additive et réversible : elle habille l'existant, ne remplace aucun
+   fichier historique. Palette : papier de coton, sable, encre café, latérite,
+   cerise Robusta, ocre, feuille, nuit de torréfaction. */
+:root{
+  --da-papier:#FBF6EC; --da-sable:#F3E7D3; --da-sable2:#EADFC6; --da-encre:#1D120B;
+  --da-encre2:#4A3826; --da-laterite:#9C3A17; --da-laterite-fonce:#7E2C10;
+  --da-cerise:#B3232A; --da-ocre:#C97B1E; --da-feuille:#2F5D3A; --da-nuit:#17100C;
+  --da-ligne:#E0CFA9; --da-carte:#FFFDF7;
+  --da-ombre:0 18px 44px rgba(29,18,11,.13); --da-rayon:20px;
+  --da-serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --da-sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --da-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+:root[data-theme="dark"]{
+  --da-papier:#17100C; --da-sable:#241811; --da-sable2:#2E1F14; --da-encre:#F3E7D3;
+  --da-encre2:#D8C4A3; --da-laterite:#E08A5A; --da-laterite-fonce:#E08A5A;
+  --da-ocre:#E3A44A; --da-feuille:#8FC49A; --da-ligne:#463322; --da-carte:#20150E;
+  --da-ombre:0 18px 44px rgba(0,0,0,.45);
+}
+.da-section{padding:64px 0;font-family:var(--da-sans)}
+.da-etiquette{font-family:var(--da-mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--da-laterite);font-weight:700;margin:0}
+.da-titre{font-family:var(--da-serif);font-size:clamp(30px,4.6vw,46px);line-height:1.05;font-weight:700;margin:12px 0 14px;color:var(--da-encre)}
+.da-titre em{color:var(--da-laterite);font-style:italic}
+.da-intro{color:var(--da-encre2);font-size:18px;max-width:44em;margin:0 0 30px}
+.da-tete{max-width:760px}
+/* Sillon signature */
+.da-sillon{position:absolute;right:-30px;top:0;height:100%;width:220px;opacity:.5;pointer-events:none}
+.da-sillon path{stroke:var(--da-ocre);stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:1200;stroke-dashoffset:1200;animation:da-dessiner 2.6s ease .2s forwards}
+@keyframes da-dessiner{to{stroke-dashoffset:0}}
+.hero{position:relative;overflow:hidden}
+.hero .hero-meta strong{font-family:var(--da-mono)}
+/* Aujourd'hui dans l'atlas */
+.da-aujourdhui{background:var(--da-nuit);color:#F3E7D3;border-radius:28px;padding:34px;display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:30px;position:relative;overflow:hidden}
+.da-aujourdhui .da-etiquette{color:var(--da-ocre)}
+.da-aujourdhui h2{font-family:var(--da-serif);color:#F3E7D3;font-size:clamp(28px,3.6vw,40px);line-height:1.08;margin:10px 0 0}
+.da-aujourdhui p{color:#D8C4A3;margin:12px 0 0}
+.da-aujourdhui .da-bloc{border-left:1.5px solid rgba(243,231,211,.25);padding-left:24px}
+.da-aujourdhui .da-bloc h3{font-family:var(--da-serif);font-size:23px;margin:8px 0 6px;color:#F3E7D3}
+.da-aujourdhui a{color:var(--da-ocre)}
+/* Carte du Bénin */
+.da-carte-zone{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center;background:var(--da-sable);border-radius:28px;padding:40px}
+.da-carte-svg{width:100%;max-width:380px;margin:0 auto;display:block}
+.da-carte-svg .da-pays{fill:var(--da-carte);stroke:var(--da-encre);stroke-width:2.5;stroke-linejoin:round}
+.da-carte-svg .da-fleuve{fill:none;stroke:var(--da-feuille);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:5 6}
+.da-carte-svg .da-route{fill:none;stroke:var(--da-ocre);stroke-width:3;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900}
+.da-visible .da-carte-svg .da-route{animation:da-dessiner 2.2s ease forwards}
+.da-point{cursor:pointer}
+.da-point circle{fill:var(--da-cerise);stroke:var(--da-papier);stroke-width:2.5}
+.da-point text{font-family:var(--da-mono);font-size:12px;font-weight:700;fill:var(--da-encre)}
+.da-point:hover circle,.da-point.da-actif circle{r:11}
+.da-point:focus-visible{outline:3px solid var(--da-ocre);outline-offset:2px}
+.da-fiche{background:var(--da-carte);border:1.5px solid var(--da-ligne);border-radius:var(--da-rayon);padding:26px;box-shadow:var(--da-ombre)}
+.da-fiche h3{font-family:var(--da-serif);font-size:28px;margin:6px 0 8px;color:var(--da-encre)}
+.da-fiche p{color:var(--da-encre2);margin:0 0 14px}
+.da-etats{display:flex;gap:8px;flex-wrap:wrap}
+.da-etat{font-family:var(--da-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;border:1.5px solid var(--da-ligne);border-radius:999px;padding:6px 11px;color:var(--da-encre)}
+.da-etat.da-ok{border-color:var(--da-feuille);color:var(--da-feuille)}
+.da-etat.da-ombre{border-color:var(--da-ocre);color:var(--da-laterite)}
+/* Observatoire + laboratoire */
+.da-duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.da-panneau{background:var(--da-carte);border:1.5px solid var(--da-ligne);border-radius:26px;padding:30px}
+.da-panneau h3{font-family:var(--da-serif);font-size:27px;margin:8px 0 10px;color:var(--da-encre)}
+.da-panneau p{color:var(--da-encre2)}
+.da-grand-chiffre{font-family:var(--da-mono);font-size:52px;font-weight:700;line-height:1;color:var(--da-laterite)}
+.da-source{font-family:var(--da-mono);font-size:11px;color:var(--da-encre2);letter-spacing:.04em}
+.da-courbe{width:100%;height:auto;margin-top:14px}
+.da-courbe .da-axe{stroke:var(--da-ligne);stroke-width:1.5}
+.da-courbe .da-ligne-courbe{fill:none;stroke:var(--da-laterite);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:700;stroke-dashoffset:700}
+.da-visible .da-courbe .da-ligne-courbe{animation:da-dessiner 1.8s ease forwards}
+.da-courbe .da-aire{fill:rgba(201,123,30,.16)}
+.da-courbe text{font-family:var(--da-mono);font-size:11px;fill:var(--da-encre2)}
+.da-curseur{display:block;font-weight:700;margin:18px 0 6px;color:var(--da-encre)}
+.da-curseur output{font-family:var(--da-mono);color:var(--da-laterite)}
+.da-panneau input[type="range"],.da-fiche-phare input[type="range"]{width:100%;accent-color:var(--da-laterite);height:36px}
+.da-resultat{display:flex;gap:14px;margin-top:16px}
+.da-resultat>div{flex:1;background:var(--da-sable);border-radius:16px;padding:14px;text-align:center}
+.da-resultat .da-v{font-family:var(--da-mono);font-size:26px;font-weight:700;color:var(--da-encre)}
+.da-resultat .da-l{font-family:var(--da-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--da-encre2)}
+/* Trois portes */
+.da-portes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.da-porte{border-radius:24px;padding:28px;text-decoration:none;color:#F3E7D3;min-height:220px;display:flex;flex-direction:column;transition:transform .2s ease}
+.da-porte:hover{transform:translateY(-5px)}
+.da-porte h3{font-family:var(--da-serif);font-size:28px;margin:10px 0 8px;color:#F3E7D3}
+.da-porte p{margin:0;color:rgba(243,231,211,.88)}
+.da-porte .da-fleche{margin-top:auto;padding-top:18px;font-family:var(--da-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.da-porte.da-p1{background:linear-gradient(150deg,#2F5D3A,#1E4028)}
+.da-porte.da-p2{background:linear-gradient(150deg,#9C3A17,#6E2708)}
+.da-porte.da-p3{background:linear-gradient(150deg,#3A2A1A,#17100C)}
+.da-porte .da-etiquette{color:#E3A44A}
+/* Compagnons : fiches phares, jauges, atlas */
+.da-compagnons-teaser{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.da-fiche-phare{background:var(--da-carte);border:1.5px solid var(--da-ligne);border-radius:26px;padding:30px;box-shadow:var(--da-ombre)}
+.da-fiche-phare h3{font-family:var(--da-serif);font-size:30px;margin:8px 0 10px;color:var(--da-encre)}
+.da-fiche-phare h4{font-family:var(--da-mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--da-laterite);margin:22px 0 8px}
+.da-fiche-phare p,.da-fiche-phare li{color:var(--da-encre2)}
+.da-fiche-phare svg{width:100%;height:auto;display:block}
+.da-jauges{display:grid;gap:10px;margin:16px 0}
+.da-jauge{display:grid;grid-template-columns:110px 1fr 34px;gap:12px;align-items:center;font-family:var(--da-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--da-encre2)}
+.da-jauge .da-barre{height:10px;background:var(--da-sable);border-radius:999px;overflow:hidden}
+.da-jauge .da-remplissage{height:100%;width:0;background:linear-gradient(90deg,var(--da-ocre),var(--da-laterite));border-radius:999px;transition:width 1s ease}
+.da-visible .da-jauge .da-remplissage{width:var(--da-niveau,50%)}
+.da-frise{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--da-ligne)}
+.da-frise li{position:relative;padding:0 0 14px 14px}
+.da-frise li::before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--da-cerise);border:2px solid var(--da-papier)}
+.da-frise .da-an{font-family:var(--da-mono);font-size:11px;letter-spacing:.14em;color:var(--da-laterite);font-weight:700}
+.da-etapes{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.da-etape{border:1.5px solid var(--da-ligne);background:var(--da-sable);color:var(--da-encre);border-radius:999px;padding:9px 15px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;min-height:44px}
+.da-etape[aria-pressed="true"]{background:var(--da-laterite);border-color:var(--da-laterite);color:#FBF6EC}
+.da-schema-texte{background:var(--da-sable);border-radius:16px;padding:16px 18px;color:var(--da-encre2)}
+.da-schema-texte strong{color:var(--da-encre)}
+.da-filtres{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.da-filtre{border:1.5px solid var(--da-ligne);background:var(--da-carte);color:var(--da-encre);border-radius:999px;padding:10px 16px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;min-height:44px}
+.da-filtre[aria-pressed="true"]{background:var(--da-encre);color:var(--da-papier);border-color:var(--da-encre)}
+.da-atlas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.da-compagnon{background:var(--da-carte);border:1.5px solid var(--da-ligne);border-radius:var(--da-rayon);padding:20px;transition:transform .2s ease,box-shadow .2s ease}
+.da-compagnon:hover{transform:translateY(-4px);box-shadow:var(--da-ombre)}
+.da-compagnon[hidden]{display:none}
+.da-compagnon .da-motif{height:78px;border-radius:14px;background:var(--da-sable);display:grid;place-items:center;margin-bottom:14px}
+.da-compagnon .da-motif svg{width:64px;height:64px}
+.da-compagnon h3{font-family:var(--da-serif);font-size:22px;margin:4px 0 6px;color:var(--da-encre)}
+.da-compagnon p{margin:0 0 8px;font-size:15px;color:var(--da-encre2)}
+.da-compagnon .da-dose{font-family:var(--da-mono);font-size:11px;letter-spacing:.06em;color:var(--da-laterite)}
+.da-methode{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.da-methode article{border-top:3px solid var(--da-ocre);padding-top:16px}
+.da-methode h3{font-family:var(--da-serif);font-size:22px;margin:0 0 8px;color:var(--da-encre)}
+.da-methode p{color:var(--da-encre2);margin:0}
+.da-bouton{display:inline-flex;align-items:center;gap:9px;background:var(--da-laterite);color:#FBF6EC;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:999px;border:2px solid var(--da-laterite);min-height:48px}
+.da-bouton:hover{background:var(--da-laterite-fonce)}
+.da-bouton.da-contour{background:transparent;color:var(--da-encre);border-color:var(--da-encre)}
+.da-anim-toggle{border:1.5px solid var(--da-ligne);background:var(--da-carte);color:var(--da-encre);border-radius:999px;padding:9px 15px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;min-height:44px}
+/* Révélation au scroll */
+.da-reveler{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.da-reveler.da-visible{opacity:1;transform:none}
+@media (max-width:1020px){
+  .da-aujourdhui{grid-template-columns:1fr}
+  .da-aujourdhui .da-bloc{border-left:none;border-top:1.5px solid rgba(243,231,211,.25);padding:20px 0 0}
+  .da-atlas{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:820px){
+  .da-section{padding:48px 0}
+  .da-carte-zone,.da-duo,.da-compagnons-teaser,.da-portes,.da-methode{grid-template-columns:1fr}
+  .da-carte-zone{padding:26px 20px}
+  .da-atlas{grid-template-columns:1fr}
+  .da-sillon{display:none}
+  .da-jauge{grid-template-columns:92px 1fr 30px}
+}
+@media (prefers-reduced-motion:reduce){
+  .da-reveler{opacity:1;transform:none;transition:none}
+  .da-sillon path,.da-carte-svg .da-route,.da-courbe .da-ligne-courbe{animation:none;stroke-dashoffset:0}
+  .da-jauge .da-remplissage{transition:none;width:var(--da-niveau,50%)}
+  .da-porte,.da-compagnon{transition:none}
+}
+html.da-sans-anim .da-reveler{opacity:1;transform:none;transition:none}
+html.da-sans-anim .da-sillon path,html.da-sans-anim .da-carte-svg .da-route,html.da-sans-anim .da-courbe .da-ligne-courbe{animation:none;stroke-dashoffset:0}
+html.da-sans-anim .da-jauge .da-remplissage{transition:none;width:var(--da-niveau,50%)}

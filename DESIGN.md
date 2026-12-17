@@ -185,3 +185,15 @@ Cartes crème à rayon 18px, padding 24px, titre en Cormorant Garamond. Jamais d
 - Cibles tactiles d'au moins 44 px, focus visible, contraste AA.
 - `prefers-reduced-motion` coupe compteurs et survols animés ; les valeurs finales sont dans le HTML (lisibles sans JavaScript).
 - Chaque section de la page d'accueil a un titre h2 relié par `aria-labelledby`.
+
+
+## Direction artistique « La Traversée du grain » (2026-12-12)
+
+Couche additive portée par `da-traversee.css` et `da-traversee.js`, pensée pour être réversible : elle habille l’existant sans remplacer les fichiers historiques.
+
+- **Concept** : le sillon d’un grain de Robusta en coupe devient rivière (Ouémé), route, courbe de torréfaction, vapeur. Ligne signature SVG animée au scroll.
+- **Palette** : papier de coton `#FBF6EC`, sable `#F3E7D3`, encre café `#1D120B`, latérite `#9C3A17`, cerise Robusta `#B3232A`, ocre `#C97B1E`, feuille `#2F5D3A`, nuit de torréfaction `#17100C` (mode sombre, latérite éclaircie `#E08A5A`).
+- **Typographie** : Cormorant Garamond (titres, déjà auto-hébergée), DM Sans (texte, déjà auto-hébergée), pile mono système pour étiquettes et chiffres. Aucune police supplémentaire chargée.
+- **Mouvement** : dessin du sillon et des courbes, compteurs uniques, révélations douces ; `prefers-reduced-motion` et interrupteur « Réduire les animations » respectés.
+- **Accessibilité** : focus visible, cibles ≥ 44 px, noms accessibles explicites, consentement compact non bloquant, mobile d’abord sans débordement horizontal.
+- **Contenu** : aucune fonctionnalité supprimée ; nouvelle série « Les compagnons du café » (`compagnons-du-cafe.html`), tradition distinguée de la preuve, doses de dégustation.

@@ -40,18 +40,18 @@
     addEventListener('scroll', u, { passive: true }); u();
   }
   if (!rm) document.querySelector('a.pm-card[href="benin.html"]')?.classList.add('fx-beam');
-  const n = document.querySelector('.stat-num[data-to]');
-  if (n && !rm && 'IntersectionObserver' in window) {
-    const to = parseFloat(n.dataset.to), dec = +n.dataset.dec || 0, fin = n.textContent;
-    const io = new IntersectionObserver((es, o) => { if (!es[0].isIntersecting) return; o.disconnect(); const t0 = performance.now();
-      (function f(x) { const p = Math.min(1, (x - t0) / 1200); n.textContent = (to * (1 - Math.pow(1 - p, 3))).toFixed(dec).replace('.', ','); if (p < 1) requestAnimationFrame(f); else n.textContent = fin; })(t0); }, { threshold: .6 });
-    io.observe(n);
+  const figures = [...document.querySelectorAll('.stat-num[data-to], .l4-count')];
+  if (figures.length && !rm && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(({target,isIntersecting}) => {
+        if (!isIntersecting) return;
+        observer.unobserve(target);
+        target.classList.add('motion-surface-figure');
+      });
+    }, {threshold:.5});
+    figures.forEach(figure => observer.observe(figure));
   }
 })();
-
-/* Accueil lot 4 : compteurs des repères (final affiché sans JS, coupé si animations réduites) */
-(()=>{const els=document.querySelectorAll('.l4-count');if(!els.length||matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
-const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const to=+e.target.dataset.to,t0=performance.now();const f=(t)=>{const k=Math.min(1,(t-t0)/900);e.target.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})},{threshold:.4});els.forEach(e=>io.observe(e))})();
 
 /* Pages longues sur téléphone : les sections au-delà des deux premières se replient derrière un bouton.
    Rien n'est retiré : le contenu reste dans la page (attribut hidden), un lien #ancre ou l'impression le rouvre. Sans JS, tout reste visible. */
@@ -121,3 +121,38 @@ setTimeout(run,1200)})();
 
 /* Espace vide sous un en-tete collant : le page-shell compte un en-tete fixe */
 (()=>{const h=document.querySelector("header.nav,.nav");if(h&&getComputedStyle(h).position==="sticky")document.documentElement.classList.add("nav-sticky")})();
+
+/* Un retour visuel sur la sortie réelle des outils, sans changer leur texte ni leurs annonces. */
+(() => {
+  'use strict';
+  const main = document.querySelector('main');
+  if (!main || !('MutationObserver' in window)) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const targets = '#acad-count,#bag-result,#brew-coffee,#brew-steps,#diagnosis-result,#journal-status,#dict-visible-count,#research-result,#chapter-progress,output,[role="status"]:not(.sr-only)';
+  const pending = new Set();
+  let frame = 0;
+  const timers = new WeakMap();
+  const replay = () => {
+    frame = 0;
+    pending.forEach(node => {
+      if (!node.isConnected || !node.textContent.trim() || reduce.matches) return;
+      clearTimeout(timers.get(node));
+      node.removeAttribute('data-motion-feedback');
+      requestAnimationFrame(() => {
+        if (!node.isConnected || reduce.matches) return;
+        node.setAttribute('data-motion-feedback', 'true');
+        timers.set(node, setTimeout(() => node.removeAttribute('data-motion-feedback'), 370));
+      });
+    });
+    pending.clear();
+  };
+  new MutationObserver(records => {
+    if (reduce.matches) return;
+    for (const record of records) {
+      const node = record.target instanceof Element ? record.target : record.target.parentElement;
+      const match = node?.closest(targets);
+      if (match && main.contains(match) && match.getClientRects().length) pending.add(match);
+    }
+    if (pending.size && !frame) frame = requestAnimationFrame(replay);
+  }).observe(main, { childList: true, characterData: true, subtree: true });
+})();

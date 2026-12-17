@@ -35,3 +35,19 @@ h1 :is(span,em,i){font-style:normal}
 
 /* Correctif menu mobile 980-1279px (ex. iPad paysage) : le bouton menu est visible jusqu a 1280px, le panneau doit fonctionner sur toute cette plage. */
 @media (min-width:980px) and (max-width:1279px){.mobile-nav{display:block;position:fixed;inset:0;z-index:850;padding:6.5rem clamp(1.25rem,6vw,3rem) 2rem;background:var(--color-bg,var(--bg));transform:translateX(104%);transition:transform .25s ease,visibility .25s;overflow-y:auto;visibility:hidden}.mobile-nav.open{transform:translateX(0);visibility:visible}.mobile-link{display:block;color:var(--color-text,var(--text));text-decoration:none;font-size:1.25rem;font-weight:600;padding:.9rem 0;border-bottom:1px solid var(--border,var(--line))}body.menu-open{overflow:hidden}}
+
+.pm-doors{display:grid;gap:2.2rem}.pm-door>h3{font-family:var(--pm-serif);font-size:1.6rem;margin:0 0 1rem;padding-top:.8rem;border-top:3px solid var(--pm-gold)}.pm-door:nth-child(2)>h3{border-top-color:var(--pm-green)}.pm-door:nth-child(3)>h3{border-top-color:var(--pm-clay)}
+
+.acc-actions .btn{background:var(--surface);color:var(--text);border:1px solid var(--border);min-height:44px;padding:.55rem 1rem;font-size:.9rem}
+.acc-actions .btn:hover{background:var(--surface-2)}
+.acc-actions .btn:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media (max-width:360px){
+  .brand>span:not(.brand-mark){display:none}
+  .nav-inner{gap:.5rem}
+  .nav-actions{gap:.3rem}
+  .theme-toggle,.search-trigger{padding:.4rem .55rem;min-height:40px}
+  .menu-toggle{width:40px}
+}
+
+.sf-btn{background:var(--surface,#fffdf8)}
+.sf-btn:hover{background:var(--surface-2,#efe6d8)}

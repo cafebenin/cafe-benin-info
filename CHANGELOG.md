@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-12 — Direction artistique « La Traversée du grain » + Les compagnons du café (branche, en attente de relecture)
+- Couche DA additive et réversible (`da-traversee.css`, `da-traversee.js`) : palette latérite/cerise/feuille/ocre sur papier de coton, sillon signature animé, compteurs, mode sombre « torréfaction » via le thème existant, réduction des animations.
+- Accueil enrichi sans rien supprimer : « Aujourd’hui dans l’atlas », carte interactive du Bénin, observatoire + laboratoire d’extraction en direct, trois portes d’entrée, méthode et confiance. Contenus, identifiants, consentement, mesure d’audience et API stats inchangés.
+- Nouvelle page `compagnons-du-cafe.html` : fiches phares café + gingembre et café + chicorée (histoire, goût, science, schémas interactifs, dosages, prudences), curseur de mélange café/chicorée, atlas filtrable de 32 compagnons en 5 familles. Aucune allégation santé inventée.
+- Corrections au passage : libellé « Continuer sans mesure d’audience », liens « Tout voir » explicites, textes alternatifs raccourcis, sitemap et service worker mis à jour.
+
 ## 2026-12-03 — Retrait de la partie commerciale
 - À la demande de l'éditeur : pages Soutenir, Offres et services, Politique de contributions et Professionnels supprimées (redirections 301 vers l'accueil). Bouton Ko-fi retiré de toutes les pages, du pied de page, du sitemap et de la recherche. Textes juridiques mis à jour. Contenu encyclopédique inchangé.
 

@@ -120,7 +120,8 @@
     p2.appendChild(a);
     if (n.t) box.append(p1);
     box.append(p2);
-    main.insertBefore(box, main.firstChild);
+    const hero = main.querySelector(":scope > .hero");
+    if (hero) hero.after(box); else main.insertBefore(box, main.firstChild);
   }
   function removeNotice() { const o = document.getElementById('lang-notice'); if (o) o.remove(); }
 
@@ -197,7 +198,7 @@
   function start() {
     buildSelector();
     const saved = store.get();
-    if (saved === 'fon' || saved === 'yo') { if (!isEn) apply(saved); } else { suggest(); }
+    if (saved === 'fon' || saved === 'yo') { if (!isEn) apply(saved); } else { window.addEventListener('scroll', suggest, { once: true, passive: true }); }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
   // Interne : liste des textes pour la préparation des traductions (aucune donnée envoyée).
