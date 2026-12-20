@@ -1,0 +1,13 @@
+'use strict';
+const routes = {"/benin.html":{"target":"/benin","remap":{"benin-projet":["/docs/archive/projet-cotonou","accueil"]}},"/benin":{"target":"/benin","remap":{"benin-projet":["/docs/archive/projet-cotonou","accueil"]}},"/observatoire.html":{"target":"/observatoire","remap":{"observatory-facts":["/observatoire-chiffres","observatory-facts"],"global-chart":["/observatoire-comparer","global-chart"],"benin-chart":["/observatoire-comparer","benin-chart"],"bag-count":["/observatoire-convertir","bag-count"],"bag-unit":["/observatoire-convertir","bag-unit"],"bag-result":["/observatoire-convertir","bag-result"],"benin-data-table":["/observatoire-benin","benin-data-table"],"observatory-timeline":["/observatoire-frise","observatory-timeline"],"observatory-evidence":["/observatoire-hierarchie","observatory-evidence"]}},"/observatoire":{"target":"/observatoire","remap":{"observatory-facts":["/observatoire-chiffres","observatory-facts"],"global-chart":["/observatoire-comparer","global-chart"],"benin-chart":["/observatoire-comparer","benin-chart"],"bag-count":["/observatoire-convertir","bag-count"],"bag-unit":["/observatoire-convertir","bag-unit"],"bag-result":["/observatoire-convertir","bag-result"],"benin-data-table":["/observatoire-benin","benin-data-table"],"observatory-timeline":["/observatoire-frise","observatory-timeline"],"observatory-evidence":["/observatoire-hierarchie","observatory-evidence"]}},"/professionnels.html":{"target":"/pro","remap":{"contact-pro":["/sources","contribuer"],"pro-contact-form":["/sources","contribuer"],"pro-name":["/sources","contribuer"],"pro-email":["/sources","contribuer"],"pro-interest":["/sources","contribuer"],"pro-message":["/sources","contribuer"],"pro-consent":["/sources","contribuer"],"pro-contact-status":["/sources","contribuer"]}},"/professionnels":{"target":"/pro","remap":{"contact-pro":["/sources","contribuer"],"pro-contact-form":["/sources","contribuer"],"pro-name":["/sources","contribuer"],"pro-email":["/sources","contribuer"],"pro-interest":["/sources","contribuer"],"pro-message":["/sources","contribuer"],"pro-consent":["/sources","contribuer"],"pro-contact-status":["/sources","contribuer"]}}};
+const official = "https://cafe-benin.pages.dev";
+const route = Object.hasOwn(routes, location.pathname) && routes[location.pathname];
+if (route) {
+  let key='';
+  try { key = decodeURIComponent(location.hash.slice(1)); } catch {}
+  const translation = Object.hasOwn(route.remap,key) ? route.remap[key] : null;
+  const next = new URL(official);
+  next.pathname = translation ? translation[0] : route.target;
+  next.hash = translation ? translation[1] : location.hash;
+  location.replace(next.href);
+}

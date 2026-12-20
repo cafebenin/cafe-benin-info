@@ -1,0 +1,357 @@
+{
+  "redirects": [
+    {
+      "source": "/a-propos.html",
+      "destination": "https://cafe-benin.pages.dev/a-propos",
+      "statusCode": 302
+    },
+    {
+      "source": "/a-propos",
+      "destination": "https://cafe-benin.pages.dev/a-propos",
+      "statusCode": 302
+    },
+    {
+      "source": "/benin-en.html",
+      "destination": "https://cafe-benin.pages.dev/benin-en",
+      "statusCode": 302
+    },
+    {
+      "source": "/benin-en",
+      "destination": "https://cafe-benin.pages.dev/benin-en",
+      "statusCode": 302
+    },
+    {
+      "source": "/biographie.html",
+      "destination": "https://cafe-benin.pages.dev/biographie",
+      "statusCode": 302
+    },
+    {
+      "source": "/biographie",
+      "destination": "https://cafe-benin.pages.dev/biographie",
+      "statusCode": 302
+    },
+    {
+      "source": "/cgu.html",
+      "destination": "https://cafe-benin.pages.dev/cgu",
+      "statusCode": 302
+    },
+    {
+      "source": "/cgu",
+      "destination": "https://cafe-benin.pages.dev/cgu",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-afrique.html",
+      "destination": "https://cafe-benin.pages.dev/chapitre-afrique",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-afrique",
+      "destination": "https://cafe-benin.pages.dev/chapitre-afrique",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-agronomie.html",
+      "destination": "https://cafe-benin.pages.dev/chapitre-agronomie",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-agronomie",
+      "destination": "https://cafe-benin.pages.dev/chapitre-agronomie",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-botanique.html",
+      "destination": "https://cafe-benin.pages.dev/chapitre-botanique",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-botanique",
+      "destination": "https://cafe-benin.pages.dev/chapitre-botanique",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-extraction.html",
+      "destination": "https://cafe-benin.pages.dev/chapitre-extraction",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-extraction",
+      "destination": "https://cafe-benin.pages.dev/chapitre-extraction",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-filiere.html",
+      "destination": "https://cafe-benin.pages.dev/chapitre-filiere",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-filiere",
+      "destination": "https://cafe-benin.pages.dev/chapitre-filiere",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-histoire.html",
+      "destination": "https://cafe-benin.pages.dev/chapitre-histoire",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-histoire",
+      "destination": "https://cafe-benin.pages.dev/chapitre-histoire",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-post-recolte.html",
+      "destination": "https://cafe-benin.pages.dev/chapitre-post-recolte",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-post-recolte",
+      "destination": "https://cafe-benin.pages.dev/chapitre-post-recolte",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-sante.html",
+      "destination": "https://cafe-benin.pages.dev/chapitre-sante",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-sante",
+      "destination": "https://cafe-benin.pages.dev/chapitre-sante",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-sensoriel.html",
+      "destination": "https://cafe-benin.pages.dev/chapitre-sensoriel",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-sensoriel",
+      "destination": "https://cafe-benin.pages.dev/chapitre-sensoriel",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-torrefaction.html",
+      "destination": "https://cafe-benin.pages.dev/chapitre-torrefaction",
+      "statusCode": 302
+    },
+    {
+      "source": "/chapitre-torrefaction",
+      "destination": "https://cafe-benin.pages.dev/chapitre-torrefaction",
+      "statusCode": 302
+    },
+    {
+      "source": "/confidentialite.html",
+      "destination": "https://cafe-benin.pages.dev/confidentialite",
+      "statusCode": 302
+    },
+    {
+      "source": "/confidentialite",
+      "destination": "https://cafe-benin.pages.dev/confidentialite",
+      "statusCode": 302
+    },
+    {
+      "source": "/debuter.html",
+      "destination": "https://cafe-benin.pages.dev/debuter",
+      "statusCode": 302
+    },
+    {
+      "source": "/debuter",
+      "destination": "https://cafe-benin.pages.dev/debuter",
+      "statusCode": 302
+    },
+    {
+      "source": "/dictionnaire.html",
+      "destination": "https://cafe-benin.pages.dev/dictionnaire",
+      "statusCode": 302
+    },
+    {
+      "source": "/dictionnaire",
+      "destination": "https://cafe-benin.pages.dev/dictionnaire",
+      "statusCode": 302
+    },
+    {
+      "source": "/explorer.html",
+      "destination": "https://cafe-benin.pages.dev/explorer",
+      "statusCode": 302
+    },
+    {
+      "source": "/explorer",
+      "destination": "https://cafe-benin.pages.dev/explorer",
+      "statusCode": 302
+    },
+    {
+      "source": "/",
+      "destination": "https://cafe-benin.pages.dev/",
+      "statusCode": 302
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://cafe-benin.pages.dev/",
+      "statusCode": 302
+    },
+    {
+      "source": "/mentions-legales.html",
+      "destination": "https://cafe-benin.pages.dev/mentions-legales",
+      "statusCode": 302
+    },
+    {
+      "source": "/mentions-legales",
+      "destination": "https://cafe-benin.pages.dev/mentions-legales",
+      "statusCode": 302
+    },
+    {
+      "source": "/nouveautes.html",
+      "destination": "https://cafe-benin.pages.dev/nouveautes",
+      "statusCode": 302
+    },
+    {
+      "source": "/nouveautes",
+      "destination": "https://cafe-benin.pages.dev/nouveautes",
+      "statusCode": 302
+    },
+    {
+      "source": "/outils.html",
+      "destination": "https://cafe-benin.pages.dev/outils",
+      "statusCode": 302
+    },
+    {
+      "source": "/outils",
+      "destination": "https://cafe-benin.pages.dev/outils",
+      "statusCode": 302
+    },
+    {
+      "source": "/politique-editoriale.html",
+      "destination": "https://cafe-benin.pages.dev/politique-editoriale",
+      "statusCode": 302
+    },
+    {
+      "source": "/politique-editoriale",
+      "destination": "https://cafe-benin.pages.dev/politique-editoriale",
+      "statusCode": 302
+    },
+    {
+      "source": "/projet-cotonou.html",
+      "destination": "https://cafe-benin.pages.dev/docs/archive/projet-cotonou",
+      "statusCode": 302
+    },
+    {
+      "source": "/projet-cotonou",
+      "destination": "https://cafe-benin.pages.dev/docs/archive/projet-cotonou",
+      "statusCode": 302
+    },
+    {
+      "source": "/questions.html",
+      "destination": "https://cafe-benin.pages.dev/questions",
+      "statusCode": 302
+    },
+    {
+      "source": "/questions",
+      "destination": "https://cafe-benin.pages.dev/questions",
+      "statusCode": 302
+    },
+    {
+      "source": "/recettes.html",
+      "destination": "https://cafe-benin.pages.dev/recettes",
+      "statusCode": 302
+    },
+    {
+      "source": "/recettes",
+      "destination": "https://cafe-benin.pages.dev/recettes",
+      "statusCode": 302
+    },
+    {
+      "source": "/rgpd.html",
+      "destination": "https://cafe-benin.pages.dev/rgpd",
+      "statusCode": 302
+    },
+    {
+      "source": "/rgpd",
+      "destination": "https://cafe-benin.pages.dev/rgpd",
+      "statusCode": 302
+    },
+    {
+      "source": "/sources.html",
+      "destination": "https://cafe-benin.pages.dev/sources",
+      "statusCode": 302
+    },
+    {
+      "source": "/sources",
+      "destination": "https://cafe-benin.pages.dev/sources",
+      "statusCode": 302
+    },
+    {
+      "source": "/tools-en.html",
+      "destination": "https://cafe-benin.pages.dev/tools-en",
+      "statusCode": 302
+    },
+    {
+      "source": "/tools-en",
+      "destination": "https://cafe-benin.pages.dev/tools-en",
+      "statusCode": 302
+    },
+    {
+      "source": "/varietes.html",
+      "destination": "https://cafe-benin.pages.dev/varietes",
+      "statusCode": 302
+    },
+    {
+      "source": "/varietes",
+      "destination": "https://cafe-benin.pages.dev/varietes",
+      "statusCode": 302
+    },
+    {
+      "source": "/feed.xml",
+      "destination": "https://cafe-benin.pages.dev/feed.xml",
+      "statusCode": 302
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://cafe-benin.pages.dev/sitemap.xml",
+      "statusCode": 302
+    },
+    {
+      "source": "/data/coffee-intake-schema.csv",
+      "destination": "https://cafe-benin.pages.dev/data/coffee-intake-schema.csv",
+      "statusCode": 302
+    },
+    {
+      "source": "/favicon.svg",
+      "destination": "https://cafe-benin.pages.dev/favicon.svg",
+      "statusCode": 302
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/benin",
+      "destination": "/benin.html"
+    },
+    {
+      "source": "/observatoire",
+      "destination": "/observatoire.html"
+    },
+    {
+      "source": "/professionnels",
+      "destination": "/professionnels.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    }
+  ]
+}
