@@ -24,11 +24,11 @@
     u.setAttribute('data-domains', 'cafe-benin.pages.dev');
     u.setAttribute('data-do-not-track', 'true');
     document.head.appendChild(u);
+    const b=document.createElement('script');b.defer=true;b.src='blob-features.js?v=2';document.head.appendChild(b);
   };
   window.cbLoadStats = load;
   load();
 })();
-// Compteur de vues, avis et favoris (sans cookie, sans donnée personnelle) : voir blob-features.js.
-(() => { const s = document.createElement('script'); s.defer = true; s.src = 'blob-features.js?v=1'; document.head.appendChild(s); })();
+// Compteur de vues chargé uniquement après consentement, dans load().
 // Animations décoratives (désactivées si « réduire les animations »).
 (() => { const s = document.createElement('script'); s.defer = true; s.src = 'animations.js?v=1'; document.head.appendChild(s); })();
