@@ -1,0 +1,53 @@
+/* Accordéons Café Bénin — regrouper les pages longues sans rien supprimer.
+   Amélioration progressive : sans JavaScript, tout le contenu reste visible.
+   Le bouton hérite du titre (taille, police, couleur) : aucune identité changée. */
+.cb-acc-toolbar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:1rem auto;padding:0 1rem;width:min(100% - 0rem,var(--max,1180px));box-sizing:border-box}
+.cb-acc-toolbar .cb-acc-label{font-weight:700;margin-right:.25rem}
+.cb-acc-toolbar button{font:inherit;color:var(--text,#221912);background:var(--surface,#fffdf8);border:1px solid var(--border,#d9cbb7);border-radius:999px;padding:.45rem .95rem;min-height:44px;cursor:pointer}
+.cb-acc-toolbar button:hover{border-color:var(--accent,#8a4220)}
+.cb-acc-toolbar button:focus-visible,.cb-acc-btn:focus-visible{outline:3px solid var(--focus,#1f5a45);outline-offset:3px}
+.cb-acc-head{margin-top:0;opacity:1!important;transform:none!important;filter:none!important}/* un contrôle reste toujours visible, même avant révélation au scroll */
+.cb-acc-btn{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;min-height:48px;margin:0;padding:.35rem 0;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.cb-acc-btn .cb-acc-txt{min-width:0}
+.cb-acc-btn::after{content:"+";flex:0 0 auto;display:grid;place-items:center;width:2rem;height:2rem;border:1px solid var(--border,#d9cbb7);border-radius:50%;color:var(--accent,#8a4220);background:var(--surface,#fffdf8);font-size:1.25rem;line-height:1}
+.cb-acc-btn[aria-expanded="true"]::after{content:"–"}
+.cb-acc-panel[hidden]{display:none!important}
+/* Carte repliée : ne garder que le titre (motif/étiquette reviennent à l'ouverture) */
+article.cb-acc:has(> .cb-acc-head > .cb-acc-btn[aria-expanded="false"]) > :not(.cb-acc-head):not(.cb-acc-panel){display:none}
+.cb-acc-panel{animation:cb-acc-in .18s ease-out}
+@keyframes cb-acc-in{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  .cb-acc-panel{animation:none}
+  html{scroll-behavior:auto!important}
+}
+@media print{
+  .cb-acc-toolbar{display:none!important}
+  .cb-acc-panel[hidden]{display:block!important}
+  .cb-acc-btn::after{display:none!important}
+  .cb-acc-panel{animation:none}
+  article.cb-acc:has(> .cb-acc-head > .cb-acc-btn[aria-expanded="false"]) > :not(.cb-acc-head):not(.cb-acc-panel){display:block!important}
+}
+
+/* Pilules 2026-12-22 — progressive disclosure, chunking, reconnaissance.
+   Sommaire collant, recherche locale, cibles >=44px, aucun contenu retiré. */
+.cb-pilules{position:sticky;top:.5rem;z-index:40;display:block;width:min(100% - 1rem,var(--max,1180px));margin:1rem auto;padding:.85rem;border:1px solid var(--border,#d9cbb7);border-radius:1.25rem;background:color-mix(in srgb,var(--surface,#fffdf8) 92%,transparent);box-shadow:0 12px 32px rgb(34 25 18/.12);backdrop-filter:blur(12px)}
+.cb-pilules-head{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;margin-bottom:.65rem}
+.cb-pilules-count{font-size:.9rem;color:var(--muted,#6b5a4a)}
+.cb-pilules-actions{display:flex;flex-wrap:wrap;gap:.5rem}
+.cb-pilules-search{flex:1 1 220px;min-height:44px;border:1px solid var(--border,#d9cbb7);border-radius:999px;padding:.55rem 1rem;background:var(--bg,#fffaf0);color:var(--text,#221912);font:inherit}
+.cb-pilules-rail{display:flex;gap:.5rem;overflow-x:auto;padding:.75rem .1rem .2rem;scrollbar-width:thin;scroll-snap-type:x proximity}
+.cb-pill{flex:0 0 auto;scroll-snap-align:start;max-width:min(78vw,340px);min-height:44px;border:1px solid var(--border,#d9cbb7);border-radius:999px;padding:.55rem .9rem;background:var(--bg,#fffaf0);color:var(--text,#221912);font:inherit;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;transition:transform .16s ease,background .16s ease,color .16s ease}
+.cb-pill:hover{transform:translateY(-1px);border-color:var(--accent,#8a4220)}
+.cb-pill.is-open{background:var(--accent,#8a4220);border-color:var(--accent,#8a4220);color:#fff}
+.cb-pill:focus-visible,.cb-pilules-search:focus-visible{outline:3px solid var(--focus,#1f5a45);outline-offset:3px}
+.cb-acc{scroll-margin-top:9rem}
+.cb-acc-nested{border-left:3px solid var(--border,#d9cbb7);padding-left:1rem;margin-block:.75rem}
+.cb-acc-nested>.cb-acc-head{font-size:1.05rem}
+@media(max-width:640px){.cb-pilules{top:.25rem;border-radius:1rem;padding:.7rem}.cb-pilules-actions button{flex:1}.cb-acc{scroll-margin-top:11rem}}
+@media(prefers-reduced-motion:reduce){.cb-pill{transition:none}.cb-pill:hover{transform:none}}
+@media print{.cb-pilules{display:none!important}}
+
+/* Densité initiale : une pilule fermée = un titre lisible, pas un bloc vide. */
+.cb-acc:has(>.cb-acc-head>.cb-acc-btn[aria-expanded="false"]),article.cb-acc:has(>.cb-acc-head>.cb-acc-btn[aria-expanded="false"]){padding-block:.35rem!important;margin-block:.35rem!important;min-height:0!important}
+.cb-acc:has(>.cb-acc-head>.cb-acc-btn[aria-expanded="false"])>.cb-acc-head{margin:0!important}
+article.cb-acc>.cb-acc-head{font-size:clamp(1.05rem,2.2vw,1.45rem);line-height:1.25}

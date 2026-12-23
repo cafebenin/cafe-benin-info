@@ -1,0 +1,1424 @@
+[
+  {
+    "file": "img/afrique-ouest-production.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: bars of 2024 green coffee production in West Africa, Guinea, Côte d’Ivoire, Togo then the other countries (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-afrique-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 3220,
+    "checksum": "a9c8a2c75da90682cd129b6696e32600ffbf18d546c544f252cfb389c9df4f20",
+    "exists": true
+  },
+  {
+    "file": "img/afrique-poids-monde.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: Africa's share of world exports: 31 percent 1970s, 24.4 1980s, 19.1 1990s, 11.4 of value in 2013; 25 million bags produced in 2025/26",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-afrique-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 3352,
+    "checksum": "9da5f684c7e0215fa2d9eaa3e136dd3a68f757aec9a255f2c43c67a2d78b4acc",
+    "exists": true
+  },
+  {
+    "file": "img/afrique-usda-2025.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: 2025/26 production estimated by the USDA: Ethiopia 11,560, Uganda 7,095, Tanzania 1,450, Côte d’Ivoire 1,300, Kenya 850 thousand bags (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-afrique-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2272,
+    "checksum": "503328c9dcfc56b4d92babc32112a870dc53d815b28deca59c6979077a0a38a8",
+    "exists": true
+  },
+  {
+    "file": "img/agronomie-altitude.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: robusta from sea level to 800 m, Arabica better at altitude (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-agronomie-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1419,
+    "checksum": "3ab6f5cad20c53bcbbd9ac6c96cc858a5cb857003833f138e09ce3777ad6a591",
+    "exists": true
+  },
+  {
+    "file": "img/agronomie-climat-ethiopie.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: Ethiopia: up to 60 percent fewer growing areas with plus 4 degrees (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-agronomie-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2648,
+    "checksum": "b424298deeb1ce43dcb2b22a4b064daf9d595522895c7fa13ad041814a466265",
+    "exists": true
+  },
+  {
+    "file": "img/agronomie-climat.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: growing zone between 25 degrees north and south, Arabica and robusta temperatures, annual rainfall (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-agronomie-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 3545,
+    "checksum": "82daf4f8d10f2277762d2d69255741cd925b3c44581a396a5ecbf2ed48504f9a",
+    "exists": true
+  },
+  {
+    "file": "img/agronomie-pluie.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: coffee tree rainfall need: 1,500 to 3,000 mm per year (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-agronomie-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1824,
+    "checksum": "5df7509fbae225d152fc8f6b6500d4d6836ff10179927c7cca2400cc65bd1f42",
+    "exists": true
+  },
+  {
+    "file": "img/agronomie-recolte-4-systemes.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: four harvesting systems recognised by the Codex (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-agronomie-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 3318,
+    "checksum": "067396ef789f82f60cb9d587e1aff519c6a043e93f8be8420cd931348bc0489e",
+    "exists": true
+  },
+  {
+    "file": "img/arabica-canephora-botany-web.webp",
+    "type": "Photo",
+    "alt": "Illustration: two compared botanical plates of coffee trees, leaves, flowers and cherries",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-botanique-en.html"
+    ],
+    "width": 1600,
+    "height": 1067,
+    "bytes": 169054,
+    "checksum": "c265cdab6a7db9b54256ec319b20b46ac123e1093571726b4e9ab03e711ad130",
+    "exists": true
+  },
+  {
+    "file": "img/atlas-benin-field-notebook-web.webp",
+    "type": "Photo",
+    "alt": "Editorial visual of the Benin field notebook (illustration from the site)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-afrique-en.html"
+    ],
+    "width": 1200,
+    "height": 900,
+    "bytes": 178634,
+    "checksum": "6a7e3e38059cb8ce0ff2496db9dc180bfb4b96a5f407745ee52455d26ef486c1",
+    "exists": true
+  },
+  {
+    "file": "img/atlas-hero-living-coffee-web-1400.webp",
+    "type": "Photo",
+    "alt": "Caféier vivant au Bénin, image d’accueil Café Bénin",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "index.html"
+    ],
+    "width": 1400,
+    "height": 600,
+    "bytes": 115850,
+    "checksum": "11ae95b75b9fc87bd67ab6cd543b1249a97b02e67607e374ad68e81619ee46ce",
+    "exists": true
+  },
+  {
+    "file": "img/atlas-roast-microscopy-web.jpg",
+    "type": "Photo",
+    "alt": "Illustration: stylised cross-section of a roasted coffee bean and structural details",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-torrefaction-en.html"
+    ],
+    "width": 1500,
+    "height": 1125,
+    "bytes": 328359,
+    "checksum": "f16921bd5a5e4e93e3f34bea313c168d5fc1a25380d91f56d743d522d25fffd6",
+    "exists": true
+  },
+  {
+    "file": "img/benin-production-reperes.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: Beninese production reference points: 3000 tonnes in 1984, about 1980 tonnes per year 1980s, 150 tonnes 1990s, 55 tonnes in 2024 FAO estimate (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-afrique-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 3943,
+    "checksum": "15933aec7b725524b248539fdd85fd7f819634897d9ad8906107cdb4bbee585d",
+    "exists": true
+  },
+  {
+    "file": "img/botanique-especes-menacees.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: 124 Coffea species, 60 percent threatened with extinction (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-botanique-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2382,
+    "checksum": "ddc31f8a39dd7e73819e3b57d0b7f7ffa96feeedd680f5d4df8b1708b3eee374",
+    "exists": true
+  },
+  {
+    "file": "img/botanique-hybridation.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: Coffea canephora and Coffea eugenioides hybridise into Coffea arabica, 44 chromosomes (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-botanique-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2419,
+    "checksum": "8a3ca95992f1afaa2b7dc15b7d65cca789b909866152f35ac12e7dbc1719d911",
+    "exists": true
+  },
+  {
+    "file": "img/botanique-rouille-crise.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: leaf rust and berry borer: the 2011-2012 crisis and agroforestry management (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-botanique-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2768,
+    "checksum": "1baac7c2602b777f40078835279b5129c2593943874458df19b0743c99f8a6cd",
+    "exists": true
+  },
+  {
+    "file": "img/botanique-varietes-rouille.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: World Coffee Research 2025 study: 29 varieties, 15 countries, 23 sites (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-botanique-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2581,
+    "checksum": "49efe3fa0066c65fd15a6b8bed2722c0f69268cc918cd58708734881fb030b9e",
+    "exists": true
+  },
+  {
+    "file": "img/ch-agronomie.webp",
+    "type": "Photo",
+    "alt": "Illustration générée : plantation de caféiers ombragée à l’heure dorée",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-agronomie-en.html"
+    ],
+    "width": 1280,
+    "height": 720,
+    "bytes": 193210,
+    "checksum": "f373c8454d5b3103e7eff7948c8831b8f96f260ef3e19f40a37a8b7513c08201",
+    "exists": true
+  },
+  {
+    "file": "img/ch-botanique.webp",
+    "type": "Photo",
+    "alt": "Illustration générée : planche botanique d’une branche de caféier avec fleurs, cerises et coupe de la graine",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-botanique-en.html"
+    ],
+    "width": 1280,
+    "height": 720,
+    "bytes": 100834,
+    "checksum": "ab2b74c7d0ddbb673e86db990b1114a38685761ee31b85fca8e13d64ba262f11",
+    "exists": true
+  },
+  {
+    "file": "img/ch-extraction.webp",
+    "type": "Photo",
+    "alt": "Illustration générée : préparation d’un café filtre avec bouilloire à col de cygne",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-extraction-en.html"
+    ],
+    "width": 1280,
+    "height": 720,
+    "bytes": 96444,
+    "checksum": "b9bd96305ca9cb9255bca2b839405d86402249dc9a24cc20101de8da88e7c418",
+    "exists": true
+  },
+  {
+    "file": "img/ch-histoire.webp",
+    "type": "Photo",
+    "alt": "Generated illustration: caravan route, the Red Sea and a coffee branch",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-histoire-en.html"
+    ],
+    "width": 1280,
+    "height": 720,
+    "bytes": 179102,
+    "checksum": "8d9ca162ad149ee33aef713d0f4db4e19bfd6390de21d9d054e18cc0cb3d6793",
+    "exists": true
+  },
+  {
+    "file": "img/ch-postrecolte.webp",
+    "type": "Photo",
+    "alt": "Illustration générée : cerises de café en séchage sur lits surélevés",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-post-recolte-en.html"
+    ],
+    "width": 1280,
+    "height": 720,
+    "bytes": 174380,
+    "checksum": "b60ac5d95c355c91f7fbae1984ce2ccef7c41d27696b36e7513589fc61549a77",
+    "exists": true
+  },
+  {
+    "file": "img/ch-professionnels.webp",
+    "type": "Photo",
+    "alt": "Illustration générée : plateaux d’échantillons de café vert, balance et carnet",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-filiere-en.html"
+    ],
+    "width": 1280,
+    "height": 720,
+    "bytes": 133712,
+    "checksum": "dfac55413672a5a6ae1f41d47e308095b05db180018cf1ef280cfd0480fb335c",
+    "exists": true
+  },
+  {
+    "file": "img/ch-sante.webp",
+    "type": "Photo",
+    "alt": "Generated illustration: a cup of black coffee next to a glass of water and a notebook",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-sante-en.html"
+    ],
+    "width": 1280,
+    "height": 720,
+    "bytes": 94256,
+    "checksum": "eea5ae819d627b7510291356dfa060fbcfcb2f81003785a32f950f895a2c6f7d",
+    "exists": true
+  },
+  {
+    "file": "img/ch-sensoriel.webp",
+    "type": "Photo",
+    "alt": "Generated illustration: a cupping table with cups, spoons and a notebook",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-sensoriel-en.html"
+    ],
+    "width": 1280,
+    "height": 720,
+    "bytes": 98014,
+    "checksum": "f40c5b88ec9d697734980c631d74549ac232b395b152f33bd560c42d83c7311b",
+    "exists": true
+  },
+  {
+    "file": "img/ch-torrefaction.webp",
+    "type": "Photo",
+    "alt": "Generated illustration: a drum roaster during roasting",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-torrefaction-en.html"
+    ],
+    "width": 1280,
+    "height": 720,
+    "bytes": 139302,
+    "checksum": "cb9ba3248358a61baf41c7e51cfe778e1cdd296fa8dc95cb9d68cd54fc257acb",
+    "exists": true
+  },
+  {
+    "file": "img/coffee-chain-diagram.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: the coffee chain in five steps, from plant to cup (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-filiere-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1556,
+    "checksum": "5bbba2b99d74a61f6b8494775d94011f5de7e91a4c48c58a1eb2f5a494474b63",
+    "exists": true
+  },
+  {
+    "file": "img/coffee-cherries-generated.jpg",
+    "type": "Illustration générée",
+    "alt": "Image décorative ou variante responsive, texte alternatif porté par l’image principale",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "index.html"
+    ],
+    "width": 640,
+    "height": 427,
+    "bytes": 48656,
+    "checksum": "67893cd85851272903080a0c61feff015217a5fab7c848ae36d3aa36b78193f6",
+    "exists": true
+  },
+  {
+    "file": "img/coffee-cherry-anatomy.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: cross-section of a coffee cherry, from skin to seed (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-botanique-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1770,
+    "checksum": "0447048817b1042427ef66b5f98faf248501137d282607b88c495ed24086d4e1",
+    "exists": true
+  },
+  {
+    "file": "img/coffee-cupping-sensory-web.webp",
+    "type": "Photo",
+    "alt": "Illustration: a tasting table with cupping bowls, spoons, samples and a flavour wheel",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-sensoriel-en.html"
+    ],
+    "width": 1600,
+    "height": 1067,
+    "bytes": 178234,
+    "checksum": "bddda8a569f4ddc146e213ec2ce716c2bd7120a9f110818f8dd50773c0750c4f",
+    "exists": true
+  },
+  {
+    "file": "img/coffee-drying-process-web.webp",
+    "type": "Photo",
+    "alt": "Illustration: drying beds of coffee cherries in full sun",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-post-recolte-en.html"
+    ],
+    "width": 1600,
+    "height": 1067,
+    "bytes": 209744,
+    "checksum": "81bdc1d802212a32886805413ec578b820ece39e6c23a2f05e5f252c9485afca",
+    "exists": true
+  },
+  {
+    "file": "img/coffee-drying-uganda-ccbysa.webp",
+    "type": "Photo",
+    "alt": "Photograph: red coffee cherries spread on drying beds, two women sorting by hand",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-post-recolte-en.html"
+    ],
+    "width": 1200,
+    "height": 900,
+    "bytes": 197938,
+    "checksum": "84db0b0683ea11d9c44c3b06c122d2fcf8f7f84f6d5004412cd2241c483aeefc",
+    "exists": true
+  },
+  {
+    "file": "img/coffee-flower-cc0-800.webp",
+    "type": "Photo",
+    "alt": "Image décorative ou variante responsive, texte alternatif porté par l’image principale",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "index.html"
+    ],
+    "width": 800,
+    "height": 1067,
+    "bytes": 76560,
+    "checksum": "38ba0a62c43eccfce5c9a0ca6149e0c795cc3c48209c606f649c9e340bbe74f5",
+    "exists": true
+  },
+  {
+    "file": "img/coffee-flower-cc0.webp",
+    "type": "Photo",
+    "alt": "Photograph: white flowers of Coffea arabica on their branch",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-botanique-en.html"
+    ],
+    "width": 1200,
+    "height": 1600,
+    "bytes": 137240,
+    "checksum": "f3fb636c04a68c247dae40a98ab98d1d72d5cc9d527844bf9f56c19a154888c2",
+    "exists": true
+  },
+  {
+    "file": "img/drum-roaster-ccbysa.webp",
+    "type": "Photo",
+    "alt": "Photograph: an open drum roaster in a workshop",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-torrefaction-en.html"
+    ],
+    "width": 1200,
+    "height": 900,
+    "bytes": 110046,
+    "checksum": "da9eeccc59cfa8d8baef8192fd2a72952cdbc799f91ae530fb02e64a277a1add",
+    "exists": true
+  },
+  {
+    "file": "img/ethiopian-coffee-ceremony-ccby.jpg",
+    "type": "Photo",
+    "alt": "Photograph: coffee being prepared during a traditional ceremony in Ethiopia",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-histoire-en.html"
+    ],
+    "width": 960,
+    "height": 640,
+    "bytes": 157389,
+    "checksum": "8d7c6f06d910d83a42a085069ac2a2171f57837e821d094b1ad1ca9f4f35caaf",
+    "exists": true
+  },
+  {
+    "file": "img/extraction-diagnostic.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: table of measured trends: bitterness, sourness, sweetness according to strength and yield (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-extraction-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2815,
+    "checksum": "abf0b12818046a172a36dc205c486ef9e90bc0eacecd9c653ffd5ca432f65caf",
+    "exists": true
+  },
+  {
+    "file": "img/extraction-espresso-reperes.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: comparison of the historical SCAA definition and real barista practices in 2017 (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-extraction-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2951,
+    "checksum": "3d2d49ff3b81205dbf4f31fbb4c5930ffccefaf8aee02778c2d27d486ca15eb9",
+    "exists": true
+  },
+  {
+    "file": "img/extraction-golden-cup.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: strength and yield chart, Golden Cup zone highlighted (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-extraction-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2312,
+    "checksum": "55d9b057fda8e8e1bd113090d5761c1dff089c991f09f8cc4e70dafe91ca4370",
+    "exists": true
+  },
+  {
+    "file": "img/extraction-golden-limites.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: two cards: what the standard covers, what it does not cover (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-extraction-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1818,
+    "checksum": "5f5b0c6315fb01568a84bcac606a647596132533664c0bf94a242031643165bf",
+    "exists": true
+  },
+  {
+    "file": "img/extraction-methodes.svg",
+    "type": "Schéma du site",
+    "alt": "Comparison diagram: espresso, filter, French press and moka pot, with their reference points (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-extraction-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 3546,
+    "checksum": "ee25c01a82b78bd29a7b2ac23419410328289f88793801e100a4174d65697381",
+    "exists": true
+  },
+  {
+    "file": "img/extraction-piston-etapes.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: five steps of the French press recipe: preheat, dose, wet, wait, press (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-extraction-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 3534,
+    "checksum": "181130f1e6e030f304be26f8d03022ea83d3b61a53706980090f2bbb4567fdc0",
+    "exists": true
+  },
+  {
+    "file": "img/filiere-donnees-oic.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: world trade flows: exports from producing countries, imports by consuming countries, re-exports (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-filiere-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2152,
+    "checksum": "700eac198c74777c5ff4b3e52a342f98dd67c2d9a3e3073034e409cb10aaf8de",
+    "exists": true
+  },
+  {
+    "file": "img/filiere-prix-oct2026.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: chart of ICO prices October 2026: Colombian Milds 357.85, Other Milds 334.99, Brazilian Naturals 294.49, composite 261.26, Robustas 164.19 US cents per pound",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-filiere-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2516,
+    "checksum": "208d59f45708f96988e45cf1801198e4b728531c33ac29e50c70b0788e63abbe",
+    "exists": true
+  },
+  {
+    "file": "img/histoire-frise.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: timeline of documented landmarks, from the Sufis of Yemen to colonial coffee (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-histoire-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 5005,
+    "checksum": "decb6720b8a6487f27981a987489b8841c8c48fa2e76cbe66e372514f3c1339b",
+    "exists": true
+  },
+  {
+    "file": "img/moka-pot-ccbysa.webp",
+    "type": "Photo",
+    "alt": "Photograph: a disassembled moka pot, lower chamber, filter and collector",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-extraction-en.html"
+    ],
+    "width": 1200,
+    "height": 900,
+    "bytes": 25264,
+    "checksum": "994c6423a75172694226feb77ac51cb2067bd5e955160a5ca7a2d148df6ef02e",
+    "exists": true
+  },
+  {
+    "file": "img/postrecolte-contamination.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: fermented leftovers from the previous day, contamination, degraded batch (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-post-recolte-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2330,
+    "checksum": "d823e18a092301048412f11d19168668baee911e7100976ec88522654fb1df04",
+    "exists": true
+  },
+  {
+    "file": "img/postrecolte-methodes.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram comparing the natural, semi-washed and washed routes, from fruit to green coffee (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-post-recolte-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 4920,
+    "checksum": "5c9daa910da38a978bac35b45f1fc5232c344899b907368513b33b4952ad46ba",
+    "exists": true
+  },
+  {
+    "file": "img/postrecolte-semi-lavee.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: pulping then demucilager without fermentation, about 0.5 litre of water per kg (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-post-recolte-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2332,
+    "checksum": "df350ce448441a092c6a2b43700559286ec7412e7489c4aba0bc2e9509ab76e0",
+    "exists": true
+  },
+  {
+    "file": "img/postrecolte-voie-lavee.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: four steps of the washed route: pulping, fermentation, washing, drying (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-post-recolte-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2699,
+    "checksum": "a6f9ab6bb7eef722e5102e99359bc8e71844264b5943791a627b1f4dfeb3a1af",
+    "exists": true
+  },
+  {
+    "file": "img/sante-cafeine.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: bars for the EFSA 2015 reference values, 400 mg per day for adults, 200 mg single dose, 200 mg in pregnancy (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-sante-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1720,
+    "checksum": "de620868a22af9849dcd8ac7f0731dc068afa7af2bef53c45968a94f959d9c0f",
+    "exists": true
+  },
+  {
+    "file": "img/sante-grossesse-200mg.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: pregnancy: up to 200 mg of caffeine per day according to EFSA (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-sante-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1900,
+    "checksum": "dbab638bc71342e1dc584dce071b67deff6922f72a803f8c2a8c6b9b279e6ba2",
+    "exists": true
+  },
+  {
+    "file": "img/sante-ochratoxine-limites.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: ochratoxin A: 3 µg/kg roasted coffee beans and ground, 5 µg/kg soluble coffee (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-sante-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2134,
+    "checksum": "24a21c72ac4e1ca8c52fdb0a300e177ffa043a5a77afee222b7f05670ff0ac06",
+    "exists": true
+  },
+  {
+    "file": "img/schema-lecture-chapitre-afrique-en.svg",
+    "type": "Schéma du site",
+    "alt": "Africa / Benin / West Africa",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-afrique-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1138,
+    "checksum": "e597e7df1a4dabbe9aae18406b440d54bed63a0a99a4e912b8e370e4bf135cbf",
+    "exists": true
+  },
+  {
+    "file": "img/schema-lecture-chapitre-agronomie-en.svg",
+    "type": "Schéma du site",
+    "alt": "Where is it grown? / Which species? / Which climate scenario?",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-agronomie-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1210,
+    "checksum": "b10ec12fcc77fce8e4a3f822f412ebecc4d5913bc5c0d38f46cc20a837e4419c",
+    "exists": true
+  },
+  {
+    "file": "img/schema-lecture-chapitre-botanique-en.svg",
+    "type": "Schéma du site",
+    "alt": "Genus Coffea / C. canephora + C. eugenioides / C. arabica",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-botanique-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1192,
+    "checksum": "7021cb385f45a172ef1156e2d9eb4bc43c54805f27d3d92f82aace2f019da654",
+    "exists": true
+  },
+  {
+    "file": "img/schema-lecture-chapitre-extraction-en.svg",
+    "type": "Schéma du site",
+    "alt": "Strength / Extraction yield / Brewing conditions",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-extraction-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1176,
+    "checksum": "d538d436a915e7ec379b18a74bf92e2f9c59f4370a3e92f3b7b50381bcf689f0",
+    "exists": true
+  },
+  {
+    "file": "img/schema-lecture-chapitre-extraction.svg",
+    "type": "Schéma du site",
+    "alt": "Concentration / Rendement d’extraction / Conditions de préparation",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-extraction.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1216,
+    "checksum": "de50325d4ea435a20759c2d627650aeab6a8beb5ac4a9f8d6e7a2a91f9d70ebe",
+    "exists": true
+  },
+  {
+    "file": "img/schema-lecture-chapitre-filiere-en.svg",
+    "type": "Schéma du site",
+    "alt": "Production / Trade / Consumption",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-filiere-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1141,
+    "checksum": "db1327e4eea4f95c9f631b5eda921a94e7cddda9d17e260399d2e80c59bb3348",
+    "exists": true
+  },
+  {
+    "file": "img/schema-lecture-chapitre-histoire-en.svg",
+    "type": "Schéma du site",
+    "alt": "East Africa / Yemen / Europe",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-histoire-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1144,
+    "checksum": "4fe621ef13c76cfdec881bb3b1b0274ef4703bffb2a7760e2aafdae179576e52",
+    "exists": true
+  },
+  {
+    "file": "img/schema-lecture-chapitre-post-recolte-en.svg",
+    "type": "Schéma du site",
+    "alt": "Natural / Semi-washed / Washed",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-post-recolte-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1146,
+    "checksum": "6d19a1c34b32004c7d803540878b24cd18b407521811ca4fbdeb9588cbef0391",
+    "exists": true
+  },
+  {
+    "file": "img/schema-lecture-chapitre-sante-en.svg",
+    "type": "Schéma du site",
+    "alt": "Who was studied? / Single dose or daily intake? / What does the source conclude?",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-sante-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1245,
+    "checksum": "39b6a73cff2012e6ed58ca8ad1981f7bbc1cedec36e3bd0a7fb9e39fd6f817fe",
+    "exists": true
+  },
+  {
+    "file": "img/schema-lecture-chapitre-sensoriel-en.svg",
+    "type": "Schéma du site",
+    "alt": "Aroma and flavour / Texture / Aftertaste",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-sensoriel-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1160,
+    "checksum": "1c27ee36e3ac28bebe1ba00bc446ea14d93db890489c40f30b017c4a03d4cdc3",
+    "exists": true
+  },
+  {
+    "file": "img/schema-lecture-chapitre-torrefaction-en.svg",
+    "type": "Schéma du site",
+    "alt": "First crack / Further development / Second crack",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-torrefaction-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1183,
+    "checksum": "c82decf0fb3dfb8ac1213f4270712e8ae67b6f0d7a73371add5a772c56bd7ad5",
+    "exists": true
+  },
+  {
+    "file": "img/schema-parcours-guide-amenagement.svg",
+    "type": "Schéma du site",
+    "alt": "Dans l’ordre : Relever le local, puis Tracer les circulations, puis Confirmer les contraintes.",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1426,
+    "checksum": "67f6dfd44899fcef1a339930c0d531406fa4ed3bf23e71d5d900c437be3ef47d",
+    "exists": true
+  },
+  {
+    "file": "img/schema-parcours-guide-cotonou.svg",
+    "type": "Schéma du site",
+    "alt": "Dans l’ordre : Comparer les quartiers, puis Recalculer le seuil, puis Vérifier avant de payer.",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "creer-un-cafe-cotonou.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1424,
+    "checksum": "f8e211d228cbb8cd5cd6ee8684408aa05fddda1cdbbc7183b5c616d907dff905",
+    "exists": true
+  },
+  {
+    "file": "img/schema-parcours-guide-micro-budget.svg",
+    "type": "Schéma du site",
+    "alt": "Dans l’ordre : Choisir une hypothèse, puis Vérifier le lieu, puis Refaire le calcul.",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "creer-un-cafe-micro-budget.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1408,
+    "checksum": "da9b7339a8cbf5f2d56ecf07c7fb259a2782f3c2501d54cf2c9894fb4ca3e10b",
+    "exists": true
+  },
+  {
+    "file": "img/schema-parcours-guide-terrain.svg",
+    "type": "Schéma du site",
+    "alt": "Dans l’ordre : Observer la demande, puis Vérifier les formalités, puis Suivre la marge.",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1415,
+    "checksum": "138ed93c60b32c36655cae7904904ca94d18ae2714d16c5f4f2698a31a8b3fbe",
+    "exists": true
+  },
+  {
+    "file": "img/sensoriel-cupping.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: steps of the cupping protocol, dose, water, crust and tasting (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-sensoriel-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2189,
+    "checksum": "bd5a56a4ee946b598b5273ee9ad1d542c87589c691be51d71522764388a6ae3d",
+    "exists": true
+  },
+  {
+    "file": "img/sensoriel-defauts-vert.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: definition of a green coffee defect under the SCA standard and FAO classification systems (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-sensoriel-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1955,
+    "checksum": "a673910da946a1ab46ea7c7f8d31c94d18368f76f73d6763f2089e1b65b54ccc",
+    "exists": true
+  },
+  {
+    "file": "img/sensoriel-roue-dates.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: timeline, 1995 publication of the flavour wheel, 2016 update with World Coffee Research (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-sensoriel-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 1925,
+    "checksum": "c1dacd43c64892274d34ab3734608a85385fe61b9fb75412a5a0e1527bf60c7f",
+    "exists": true
+  },
+  {
+    "file": "img/shade-coffee-guatemala-pd.webp",
+    "type": "Photo",
+    "alt": "Photograph: coffee trees grown under dense forest cover",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-agronomie-en.html"
+    ],
+    "width": 1200,
+    "height": 814,
+    "bytes": 212292,
+    "checksum": "a504cb63df7e50487564e1d6227678c1e86dca99a35edee3bebd25958e2d7bca",
+    "exists": true
+  },
+  {
+    "file": "img/tasse-vapeur-affiche.webp",
+    "type": "Photo",
+    "alt": "Illustration d’une tasse de café avec une branche de caféier.",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "index.html"
+    ],
+    "width": 640,
+    "height": 360,
+    "bytes": 6302,
+    "checksum": "99557dbc007092625107732dbde89129fb62016634e5b7b7891376ee45717fcd",
+    "exists": true
+  },
+  {
+    "file": "img/torrefaction-degazage.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: coffee bean: gases released during roasting, some remain trapped (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-torrefaction-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 2272,
+    "checksum": "85b6fe035a6b307043b44879d2c49ef17fafec5faa6a609e1100103ab91d88f3",
+    "exists": true
+  },
+  {
+    "file": "img/torrefaction-etapes.svg",
+    "type": "Schéma du site",
+    "alt": "Diagram: reference stages of roasting, from green bean to second crack (labels in French)",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-torrefaction-en.html"
+    ],
+    "width": null,
+    "height": null,
+    "bytes": 3259,
+    "checksum": "c074ebdb87d30b6688b258e1bc2830e78021f14b06d9dfea00a78f7ddbd6d78d",
+    "exists": true
+  },
+  {
+    "file": "img/v60-pourover-ccby.webp",
+    "type": "Photo",
+    "alt": "Photograph: wet ground coffee in a V60 filter, seen from above",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-extraction-en.html"
+    ],
+    "width": 1200,
+    "height": 675,
+    "bytes": 53994,
+    "checksum": "60527c7c256a568c22584ccc581c4a356272d658c7086d11b3d15631450b2344",
+    "exists": true
+  },
+  {
+    "file": "img/zagnanado-1930-arachide.webp",
+    "type": "Photo",
+    "alt": "Black-and-white photograph: rows of adult coffee trees and, in the background, a person standing and palm trees",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-afrique-en.html"
+    ],
+    "width": 640,
+    "height": 1091,
+    "bytes": 183962,
+    "checksum": "268427ff225c7d9b33b154b7f64c084f604a358813eddbceb9d041af6f40e3c3",
+    "exists": true
+  },
+  {
+    "file": "img/zagnanado-1930-jeunes-cafeiers.webp",
+    "type": "Photo",
+    "alt": "Black-and-white photograph: a man standing among young coffee trees, with palm trees in the background",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-afrique-en.html"
+    ],
+    "width": 1000,
+    "height": 577,
+    "bytes": 138952,
+    "checksum": "c107694d31d54d3029721414f4f7d5587d1ad06eab6990effe09bcea5f22d5ce",
+    "exists": true
+  },
+  {
+    "file": "img/zagnanado-1930-palmeraie.webp",
+    "type": "Photo",
+    "alt": "Black-and-white photograph: coffee trees at the foot of oil palms, with people standing in the background",
+    "caption": "à documenter",
+    "author": "à documenter",
+    "license": "à documenter",
+    "sourceUrl": "à documenter",
+    "consultedAt": "2026-12-23",
+    "pages": [
+      "chapitre-afrique-en.html"
+    ],
+    "width": 1000,
+    "height": 579,
+    "bytes": 172396,
+    "checksum": "99bb3f7755836c7820e562f9250359ffa82b088a372722f3a0650e2fc7728fb4",
+    "exists": true
+  }
+]
