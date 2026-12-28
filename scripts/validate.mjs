@@ -38,8 +38,8 @@ if (!/id="cafebot"/.test(html) || !/id="dictionnaire"/.test(html) || !/id="benin
 if (!/local-assistant\.js/.test(`${html}\n${app}`) || !/app\.js/.test(html) || !/dictionary-v4\.js/.test(`${html}\n${app}`) || !/(atlas|b-[0-9a-f]{10})\.css/.test(html)) fail('Scripts ou styles frontend autonomes absents.');
 if ((read('styles.css').match(/@import\s+url\([^)]*fonts\.googleapis/gi) || []).length) fail('Les polices ne doivent pas être importées deux fois.');
 if (/backend-client\.js|\/api\/|vercel\.app/i.test(`${html}\n${app}`)) fail('Référence serveur externe détectée dans le frontend.');
-const allowedDeps = new Set(['@edgeone/pages-blob']);
-if (pkg.dependencies && Object.keys(pkg.dependencies).some(name => !allowedDeps.has(name))) fail('Le site statique ne doit pas exiger de dépendance runtime autre que le stockage Blob EdgeOne.');
+if (pkg.dependencies && Object.keys(pkg.dependencies).length) fail('Le site statique ne doit pas exiger de dépendance runtime applicative.');
+if (exists('functions/api/stats.js') || exists('cloud-functions/api/stats.js') || exists('blob-features.js')) fail('Ancienne API EdgeOne ou interface de statistiques serveur encore présente.');
 if (!pkg.scripts?.test?.includes('tests/*.test.mjs')) fail('La commande de test doit couvrir toutes les suites Node.');
 ok('Architecture statique, SEO minimal et parcours critiques cohérents.');
 
