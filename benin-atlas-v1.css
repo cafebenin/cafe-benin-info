@@ -19,3 +19,16 @@
 .at-files summary,.at-layout summary{cursor:pointer;font-weight:650}
 .at-layer[hidden]{display:none!important}
 @media(max-width:760px){.at-layout{grid-template-columns:1fr}.at-directory{columns:1}}
+
+/* Couche active : la géométrie des communes reste visible dans chaque vue. */
+.cb-atlas[data-active-layer="admin"] .at-pole-lines,.cb-atlas[data-active-layer="admin"] .at-program-symbols,.cb-atlas[data-active-layer="admin"] .at-statusdots{display:none}
+.cb-atlas[data-active-layer="poles"] .at-dept-lines,.cb-atlas[data-active-layer="poles"] .at-program-symbols,.cb-atlas[data-active-layer="poles"] .at-statusdots{display:none}
+.cb-atlas[data-active-layer="poles"] .at-commune{fill:#e9dfcc;stroke:#9b8464}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="ne"]{fill:#c58b50}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="no"]{fill:#8caa91}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="ct"]{fill:#d7b86d}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="so"]{fill:#c98c82}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="se"]{fill:#8ea8c4}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="gn"]{fill:#a99ac5}
+.cb-atlas[data-active-layer="program"] .at-dept-lines,.cb-atlas[data-active-layer="program"] .at-pole-lines,.cb-atlas[data-active-layer="program"] .at-statusdots{display:none}
+.cb-atlas[data-active-layer="status"] .at-dept-lines,.cb-atlas[data-active-layer="status"] .at-pole-lines,.cb-atlas[data-active-layer="status"] .at-program-symbols{display:none}
