@@ -1,0 +1,732 @@
+{
+  "schema_version": 1,
+  "generated_from_repository_tree": "audit/production-integrity-2026-12",
+  "note": "Inventaire technique des fichiers image présents. Les crédits et licences doivent être vérifiés dans les notices de sources avant toute réutilisation.",
+  "images": [
+    {
+      "path": "img/afrique-ouest-production.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/afrique-poids-monde.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/afrique-usda-2025.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/agronomie-altitude.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/agronomie-climat-ethiopie.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/agronomie-climat.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/agronomie-pluie.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/agronomie-recolte-4-systemes.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-circuits.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-comptoir.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-credit.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-lumiere-plan.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-lux.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-parcours.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-passants.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-plan.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-population.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-prises.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-puissances.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/amenagement-surfaces.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/arabica-canephora-botany-web-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/arabica-canephora-botany-web.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/atlas-benin-field-notebook-web-700.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/atlas-benin-field-notebook-web.jpg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/atlas-benin-field-notebook-web.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/atlas-brewing-geometry-web-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/atlas-brewing-geometry-web.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/atlas-hero-living-coffee-web-1400.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/atlas-hero-living-coffee-web-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/atlas-hero-living-coffee-web.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/atlas-roast-microscopy-web.jpg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/benin-coffee-dawn.jpg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/benin-production-reperes.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/botanique-especes-menacees.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/botanique-hybridation.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/botanique-rouille-crise.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/botanique-varietes-rouille.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/cafe-scene-generated.jpg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/cafe-scene-hero.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-agronomie-700.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-agronomie.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-botanique-700.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-botanique.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-extraction-700.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-extraction.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-histoire-700.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-histoire.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-postrecolte-700.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-postrecolte.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-professionnels-700.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-professionnels.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-sante-700.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-sante.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-sensoriel-700.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-sensoriel.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-torrefaction-700.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ch-torrefaction.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee-chain-diagram.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee-cherries-generated.jpg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee-cherry-anatomy.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee-cupping-sensory-web-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee-cupping-sensory-web.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee-drying-process-web-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee-drying-process-web.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee-drying-uganda-ccbysa-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee-drying-uganda-ccbysa.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee-flower-cc0-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee-flower-cc0.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee_beans_macro.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/coffee_shop_cotonou.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/cotonou-calendrier.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/cotonou-credits.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/cotonou-demarches.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/cotonou-echelle.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/cotonou-financement.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/cotonou-quartiers.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/cotonou-resultat.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/cotonou-risques.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/cotonou-seuil.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/drum-roaster-ccbysa-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/drum-roaster-ccbysa.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/ethiopian-coffee-ceremony-ccby.jpg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/evidence-ladder.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/extraction-diagnostic.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/extraction-espresso-reperes.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/extraction-flow.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/extraction-golden-cup.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/extraction-golden-limites.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/extraction-methodes.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/extraction-piston-etapes.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/filiere-donnees-oic.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/filiere-prix-oct2026.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/hero-bg.jpg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/histoire-frise.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/icon-192.png",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/icon-512.png",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/manual-brew-generated.jpg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/microbudget-budget.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/microbudget-cup.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/microbudget-day.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/microbudget-ladder.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/microbudget-payback.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/microbudget-profit.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/microbudget-stand.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/moka-pot-ccbysa-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/moka-pot-ccbysa.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/postrecolte-contamination.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/postrecolte-methodes.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/postrecolte-semi-lavee.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/postrecolte-voie-lavee.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/premium_coffee_pour.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/roasting-generated.jpg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/sante-cafeine.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/sante-grossesse-200mg.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/sante-ochratoxine-limites.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/sensoriel-cupping.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/sensoriel-defauts-vert.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/sensoriel-roue-dates.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/shade-coffee-guatemala-pd-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/shade-coffee-guatemala-pd.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/social-card.jpg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/social-card.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-budget.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-calc.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-days.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-flux.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-gonogo.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-landed.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-legal.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-levels.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-road.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-smig.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-trip.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/terrain-zones.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/torrefaction-degazage.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/torrefaction-etapes.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/v14_atlas_world.jpg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/v60-pourover-ccby-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/v60-pourover-ccby.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/varietes-reperes.svg",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/zagnanado-1930-arachide.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/zagnanado-1930-jeunes-cafeiers-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/zagnanado-1930-jeunes-cafeiers.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/zagnanado-1930-palmeraie-800.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    },
+    {
+      "path": "img/zagnanado-1930-palmeraie.webp",
+      "credit_status": "à vérifier",
+      "license_status": "à vérifier"
+    }
+  ]
+}
