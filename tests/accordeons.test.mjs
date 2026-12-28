@@ -15,8 +15,8 @@ test('Accordéons : assets chargés sur les pages longues, carte non touchée', 
     assert.match(read(page), /<script src="accordeons\.js" defer><\/script>/, page);
   }
   assert.match(read('carte-benin.html'), /accordeons\.css/); assert.match(read('carte-benin.html'), /accordeons\.js/);
-  const compteurs = JSON.parse(read('compteurs.json'));
-  assert.deepEqual([compteurs.termes, compteurs.chapitres, compteurs.outils], [310, 10, 13]);
+  // Les anciens compteurs statiques ont été retirés avec le backend EdgeOne.
+  assert.doesNotMatch(read('index.html'), /compteurs\.json/);
 });
 
 test('Accordéons : motif APG, hash, impression, reduced-motion, tout déplier/replier', () => {
