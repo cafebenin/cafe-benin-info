@@ -1,14 +1,17 @@
 'use strict';
 
-const SHELL_CACHE = 'cafe-benin-shell-v116';
-const RUNTIME_CACHE = 'cafe-benin-runtime-v116';
+const SHELL_CACHE = 'cafe-benin-shell-v137';
+const RUNTIME_CACHE = 'cafe-benin-runtime-v137';
 const MAX_RUNTIME_ENTRIES = 140;
 const scopeUrl = new URL(self.registration.scope);
 const shellFiles = [
   './', './index.html', './site.webmanifest', './favicon.svg', './404.html',
   './styles.css', './v4.css', './motion.css', './theme.css', './polish.css',
-  './portal.css', './atlas.css', './fonts.css', './fonts/dm-sans-latin.woff2', './fonts/dm-sans-latin-ext.woff2', './fonts/cormorant-garamond-latin.woff2', './fonts/cormorant-garamond-latin-ext.woff2', './app.js', './dictionary-v4.js', './local-assistant.js', './ask-cafe.js', './ask-cafe.js?v=local-only-109',
-  './experience.css', './premium.css', './print.css', './print-support.js', './content-index.js', './english-tools.js', './lang.js', './guide-nav.js', './cookie-consent.js', './cookie-consent.css', './search-fallback.js', './redesign.js', './redesign.css', './menu.css', './menu.js', './explorer.js', './map.js', './tools.js', './sitemap.xml', './da-traversee.css', './da-traversee.js', './compagnons-du-cafe.html', './parcours-7-jours.html', './parcours-7-jours-en.html', './carnet-terrain-benin.html', './serie-video-compagnons.html', './p1p2.css', './p1p2.js'
+  './portal.css', './atlas.css', './fonts.css', './fonts/dm-sans-latin.woff2', './fonts/dm-sans-latin-ext.woff2', './fonts/cormorant-garamond-latin.woff2', './fonts/cormorant-garamond-latin-ext.woff2', './app.js', './app.js?v=restructure-6', './dictionary-v4.js', './local-assistant.js', './ask-cafe.js', './ask-cafe.js?v=local-only-109',
+  './experience.css', './premium.css', './print.css', './print-support.js', './content-index.js', './english-tools.js', './lang.js', './lang.js?v=restructure-1', './guide-nav.js', './cookie-consent.js', './cookie-consent.css', './search-fallback.js', './redesign.js', './redesign.css', './menu.css', './menu.css?v=restructure-3', './restructure.css?v=restructure-11', './site-search.js?v=4', './home-navigation.js', './b-86d791fc45.css', './plan-du-site.html', './menu.js', './menu.js?v=restructure-4', './explorer.js', './map.js', './tools.js', './sitemap.xml', './da-traversee.css', './da-traversee.js', './compagnons-du-cafe.html',
+  './guide-parcours-v1.css', './guide-checklist-v1.js',
+  './illustrations-motion.css?v=1', './illustrations-motion.js?v=1', './img/tasse-vapeur-affiche.webp', './carte-benin.html', './benin-atlas-v1.css', './benin-atlas-v1.js', './data/benin-communes-poles-2026.csv',
+  './parcours-7-jours.html', './parcours-7-jours-en.html', './carnet-terrain-benin.html', './serie-video-compagnons.html', './auteur-methode.html', './p1p2.css', './p1p2.js', './accordeons.css', './accordeons.js', './illustrations-plus.css?v=20261220', './motion-plus.css', './motion-plus.js'
 ];
 
 function isInsideScope(url) {
@@ -57,9 +60,6 @@ self.addEventListener('install', event => {
             try {
               const loc = new URL(match[1].trim(), scopeUrl);
               if (loc.origin === scopeUrl.origin) return isInsideScope(loc) ? loc : null;
-              // Le sitemap liste le domaine canonique : sur une autre origine du meme site
-              // (ex. edgeone.dev), on rebase le nom de page dans la portee courante.
-              // Le site est plat : chaque page est au niveau de la racine de portee.
               const rel = loc.pathname.endsWith('/') ? './' : loc.pathname.split('/').pop();
               if (!rel) return null;
               const rebased = new URL(rel, scopeUrl);
@@ -72,7 +72,6 @@ self.addEventListener('install', event => {
     } catch {
       // Le cache applicatif essentiel reste disponible sans sitemap.
     }
-    // Cette mise à jour de confidentialité remplace l’ancien cache dès qu’elle est prête.
     await self.skipWaiting();
   })());
 });
@@ -109,17 +108,12 @@ async function networkFirst(request) {
 }
 
 async function matchCurrentCaches(request, options) {
-  // Ne chercher que dans les caches de CETTE version du service worker :
-  // caches.match() global pourrait resservir une entree d'un ancien cache
-  // qui aurait survecu au nettoyage d'activation.
   const shell = await caches.open(SHELL_CACHE);
   const runtime = await caches.open(RUNTIME_CACHE);
   return (await shell.match(request, options)) || (await runtime.match(request, options));
 }
 
 async function matchStatic(request) {
-  // Une URL avec paramètre de version (?v=…) exige une correspondance exacte :
-  // sinon une ancienne version du fichier serait servie après une mise à jour.
   if (new URL(request.url).search) return matchCurrentCaches(request);
   return (await matchCurrentCaches(request)) || (await matchCurrentCaches(request, { ignoreSearch: true }));
 }
@@ -131,7 +125,6 @@ async function staleWhileRevalidate(request) {
     return response;
   });
   if (cached) {
-    // Met à jour le cache en arrière-plan sans bloquer l'affichage.
     update.catch(() => {});
     return cached;
   }
@@ -146,7 +139,6 @@ self.addEventListener('fetch', event => {
   const url = new URL(request.url);
   if (!isInsideScope(url)) return;
 
-  // Protège aussi un onglet qui exécute encore l’ancien assistant.
   if (url.pathname === new URL('api/ai', scopeUrl).pathname) {
     event.respondWith(new Response('{"error":"disabled"}', { status: 410, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } }));
     return;
@@ -163,3 +155,5 @@ self.addEventListener('fetch', event => {
     event.respondWith(staleWhileRevalidate(request));
   }
 });
+
+/* cafe-benin-2026-12-28-audit */

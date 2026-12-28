@@ -1,0 +1,34 @@
+/* Présentation de l'atlas territorial intégré à carte-benin.html. */
+.cb-atlas{--at-accent:#a56b2c;--at-ink:var(--text,#29231d);--at-muted:var(--text-2,#746b60);color:var(--at-ink)}
+.at-head{max-width:62rem;margin:0 auto 1.25rem}
+.at-kicker{font-size:.72rem;letter-spacing:.13em;font-weight:750;color:var(--at-accent)}
+.at-timestamp{font-size:.85rem;color:var(--at-muted)}
+.at-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.at-tabs button{border:1px solid var(--border,#ddd);border-radius:999px;padding:.55rem .9rem;background:var(--surface,#fff);color:inherit}
+.at-tabs button[aria-pressed=true]{background:var(--at-ink);color:var(--surface,#fff);border-color:var(--at-ink)}
+.at-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(16rem,.7fr);gap:1.25rem;align-items:start}
+.at-figure{margin:0;padding:.75rem;border:1px solid var(--border,#ddd);border-radius:14px;background:var(--surface,#fff)}
+.at-map{display:block;width:100%;height:auto;max-height:46rem}
+.at-context{fill:currentColor;opacity:.65;font-size:10px}
+.at-outline{fill:#e9dfcc;stroke:#8a7559;stroke-width:1.2}
+.at-files{min-width:0}
+.at-directory{columns:2;padding-left:1.2rem}
+.at-directory li{break-inside:avoid;margin:.2rem 0}
+.at-directory span{color:var(--at-muted);font-size:.82em}
+.at-files details,.at-layout details{border:1px solid var(--border,#ddd);border-radius:10px;padding:.8rem;margin-block:.6rem}
+.at-files summary,.at-layout summary{cursor:pointer;font-weight:650}
+.at-layer[hidden]{display:none!important}
+@media(max-width:760px){.at-layout{grid-template-columns:1fr}.at-directory{columns:1}}
+
+/* Couche active : la géométrie des communes reste visible dans chaque vue. */
+.cb-atlas[data-active-layer="admin"] .at-pole-lines,.cb-atlas[data-active-layer="admin"] .at-program-symbols,.cb-atlas[data-active-layer="admin"] .at-statusdots{display:none}
+.cb-atlas[data-active-layer="poles"] .at-dept-lines,.cb-atlas[data-active-layer="poles"] .at-program-symbols,.cb-atlas[data-active-layer="poles"] .at-statusdots{display:none}
+.cb-atlas[data-active-layer="poles"] .at-commune{fill:#e9dfcc;stroke:#9b8464}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="ne"]{fill:#c58b50}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="no"]{fill:#8caa91}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="ct"]{fill:#d7b86d}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="so"]{fill:#c98c82}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="se"]{fill:#8ea8c4}
+.cb-atlas[data-active-layer="poles"] .at-commune[data-pole="gn"]{fill:#a99ac5}
+.cb-atlas[data-active-layer="program"] .at-dept-lines,.cb-atlas[data-active-layer="program"] .at-pole-lines,.cb-atlas[data-active-layer="program"] .at-statusdots{display:none}
+.cb-atlas[data-active-layer="status"] .at-dept-lines,.cb-atlas[data-active-layer="status"] .at-pole-lines,.cb-atlas[data-active-layer="status"] .at-program-symbols{display:none}

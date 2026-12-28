@@ -62,9 +62,9 @@ test('P1/P2 SEO partage : FAQ réelle, og:image:alt partout, partage sans tracke
   assert.match(read('index.html'), /atlas-hero-living-coffee-web-1400\.webp 1400w/);
 });
 
-test('P2 PWA : nouvelles pages en cache shell v116, sitemap et plan à jour', () => {
+test('P2 PWA : nouvelles pages en cache shell v137, sitemap et plan à jour', () => {
   const sw = read('sw.js');
-  assert.match(sw, /cafe-benin-shell-v116/);
+  assert.match(sw, /cafe-benin-shell-v137/);
   for (const page of ['parcours-7-jours.html', 'parcours-7-jours-en.html', 'carnet-terrain-benin.html', 'serie-video-compagnons.html', 'p1p2.css', 'p1p2.js']) {
     assert.ok(sw.includes(page), page);
   }

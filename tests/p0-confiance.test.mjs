@@ -8,7 +8,7 @@ const types = html => jsonLd(html).flatMap(d => (d['@graph'] || [d]).map(x => x[
 
 test('P0 auteur-methode : auteur, méthode, limites et contacts publics seulement', () => {
   const html = read('auteur-methode.html');
-  assert.match(html, /Kevin, médecin oncologue/);
+  assert.match(html, /Kevin, médecin formé en oncologie clinique/);
   assert.match(html, /id="methode"/);
   assert.match(html, /id="relecture"/);
   assert.match(html, /kevingiscard93@outlook\.com/);
@@ -50,7 +50,7 @@ test('P0 schema WebSite/Organization/Person accueil et auteur', () => {
 test('P0 sitemap et robots : auteur-methode déclarée, dates à jour', () => {
   const sitemap = read('sitemap.xml');
   assert.match(sitemap, /<loc>https:\/\/cafe-benin\.pages\.dev\/auteur-methode<\/loc><lastmod>2026-12-16<\/lastmod>/);
-  assert.match(sitemap, /<loc>https:\/\/cafe-benin\.pages\.dev\/<\/loc><lastmod>2026-12-16<\/lastmod>/);
+  assert.match(sitemap, /<loc>https:\/\/cafe-benin\.pages\.dev\/<\/loc><lastmod>2026-12-20<\/lastmod>/);
   assert.match(read('robots.txt'), /Sitemap: https:\/\/cafe-benin\.pages\.dev\/sitemap\.xml/);
 });
 
