@@ -24,7 +24,7 @@
     u.setAttribute('data-domains', 'cafe-benin.pages.dev');
     u.setAttribute('data-do-not-track', 'true');
     document.head.appendChild(u);
-    const b=document.createElement('script');b.defer=true;b.src='blob-features.js?v=2';document.head.appendChild(b);
+    // Les compteurs, votes, avis et signalements serveur sont désactivés : aucune API EdgeOne n'est appelée.
   };
   window.cbLoadStats = load;
   load();
