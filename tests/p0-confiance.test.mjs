@@ -8,7 +8,7 @@ const types = html => jsonLd(html).flatMap(d => (d['@graph'] || [d]).map(x => x[
 
 test('P0 auteur-methode : auteur, méthode, limites et contacts publics seulement', () => {
   const html = read('auteur-methode.html');
-  assert.match(html, /Kevin, médecin oncologue/);
+  assert.match(html, /Kevin, médecin formé en oncologie clinique/);
   assert.match(html, /id="methode"/);
   assert.match(html, /id="relecture"/);
   assert.match(html, /kevingiscard93@outlook\.com/);
