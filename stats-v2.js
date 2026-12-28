@@ -29,6 +29,6 @@
   window.cbLoadStats = load;
   load();
 })();
-// Compteur de vues chargé uniquement après consentement, dans load().
+// Mesure d’audience chargée uniquement après consentement, dans load().
 // Animations décoratives (désactivées si « réduire les animations »).
 (() => { const s = document.createElement('script'); s.defer = true; s.src = 'animations.js?v=1'; document.head.appendChild(s); })();
