@@ -15,8 +15,8 @@ concurrency:
   cancel-in-progress: true
 
 # Ce workflow exécute uniquement les contrôles qualité du dépôt.
-# Il ne publie ni sur GitHub Pages ni sur Tencent EdgeOne.
-# La publication publique EdgeOne est configurée séparément dans la console Tencent.
+# Il ne publie sur aucune plateforme d’hébergement.
+# La production est Cloudflare Pages ; sa publication est configurée dans le projet Cloudflare.
 jobs:
   validate:
     runs-on: ubuntu-latest
