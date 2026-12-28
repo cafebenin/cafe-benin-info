@@ -1,34 +1,26 @@
-# Sécurité et confidentialité
+# Sécurité et confidentialité — Café Bénin Info
 
-## Version actuellement publiée
+## État de production vérifié
 
-La branche main contient un site statique sans authentification visiteur ni serveur applicatif. Aucun compte, session, cookie applicatif, jeton d’accès, API métier, base de données ou secret d’exécution n’est utilisé par le code chargé par index.html.
+Café Bénin Info est un site statique servi par Cloudflare Pages (`https://cafe-benin.pages.dev/`). Aucun compte visiteur, cookie applicatif, base de données SQL (D1) ni API de stockage EdgeOne n'est actif.
 
-| Surface | État et mesure |
-|---|---|
-| Données locales | Thème cb-theme et favoris cb-favorites enregistrés uniquement dans le localStorage du navigateur. |
-| Assistant et recommandations | Calculs locaux; aucun prompt n’est envoyé à un fournisseur d’IA. |
-| Contribution | Le formulaire prépare un mailto; l’envoi et la conservation relèvent du logiciel e-mail du visiteur. |
-| CI | Le workflow de validation reçoit contents: read. |
-| Publication Pages | Seul le job deploy reçoit pages: write et id-token: write; le jeton OIDC de déploiement est temporaire. |
-| Dépendances | package-lock.json, npm ci --ignore-scripts, npm audit et mises à jour Dependabot. |
-| Runtime | Les scripts applicatifs n’utilisent pas fetch, XMLHttpRequest, WebSocket, eval ou document.write. |
+| Surface | Mesure active |
+| :--- | :--- |
+| Transport | HTTPS obligatoire + `Strict-Transport-Security: max-age=31536000; includeSubDomains` |
+| En-têtes HTTP (`_headers`) | `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()`, `frame-ancestors 'none'` |
+| Content-Security-Policy | `default-src 'self'`, `base-uri 'self'`, `form-action 'self' mailto:`, scripts/polices autorisés explicitement (`gc.zgo.at`, `cloud.umami.is`, Google Fonts). `'unsafe-inline'` reste requis tant que les scripts inline historiques ne sont pas externalisés. |
+| Polices | Auto-hébergées dans `fonts/` (`woff2`). |
+| Données locales | Thème et préférences enregistrés uniquement dans le navigateur (`localStorage`). |
+| Dépendances | `package-lock.json`, `npm ci --ignore-scripts`, `npm run check:security` (`npm audit` 0 vulnérabilité haute/critique). |
+| Secrets | Zéro secret dans le dépôt. `.env.example` ne contient que des commentaires. Les jetons Cloudflare doivent résider exclusivement dans les *Repository secrets* GitHub. |
 
-Le site charge la police DM Sans depuis Google Fonts. Ce chargement constitue une requête réseau vers Google; il n’y a pas d’outil d’analytics tiers intégré. Pour une politique sans requête tierce, il faudra héberger localement une police dont la licence autorise cet usage.
+## Exposition de fichiers techniques (corrigée par le packaging `dist/`)
 
-## Ancienne API Vercel et branches V2/V3
+L'audit du 28 décembre 2026 a confirmé que `/edgeone.json`, `/vercel.json`, `/package.json`, `/.env.example`, `/moderation/` et `/blob-features.js` répondaient encore en HTTP 200 sur la production `v136`. Le job `deploy-cloudflare-pages` de `.github/workflows/validate.yml` exclut explicitement tous les fichiers de configuration et d'outillage de `dist/`, puis vérifie qu'ils retournent `404` après publication.
 
-Les anciennes versions contiennent des fonctions serverless pour les commentaires et l’IA. Elles ne font pas partie de main. Le client public observé sur cafe-benin-info.vercel.app appelle des routes /api et ne fournit ni en-tête Authorization ni cookie. L’ancienne source V3 accepte des soumissions publiques, annonce Access-Control-Allow-Origin: * et ne met en place ni authentification, ni limitation de débit.
+## Gestion d'incident
 
-CORS ne protège pas une API. Le fichier SQL V3 autorise toute insertion de commentaire, tandis que la clé anon Supabase n’est pas une identité d’utilisateur. Les handlers attendent des variables côté serveur comme GEMINI_API_KEY, SUPABASE_URL, SUPABASE_KEY, GMAIL_USER et GMAIL_PASSWORD; ne placez jamais ces secrets dans le navigateur ou dans le dépôt. L’URL Ollama par défaut localhost n’est pas joignable depuis une fonction cloud.
-
-Mise à jour du 28 novembre 2026 : le projet Vercel cafe-benin-info a été supprimé, ainsi que la copie GitHub Pages. L'ancienne API publique (routes /api) n'est donc plus en ligne. Le seul site officiel est EdgeOne, sans backend.
-
-Avant tout retour à un backend, il faudra ajouter une authentification adaptée aux visiteurs et aux actions d’administration, des règles de lecture/écriture strictes, une validation de taille et de contenu, une protection contre le spam et les abus, une politique de conservation/suppression des e-mails, une gestion des erreurs sans divulgation de détails internes, ainsi qu’une revue des coûts d’IA.
-
-## Prévention des fuites
-
-- Les fichiers .env et .env.* sont ignorés par Git; seul .env.example est conservé et il ne contient aucune valeur.
-- Les secrets d’un futur backend doivent être ajoutés dans le coffre-fort du fournisseur côté serveur, jamais dans HTML, CSS, JavaScript public ou le dépôt.
-- Un jeton divulgué doit être révoqué auprès de son fournisseur, l’historique vérifié et la procédure de [récupération](RECOVERY.md) suivie.
-- Une future importation de texte externe doit être rendue avec des APIs DOM sûres comme textContent et couverte par un test de non-régression.
+En cas de divulgation suspectée d'un secret :
+1. Révoquer immédiatement le jeton auprès du fournisseur (Cloudflare/GitHub).
+2. Ne jamais l'afficher dans une issue, un log ou un rapport.
+3. Suivre `docs/ROLLBACK.md` et relancer `npm run check:security`.
