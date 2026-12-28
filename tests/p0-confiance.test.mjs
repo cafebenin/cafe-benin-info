@@ -50,7 +50,7 @@ test('P0 schema WebSite/Organization/Person accueil et auteur', () => {
 test('P0 sitemap et robots : auteur-methode déclarée, dates à jour', () => {
   const sitemap = read('sitemap.xml');
   assert.match(sitemap, /<loc>https:\/\/cafe-benin\.pages\.dev\/auteur-methode<\/loc><lastmod>2026-12-16<\/lastmod>/);
-  assert.match(sitemap, /<loc>https:\/\/cafe-benin\.pages\.dev\/<\/loc><lastmod>2026-12-16<\/lastmod>/);
+  assert.match(sitemap, /<loc>https:\/\/cafe-benin\.pages\.dev\/<\/loc><lastmod>2026-12-20<\/lastmod>/);
   assert.match(read('robots.txt'), /Sitemap: https:\/\/cafe-benin\.pages\.dev\/sitemap\.xml/);
 });
 
