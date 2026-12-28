@@ -1,0 +1,26 @@
+/* Couche de mise en page éditoriale Café Bénin — restauration décembre 2026. */
+:root{--cb-r-line:var(--border,#ded7ca);--cb-r-surface:var(--surface,#fffdf8);--cb-r-ink:var(--text,#29231d);--cb-r-muted:var(--text-2,#746b60);--cb-r-accent:#a56b2c}
+.cb-r-crumb{font-size:.88rem;color:var(--cb-r-muted);padding-block:1rem}
+.cb-r-crumb a{text-decoration:underline;text-underline-offset:3px}
+.cb-r-toc,.cb-r-series,.cb-r-checklist,.cb-guide-route{margin:1.25rem auto;padding:1rem 1.15rem;border:1px solid var(--cb-r-line);border-radius:14px;background:var(--cb-r-surface);color:var(--cb-r-ink)}
+.cb-r-toc h2,.cb-r-checklist h2,.cb-guide-route h2{margin-top:0}
+.cb-r-toc ul{columns:2;column-gap:2rem;padding-left:1.25rem}
+.cb-r-toc li{break-inside:avoid;margin:.25rem 0}
+.cb-r-toc a,.cb-r-series a,.cb-r-checklist a{text-decoration:underline;text-underline-offset:3px}
+.cb-r-series{font-size:.9rem}
+.cb-r-checklist ul{padding-left:1.25rem}
+.cb-r-checklist li{margin:.55rem 0}
+.cb-r-checklist label{display:inline-flex;gap:.5rem;align-items:flex-start}
+.cb-r-checklist input{width:1.1rem;height:1.1rem;margin-top:.2rem;accent-color:var(--cb-r-accent)}
+.cb-r-print-trigger{margin-top:.75rem}
+.cb-r-layout{margin-block:2rem}
+.cb-r-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem}
+.cb-r-card{min-width:0;padding:1rem;border:1px solid var(--cb-r-line);border-radius:12px;background:var(--cb-r-surface)}
+.cb-r-card img{width:100%;height:auto;object-fit:cover;border-radius:8px}
+.cb-r-full-footer{margin-top:3rem}
+.cb-r-footer{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem}
+.cb-r-footer-head,.cb-r-footer-actions{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.cb-r-footer-local{margin-top:1rem}
+.cb-r-cookie{cursor:pointer}
+@media(max-width:640px){.cb-r-toc ul{columns:1}.cb-r-crumb{font-size:.8rem}.cb-r-toc,.cb-r-checklist,.cb-guide-route{padding:.85rem}}
+@media print{.cb-r-full-footer,.cb-r-toc,.cb-r-series{break-inside:avoid}}
