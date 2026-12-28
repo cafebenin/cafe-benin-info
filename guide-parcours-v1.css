@@ -1,0 +1,11 @@
+/* Parcours et listes de contrôle des quatre guides Café Bénin. */
+.cb-guide-route{margin-block:1.5rem}
+.cb-guide-route figure{margin:1rem 0}
+.cb-guide-route figure img{display:block;width:min(100%,548px);height:auto;margin:auto}
+.cb-guide-route figcaption{font-size:.82rem;color:var(--text-2,#746b60);margin-top:.5rem}
+.cb-guide-route details{border-top:1px solid var(--border,#ddd);padding-top:.75rem}
+.cb-guide-route summary{cursor:pointer;font-weight:650}
+.cb-r-checklist{margin-block:1.5rem}
+.cb-r-checklist li{padding-block:.25rem}
+.cb-r-checklist input:focus-visible{outline:3px solid #b8862b;outline-offset:3px}
+@media print{.cb-guide-route details{display:block}.cb-guide-route summary{display:none}}
