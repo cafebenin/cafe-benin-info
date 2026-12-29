@@ -4,3 +4,18 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Content-Security-Policy: default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://cloud.umami.is; connect-src 'self' https://cafe-benin.goatcounter.com https://cloud.umami.is https://gateway.umami.is; frame-ancestors 'none'; base-uri 'self'; form-action 'self' mailto:
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+/schemas
+  Cache-Control: public, max-age=0, must-revalidate
+/varietes
+  Cache-Control: public, max-age=0, must-revalidate
+/img/*
+  Cache-Control: public, max-age=604800
+/*.css
+  Cache-Control: public, max-age=604800
+/*.js
+  Cache-Control: public, max-age=604800
+/api/stats
+  Cache-Control: public, max-age=3600

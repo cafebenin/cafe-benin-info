@@ -983,7 +983,7 @@
     "thumbnail": "à documenter",
     "socialCard": "social/en.jpg",
     "template": "G1",
-    "altLangUrl": null,
+    "altLangUrl": "/",
     "updatedAt": "2026-12-23",
     "status": "existing"
   },
@@ -1021,7 +1021,7 @@
     "thumbnail": "à documenter",
     "socialCard": "social/index.jpg",
     "template": "G1",
-    "altLangUrl": null,
+    "altLangUrl": "/en",
     "updatedAt": "2026-12-23",
     "status": "existing"
   },
@@ -1306,7 +1306,7 @@
     "thumbnail": "à documenter",
     "socialCard": "social/outils.jpg",
     "template": "G1",
-    "altLangUrl": null,
+    "altLangUrl": "/tools-en",
     "updatedAt": "2026-12-23",
     "status": "existing"
   },
@@ -1591,7 +1591,7 @@
     "thumbnail": "à documenter",
     "socialCard": "social/schemas.jpg",
     "template": "G1",
-    "altLangUrl": null,
+    "altLangUrl": "/schemas-en",
     "updatedAt": "2026-12-23",
     "status": "existing"
   },
@@ -1648,7 +1648,7 @@
     "thumbnail": "à documenter",
     "socialCard": "social/tools-en.jpg",
     "template": "G1",
-    "altLangUrl": null,
+    "altLangUrl": "/outils",
     "updatedAt": "2026-12-23",
     "status": "existing"
   },
@@ -1669,6 +1669,25 @@
     "template": "G1",
     "altLangUrl": null,
     "updatedAt": "2026-12-23",
+    "status": "existing"
+  },
+  {
+    "url": "/schemas-en",
+    "canonical": "https://cafe-benin.pages.dev/schemas-en",
+    "door": "Apprendre",
+    "lang": "en",
+    "slug": "schemas-en",
+    "titleShort": "Coffee technical diagrams | Café Bénin",
+    "titleSeo": "Coffee technical diagrams | Café Bénin",
+    "metaDescription": "Library of accessible vector diagrams about coffee.",
+    "section": "Apprendre",
+    "order": 84,
+    "summary": "Library of accessible vector diagrams about coffee.",
+    "thumbnail": "à documenter",
+    "socialCard": "social/schemas.jpg",
+    "template": "G1",
+    "altLangUrl": "/schemas",
+    "updatedAt": "2026-12-29",
     "status": "existing"
   }
 ]
