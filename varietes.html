@@ -1,18 +1,411 @@
 <!DOCTYPE html>
-
-<html lang="fr"><head>
-<meta charset="utf-8"/><meta content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://cloud.umami.is; connect-src 'self' https://cafe-benin.goatcounter.com https://cloud.umami.is https://gateway.umami.is; base-uri 'self'; form-action 'self' mailto:" http-equiv="Content-Security-Policy"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://cloud.umami.is; connect-src 'self' https://cafe-benin.goatcounter.com https://cloud.umami.is https://gateway.umami.is; base-uri 'self'; form-action 'self' mailto:" http-equiv="Content-Security-Policy"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
 <script>!function(){try{var e=localStorage.getItem('cb-theme'),t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=e||t}catch(e){document.documentElement.dataset.theme='light'}}();</script>
-<meta name="description" content="Trois fiches sourcées, un schéma et des limites explicites. Aucun cultivar n’est déclaré présent au Bénin sans preuve."><meta content="#f5f0e7" name="theme-color"/><meta content="index,follow" name="robots"/>
-<meta content="Variétés et clones : premières fiches" property="og:title"/><meta content="Trois fiches sourcées, un schéma et des limites explicites. Aucun cultivar n’est déclaré présent au Bénin sans preuve." property="og:description"/><meta content="website" property="og:type"/><meta content="https://cafe-benin.pages.dev/varietes" property="og:url"/><meta content="Illustration éditoriale du projet Café Bénin" property="og:image:alt"/><meta content="https://cafe-benin.pages.dev/img/social-card.jpg" property="og:image"/><meta content="fr_FR" property="og:locale"/>
-<meta content="summary_large_image" name="twitter:card"/><meta content="Variétés et clones : premières fiches" name="twitter:title"/><meta content="Trois fiches sourcées, un schéma et des limites explicites. Aucun cultivar n’est déclaré présent au Bénin sans preuve." name="twitter:description"/><meta content="https://cafe-benin.pages.dev/img/social-card.jpg" name="twitter:image"/>
-<link rel="canonical" href="https://cafe-benin.pages.dev/varietes"><link href="favicon.svg" rel="icon" type="image/svg+xml"/><link href="favicon.svg" rel="apple-touch-icon"/><link href="site.webmanifest" rel="manifest"/>
-<link as="font" crossorigin="" href="fonts/dm-sans-latin.woff2" rel="preload" type="font/woff2"/><link as="font" crossorigin="" href="fonts/cormorant-garamond-latin.woff2" rel="preload" type="font/woff2"/><link href="b-57c44e1196.css" rel="stylesheet"/>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Variétés et clones : premières fiches", "url": "https://cafe-benin.pages.dev/varietes", "inLanguage": "fr", "description": "Trois fiches sourcées, un schéma et des limites explicites. Aucun cultivar n’est déclaré présent au Bénin sans preuve."}</script><title>Variétés et clones : premières fiches · Café Bénin</title><link as="image" href="img/social-card.jpg" rel="preload" type="image/jpeg"/><style>.fiches-nav{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 30px}.fiches-nav a{display:inline-flex;align-items:center;padding:8px 14px;border:1px solid rgba(30,20,10,.18);border-radius:999px;text-decoration:none;color:inherit;font-size:.92rem;transition:border-color .15s ease}.fiches-nav a:hover,.fiches-nav a:focus-visible{border-color:rgba(120,72,32,.55)}section[id]{scroll-margin-top:88px}.fiche h3{font-size:1rem;margin:18px 0 6px}.fiche ul{margin:6px 0 0;padding-left:22px}.fiche ol{margin:6px 0 0;padding-left:22px}.fiche .small-note{margin-top:16px}</style><link href="print.css" media="print" rel="stylesheet"/><link href="feed.xml" rel="alternate" title="Nouveautés Café Bénin" type="application/rss+xml"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://cafe-benin.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "Apprendre", "item": "https://cafe-benin.pages.dev/apprendre"}, {"@type": "ListItem", "position": 3, "name": "Variétés et clones : premières fiches", "item": "https://cafe-benin.pages.dev/varietes"}]}</script><link href="menu.css?v=restructure-3" rel="stylesheet"/><link href="restructure.css?v=restructure-11" rel="stylesheet"/><link rel="stylesheet" href="accordeons.css"></head><body>
+<meta name="description" content="Douze fiches variétales sourcées (Arabica, Canephora, Liberica, Stenophylla, Eugenioides), tableau comparatif et limites explicites pour l’Afrique de l’Ouest."/>
+<meta content="#f5f0e7" name="theme-color"/>
+<meta content="index,follow" name="robots"/>
+<meta content="Variétés et clones : 12 fiches documentées" property="og:title"/>
+<meta content="Douze fiches sourcées, un schéma et un tableau comparatif. Aucun cultivar n’est déclaré présent au Bénin sans preuve." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://cafe-benin.pages.dev/varietes" property="og:url"/>
+<meta content="Illustration éditoriale du projet Café Bénin" property="og:image:alt"/>
+<meta content="https://cafe-benin.pages.dev/img/social-card.jpg" property="og:image"/>
+<meta content="fr_FR" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Variétés et clones : 12 fiches documentées" name="twitter:title"/>
+<meta content="Douze fiches sourcées, un schéma et un tableau comparatif. Aucun cultivar n’est déclaré présent au Bénin sans preuve." name="twitter:description"/>
+<meta content="https://cafe-benin.pages.dev/img/social-card.jpg" name="twitter:image"/>
+<link rel="canonical" href="https://cafe-benin.pages.dev/varietes">
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="favicon.svg" rel="apple-touch-icon"/>
+<link href="site.webmanifest" rel="manifest"/>
+<link as="font" crossorigin="" href="fonts/dm-sans-latin.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="fonts/cormorant-garamond-latin.woff2" rel="preload" type="font/woff2"/>
+<link href="b-57c44e1196.css" rel="stylesheet"/>
+<link href="print.css" media="print" rel="stylesheet"/>
+<link href="feed.xml" rel="alternate" title="Nouveautés Café Bénin" type="application/rss+xml"/>
+<link href="menu.css?v=restructure-3" rel="stylesheet"/>
+<link href="restructure.css?v=restructure-11" rel="stylesheet"/>
+<link rel="stylesheet" href="accordeons.css"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Variétés et clones : 12 fiches documentées","url":"https://cafe-benin.pages.dev/varietes","inLanguage":"fr","description":"Douze fiches variétales sourcées (Arabica, Canephora, Liberica, Stenophylla, Eugenioides), tableau comparatif et limites explicites pour l’Afrique de l’Ouest."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://cafe-benin.pages.dev/"},{"@type":"ListItem","position":2,"name":"Apprendre","item":"https://cafe-benin.pages.dev/apprendre"},{"@type":"ListItem","position":3,"name":"Variétés et clones","item":"https://cafe-benin.pages.dev/varietes"}]}</script>
+<title>Variétés et clones : 12 fiches documentées · Café Bénin</title>
+<style>
+  .cb-filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+  .cb-filter-btn{appearance:none;border:1px solid var(--line,#e3d6c1);background:var(--surface,#fffdf8);color:var(--text,#221912);padding:8px 14px;border-radius:999px;font:600 14px/1.2 "DM Sans",system-ui,sans-serif;cursor:pointer;transition:background .16s ease-out,border-color .16s ease-out,color .16s ease-out}
+  .cb-filter-btn:hover,.cb-filter-btn:focus-visible{border-color:var(--primary,#24473a);outline:none}
+  .cb-filter-btn.is-active{background:var(--primary,#24473a);border-color:var(--primary,#24473a);color:#fffaf2}
+  .cb-var-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px;margin:16px 0 36px}
+  .cb-var-card{display:flex;flex-direction:column;gap:12px;background:var(--surface,#fffdf8);border:1px solid var(--line,#e3d6c1);border-radius:16px;padding:20px}
+  .cb-var-card[hidden]{display:none}
+  .cb-var-head{display:flex;flex-direction:column;gap:4px;border-bottom:1px solid var(--line,#e3d6c1);padding-bottom:10px}
+  .cb-var-head h2{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.5rem;line-height:1.2}
+  .cb-var-species{font-style:italic;font-size:.9rem;opacity:.82}
+  .cb-var-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+  .cb-var-meta dt{font-size:.76rem;text-transform:uppercase;letter-spacing:.04em;opacity:.7}
+  .cb-var-meta dd{margin:2px 0 0;font-size:.9rem;font-weight:600}
+  .cb-var-card p{margin:0;font-size:.95rem;line-height:1.52}
+  .cb-var-limit{background:var(--paper,#fffbf3);border-left:3px solid var(--clay,#9c4f27);padding:10px 12px;border-radius:6px;font-size:.9rem}
+  .cb-var-src{margin-top:auto !important;font-size:.86rem;opacity:.88}
+  .cb-table-wrap{overflow-x:auto;margin:18px 0 32px;border:1px solid var(--line,#e3d6c1);border-radius:12px;background:var(--surface,#fffdf8)}
+  .cb-table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:600px}
+  .cb-table th,.cb-table td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line,#e3d6c1);vertical-align:top}
+  .cb-table th{background:var(--paper,#fffbf3);font-weight:600}
+  .cb-table tr:last-child td{border-bottom:none}
+  .cb-var-count{font-size:.92rem;font-variant-numeric:tabular-nums;opacity:.8;margin:-10px 0 12px}
+  @media (prefers-reduced-motion:reduce){.cb-filter-btn{transition:none}}
+  :root[data-theme="dark"] .cb-var-card,:root[data-theme="dark"] .cb-table-wrap{background:#221812;border-color:#3a2b20}
+  :root[data-theme="dark"] .cb-var-head,:root[data-theme="dark"] .cb-table th,:root[data-theme="dark"] .cb-table td{border-color:#3a2b20}
+  :root[data-theme="dark"] .cb-var-limit,:root[data-theme="dark"] .cb-table th{background:#2b1f17}
+  :root[data-theme="dark"] .cb-filter-btn{background:#221812;border-color:#3a2b20;color:#f6eee2}
+  :root[data-theme="dark"] .cb-filter-btn.is-active{background:#2c5b49;border-color:#2c5b49;color:#fffaf2}
+  :root[data-theme="dark"] .cb-var-card a{color:#d9a566}
+</style>
+</head>
+<body>
 <a class="skip-link" href="#main">Aller au contenu principal</a><div id="progress"></div>
 <header class="nav" id="site-nav"><div class="container nav-inner"><a aria-label="Café Bénin" class="brand" href="index.html"><span aria-hidden="true" class="brand-mark">C</span><span>Café Bénin</span></a><nav aria-label="Navigation principale" class="nav-links"><a aria-current="location" href="apprendre.html">Apprendre</a><a href="benin-afrique.html">Bénin et Afrique</a><a href="donnees.html">Données</a><a href="pratiquer.html">Pratiquer</a></nav><div class="nav-actions"><button aria-label="Rechercher" class="search-trigger" id="search-open" type="button"><span aria-hidden="true" class="cb-search-icon">⌕</span><span class="cb-search-caption">Rechercher</span> <span>Ctrl K</span></button><button aria-label="Activer le mode sombre" aria-pressed="false" class="theme-toggle" id="theme-toggle" type="button"><span aria-hidden="true">◐</span><span class="theme-toggle-label">Thème</span></button><button id="nav-toggle" class="menu-toggle icon-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav">☰</button></div></div></header>
 <nav id="mobile-nav" class="mobile-nav" aria-label="Navigation mobile" aria-hidden="true"><a aria-current="location" class="mobile-link" href="apprendre.html">Apprendre</a><a class="mobile-link" href="benin-afrique.html">Bénin et Afrique</a><a class="mobile-link" href="donnees.html">Données</a><a class="mobile-link" href="pratiquer.html">Pratiquer</a><a class="mobile-link" href="plan-du-site.html">Plan du site</a></nav>
-<main class="page-shell" id="main" tabindex="-1"><div class="container"><nav aria-label="Fil d'Ariane" class="breadcrumbs"><a href="index.html">Accueil</a> › <a href="apprendre.html">Apprendre</a> › Variétés et clones : premières fiches</nav><div class="page-intro"><div><span class="eyebrow">Café Bénin · Repères documentés</span><h1>Variétés et clones : premières fiches</h1></div><p>Trois fiches sourcées, un schéma et des limites explicites. Aucun cultivar n’est déclaré présent au Bénin sans preuve.</p></div><div class="cb-reading"><figure><img alt="Schéma distinguant les espèces Arabica et Canephora, puis Bourbon, Typica et le clone KR 3" height="540" src="img/varietes-reperes.svg" width="600"/><figcaption>Schéma pédagogique original. Il ne permet pas d’identifier un cultivar sur photographie.</figcaption></figure><details class="acc"><summary>Lire ces fiches et leurs limites</summary><div class="acc-body"><p>Les informations d'un catalogue décrivent des caractères observés dans certains contextes. Le sol, le climat, l'altitude et les pratiques de culture peuvent modifier les performances. Une indication de potentiel n'est donc pas une promesse de rendement ou de qualité pour une parcelle donnée.</p><p>Aucune des informations présentées ici n'établit que Bourbon, Typica ou KR 3 est actuellement cultivé au Bénin, disponible localement ou adapté à une parcelle béninoise. Ces points demandent des références locales et un conseil agronomique lié au terrain.</p><p>Sources : <a href="https://varieties.worldcoffeeresearch.org/about-the-catalog">World Coffee Research, utilisation et limites du catalogue</a> · <a href="https://varieties.worldcoffeeresearch.org/varieties/kr-3">World Coffee Research, NARO-Kituza Robusta 3</a> · <a href="https://varieties.worldcoffeeresearch.org/varieties/bourbon">World Coffee Research, Bourbon</a> · <a href="https://varieties.worldcoffeeresearch.org/varieties/typica">World Coffee Research, Typica</a> · consultées le 22 novembre 2026.</p></div></details><details class="acc"><summary>Bourbon · Arabica</summary><div class="acc-body"><p>Variété historique de grande taille, importante dans l’histoire génétique du café cultivé. WCR décrit sa sensibilité aux principales maladies et son potentiel de qualité à haute altitude.</p><p><strong>Limites :</strong> Le nom ne suffit pas à authentifier un plant ni à garantir la qualité d’un lot. Ne pas assimiler toutes les variétés apparentées au Bourbon à cette fiche.</p><p>Source : <a href="https://varieties.worldcoffeeresearch.org/varieties/bourbon">World Coffee Research, Bourbon</a> · consultée le 22 novembre 2026.</p></div></details><details class="acc"><summary>Typica · Arabica</summary><div class="acc-body"><p>Variété historique de grande taille, à faible rendement et sensible aux principales maladies. WCR retrace sa diffusion depuis le Yémen, puis l’Inde et Java vers les Amériques.</p><p><strong>Limites :</strong> Une histoire de diffusion n’est pas la preuve d’une présence actuelle au Bénin. Un nom commercial doit être distingué d’une identification génétique.</p><p>Source : <a href="https://varieties.worldcoffeeresearch.org/varieties/typica">World Coffee Research, Typica</a> · consultée le 22 novembre 2026.</p></div></details><details class="acc"><summary>KR 3 · Canephora / robusta</summary><div class="acc-body"><p>La fiche World Coffee Research nomme KR 3 « NARO-Kituza Robusta 3 ». Elle présente ce matériel comme un clone sélectionné en Ouganda et signale sa résistance au flétrissement du caféier. Cette résistance ne doit pas être comprise comme une protection contre toutes les maladies.</p><p>World Coffee Research précise aussi que ce clone doit être associé à d'autres clones pour permettre la fructification. Une fiche variétale n'est donc pas, à elle seule, un plan de plantation.</p><p><strong>Limites :</strong> La sélection dans un contexte ougandais ne constitue pas une recommandation de plantation au Bénin. Climat, matériel disponible et conseil agronomique local doivent être étudiés.</p><p>Source : <a href="https://varieties.worldcoffeeresearch.org/varieties/kr-3">World Coffee Research, KR 3</a> · consultée le 22 novembre 2026.</p></div></details><details class="acc"><summary>Avant de choisir un matériel végétal</summary><div class="acc-body"><p>Vérifiez l’identité du matériel, les maladies locales, les conditions de production et les recommandations d’un organisme agronomique compétent. Résistance ne veut pas dire immunité permanente. Ces trois fiches sont une première sélection documentée, pas un catalogue exhaustif.</p><p><a href="chapitre-botanique.html">Retour au chapitre Botanique</a></p></div></details></div></div><div class="container cb-revision"><p>Révision éditoriale : <time datetime="2026-11-22">2026-11-22</time>. Les dates et limites des données restent celles indiquées dans leurs sources.</p></div></main>
+<main class="page-shell" id="main" tabindex="-1">
+  <div class="container">
+    <nav aria-label="Fil d’Ariane" class="breadcrumbs"><a href="index.html">Accueil</a> › <a href="apprendre.html">Apprendre</a> › Variétés et clones</nav>
+    <div class="page-intro">
+      <div>
+        <h1>Variétés et clones : 12 fiches documentées</h1>
+      </div>
+      <p>Douze fiches sourcées couvrant Arabica, Canephora et les espèces stratégiques pour la chaleur tropicale. Aucun cultivar n’est déclaré présent au Bénin sans preuve locale.</p>
+    </div>
+
+    <div class="cb-reading">
+      <figure>
+        <img alt="Schéma distinguant les espèces Arabica et Canephora, puis Bourbon, Typica et le clone KR 3" height="540" src="img/varietes-reperes.svg" width="600" loading="eager"/>
+        <figcaption>Schéma pédagogique original. Il ne permet pas d’identifier un cultivar sur photographie.</figcaption>
+      </figure>
+    </div>
+
+    <div class="cb-filter-bar" role="group" aria-label="Filtrer les variétés par espèce ou caractère">
+      <button type="button" class="cb-filter-btn is-active" data-var-filter="all" aria-pressed="true">Toutes (12)</button>
+      <button type="button" class="cb-filter-btn" data-var-filter="arabica" aria-pressed="false">Arabica</button>
+      <button type="button" class="cb-filter-btn" data-var-filter="canephora" aria-pressed="false">Canephora / Robusta</button>
+      <button type="button" class="cb-filter-btn" data-var-filter="autres" aria-pressed="false">Autres espèces</button>
+      <button type="button" class="cb-filter-btn" data-var-filter="resilience" aria-pressed="false">Climat chaud / résilience</button>
+    </div>
+    <p class="cb-var-count" id="var-count" aria-live="polite">12 fiches affichées.</p>
+
+    <section class="cb-var-grid" aria-label="Fiches variétales">
+      
+      <article class="cb-var-card" data-var-cat="arabica">
+        <div class="cb-var-head">
+          <h2>Bourbon</h2>
+          <span class="cb-var-species">Coffea arabica</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Variété historique (grande taille)</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Altitude élevée</dd></div>
+          <div><dt>Résilience</dt><dd>Sensible rouille &amp; maladies majeures</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Non confirmé au Bénin</dd></div>
+        </dl>
+        <p>Variété historique de grande taille, importante dans l’histoire génétique du café cultivé. World Coffee Research (WCR) décrit son potentiel de qualité à haute altitude et sa sensibilité aux principales maladies.</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Le nom ne suffit pas à authentifier un plant ni à garantir la qualité d’un lot. Ne pas assimiler toutes les variétés apparentées au Bourbon à cette fiche.</p>
+        <p class="cb-var-src">Source : <a href="https://varieties.worldcoffeeresearch.org/varieties/bourbon" target="_blank" rel="noopener noreferrer">World Coffee Research — Bourbon</a></p>
+      </article>
+      <article class="cb-var-card" data-var-cat="arabica">
+        <div class="cb-var-head">
+          <h2>Typica</h2>
+          <span class="cb-var-species">Coffea arabica</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Variété historique (grande taille)</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Altitude élevée</dd></div>
+          <div><dt>Résilience</dt><dd>Faible rendement, sensible aux maladies</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Non confirmé au Bénin</dd></div>
+        </dl>
+        <p>Variété historique de grande taille, à faible rendement et sensible aux principales maladies. WCR retrace sa diffusion depuis le Yémen, puis l’Inde et Java vers les Amériques.</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Une histoire de diffusion n’est pas la preuve d’une présence actuelle au Bénin. Un nom commercial doit être distingué d’une identification génétique.</p>
+        <p class="cb-var-src">Source : <a href="https://varieties.worldcoffeeresearch.org/varieties/typica" target="_blank" rel="noopener noreferrer">World Coffee Research — Typica</a></p>
+      </article>
+      <article class="cb-var-card" data-var-cat="canephora">
+        <div class="cb-var-head">
+          <h2>KR 3 (NARO-Kituza Robusta 3)</h2>
+          <span class="cb-var-species">Coffea canephora (robusta)</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Clone sélectionné (Ouganda)</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Basse à moyenne altitude</dd></div>
+          <div><dt>Résilience</dt><dd>Résistant au flétrissement du caféier (CWD)</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Non confirmé au Bénin</dd></div>
+        </dl>
+        <p>Clone sélectionné en Ouganda et documenté par WCR pour sa résistance au flétrissement du caféier (trachéomycose). Il doit être associé à d’autres clones compatibles pour permettre la fructification (pollinisation croisée).</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Une sélection ougandaise n’est pas une recommandation automatique de plantation au Bénin. La résistance au CWD ne protège pas contre toutes les maladies.</p>
+        <p class="cb-var-src">Source : <a href="https://varieties.worldcoffeeresearch.org/varieties/kr-3" target="_blank" rel="noopener noreferrer">World Coffee Research — KR 3</a></p>
+      </article>
+      <article class="cb-var-card" data-var-cat="arabica">
+        <div class="cb-var-head">
+          <h2>Caturra</h2>
+          <span class="cb-var-species">Coffea arabica</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Mutation naine du Bourbon</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Moyenne à haute altitude</dd></div>
+          <div><dt>Résilience</dt><dd>Sensible à la rouille, densité de plantation élevée</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Non confirmé au Bénin</dd></div>
+        </dl>
+        <p>Mutation naturelle de petite taille issue du Bourbon, découverte au Brésil. Son port compact facilite la densité de plantation et la récolte manuelle ; elle sert aussi de parent à de nombreux cultivars modernes.</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Très répandue en Amérique latine, mais sensible à la rouille orangée (Hemileia vastatrix) et exigeante en fertilité du sol.</p>
+        <p class="cb-var-src">Source : <a href="https://varieties.worldcoffeeresearch.org/varieties/caturra" target="_blank" rel="noopener noreferrer">World Coffee Research — Caturra</a></p>
+      </article>
+      <article class="cb-var-card" data-var-cat="arabica">
+        <div class="cb-var-head">
+          <h2>Catuaí</h2>
+          <span class="cb-var-species">Coffea arabica</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Croisement Mundo Novo × Caturra</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Moyenne à haute altitude</dd></div>
+          <div><dt>Résilience</dt><dd>Sensible à la rouille, bonne tenue aux vents</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Non confirmé au Bénin</dd></div>
+        </dl>
+        <p>Hybride compact issu du croisement Mundo Novo × Caturra, sélectionné au Brésil pour sa productivité élevée et la bonne tenue de ses cerises sur la branche face au vent et à la pluie.</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Existe en lignées à fruit jaune ou rouge ; reste sensible aux principales maladies fongiques sans gestion agronomique adaptée.</p>
+        <p class="cb-var-src">Source : <a href="https://varieties.worldcoffeeresearch.org/varieties/catuai" target="_blank" rel="noopener noreferrer">World Coffee Research — Catuaí</a></p>
+      </article>
+      <article class="cb-var-card" data-var-cat="arabica">
+        <div class="cb-var-head">
+          <h2>SL28</h2>
+          <span class="cb-var-species">Coffea arabica</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Sélection kényane (Scott Labs)</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Altitude élevée</dd></div>
+          <div><dt>Résilience</dt><dd>Bonne tolérance à la sécheresse, sensible à la rouille et CBD</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Non confirmé au Bénin</dd></div>
+        </dl>
+        <p>Sélectionnée au Kenya dans les années 1930 par Scott Agricultural Laboratories à partir de matériel résilient en conditions sèches. Connue en tasse pour son acidité vive et sa complexité aromatique à haute altitude.</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Vulnérable à la rouille orangée et à l’anthracnose des baies (CBD) ; dépend fortement de l’altitude et de la conduite culturale.</p>
+        <p class="cb-var-src">Source : <a href="https://varieties.worldcoffeeresearch.org/varieties/sl28" target="_blank" rel="noopener noreferrer">World Coffee Research — SL28</a></p>
+      </article>
+      <article class="cb-var-card" data-var-cat="arabica">
+        <div class="cb-var-head">
+          <h2>Gesha (Geisha)</h2>
+          <span class="cb-var-species">Coffea arabica</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Lignée éthiopienne (grande taille)</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Très haute altitude</dd></div>
+          <div><dt>Résilience</dt><dd>Sensible à la rouille, faible rendement</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Non confirmé au Bénin</dd></div>
+        </dl>
+        <p>Originaire de la région de Gori Gesha en Éthiopie, diffusée au Costa Rica puis au Panama. Célèbre pour son profil aromatique floral et agrumé lorsqu’elle est cultivée à très haute altitude.</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Les performances sensorielles s’effondrent hors des terroirs d’altitude ; le nom commercial est parfois utilisé à tort sur des lots non authentifiés.</p>
+        <p class="cb-var-src">Source : <a href="https://varieties.worldcoffeeresearch.org/varieties/geisha" target="_blank" rel="noopener noreferrer">World Coffee Research — Gesha</a></p>
+      </article>
+      <article class="cb-var-card" data-var-cat="arabica">
+        <div class="cb-var-head">
+          <h2>Pacamara</h2>
+          <span class="cb-var-species">Coffea arabica</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Hybride Pacas × Maragogipe</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Altitude élevée</dd></div>
+          <div><dt>Résilience</dt><dd>Sensible à la rouille, grandes fèves</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Non confirmé au Bénin</dd></div>
+        </dl>
+        <p>Créée au Salvador par croisement entre Pacas (compact) et Maragogipe (très grandes fèves). Produit des graines de calibre exceptionnel et un profil sensoriel souvent apprécié en café de spécialité.</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Sa grande taille de fève impose une attention particulière à la conduite de la torréfaction et à la régularité génétique des semences.</p>
+        <p class="cb-var-src">Source : <a href="https://varieties.worldcoffeeresearch.org/varieties/pacamara" target="_blank" rel="noopener noreferrer">World Coffee Research — Pacamara</a></p>
+      </article>
+      <article class="cb-var-card" data-var-cat="arabica">
+        <div class="cb-var-head">
+          <h2>Bourbon Pointu (Laurina)</h2>
+          <span class="cb-var-species">Coffea arabica</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Mutation naturelle (faible caféine)</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Altitude élevée</dd></div>
+          <div><dt>Résilience</dt><dd>Très faible rendement, fragile</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Non confirmé au Bénin</dd></div>
+        </dl>
+        <p>Mutation rare du Bourbon repérée à La Réunion, reconnaissable à ses feuilles fines et ses grains effilés. Sa teneur naturelle en caféine est nettement inférieure à celle de l’Arabica standard.</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Ne doit pas être confondue avec un café décaféiné sans caféine ; sa culture reste délicate et à très faible rendement.</p>
+        <p class="cb-var-src">Source : <a href="https://varieties.worldcoffeeresearch.org/about-the-catalog" target="_blank" rel="noopener noreferrer">World Coffee Research — about the catalog</a></p>
+      </article>
+      <article class="cb-var-card" data-var-cat="autres resilience">
+        <div class="cb-var-head">
+          <h2>Coffea liberica (dont Excelsa)</h2>
+          <span class="cb-var-species">Coffea liberica</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Espèce arborée ouest-africaine</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Basse altitude tropicale humide</dd></div>
+          <div><dt>Résilience</dt><dd>Robuste face à la chaleur et à l’humidité</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Présence ponctuelle à vérifier localement</dd></div>
+        </dl>
+        <p>Espèce originaire d’Afrique de l’Ouest et centrale (le taxon Excelsa est rattaché à C. liberica var. dewevrei dans la taxonomie botanique courante). Arbre vigoureux produisant des cerises et fèves de très grande taille.</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Taux de défauts et conduite post-récolte plus délicats à cause de la peau épaisse ; tout usage commercial au Bénin exige un inventaire de terrain.</p>
+        <p class="cb-var-src">Source : <a href="https://varieties.worldcoffeeresearch.org/about-the-catalog" target="_blank" rel="noopener noreferrer">World Coffee Research — espèces &amp; catalogue</a></p>
+      </article>
+      <article class="cb-var-card" data-var-cat="autres resilience">
+        <div class="cb-var-head">
+          <h2>Coffea stenophylla</h2>
+          <span class="cb-var-species">Coffea stenophylla</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Espèce sauvage ouest-africaine</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Basse altitude (chaleur tropicale)</dd></div>
+          <div><dt>Résilience</dt><dd>Forte tolérance thermique, profil sensoriel étudié</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Non confirmé au Bénin</dd></div>
+        </dl>
+        <p>Espèce rare originaire de Sierra Leone, Guinée et Côte d’Ivoire, redécouverte par des travaux botaniques (Kew / CIRAD). Elle supporte des températures moyennes nettement supérieures à celles tolérées par C. arabica tout en offrant un profil sensoriel jugé proche de l’Arabica.</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Disponibilité semencière très limitée, cycles de fructification lents et essais agronomiques encore en cours hors de son aire historique.</p>
+        <p class="cb-var-src">Source : <a href="https://www.kew.org/read-and-watch/rediscovering-stenophylla-coffee" target="_blank" rel="noopener noreferrer">Royal Botanic Gardens, Kew — Coffea stenophylla</a></p>
+      </article>
+      <article class="cb-var-card" data-var-cat="autres">
+        <div class="cb-var-head">
+          <h2>Coffea eugenioides</h2>
+          <span class="cb-var-species">Coffea eugenioides</span>
+        </div>
+        <dl class="cb-var-meta">
+          <div><dt>Type</dt><dd>Espèce diploïde parente d’Arabica</dd></div>
+          <div><dt>Altitude indicative</dt><dd>Moyenne à haute altitude</dd></div>
+          <div><dt>Résilience</dt><dd>Très faible rendement, très faible caféine</dd></div>
+          <div><dt>Statut Bénin</dt><dd>Non confirmé au Bénin</dd></div>
+        </dl>
+        <p>Espèce sauvage d’Afrique de l’Est, l’un des deux parents biologiques de Coffea arabica (avec C. canephora). Réputée pour ses fèves minuscules, sa douceur marquée et sa faible teneur naturelle en caféine.</p>
+        <p class="cb-var-limit"><strong>Limites :</strong> Intérêt principalement botanique et génétique ; sa production commerciale reste marginale et coûteuse.</p>
+        <p class="cb-var-src">Source : <a href="https://varieties.worldcoffeeresearch.org/about-the-catalog" target="_blank" rel="noopener noreferrer">World Coffee Research — espèces &amp; catalogue</a></p>
+      </article>
+    </section>
+
+    <h2>Tableau comparatif synthétique</h2>
+    <div class="cb-table-wrap">
+      <table class="cb-table">
+        <thead>
+          <tr>
+            <th scope="col">Variété / espèce</th>
+            <th scope="col">Espèce botanique</th>
+            <th scope="col">Altitude indicative</th>
+            <th scope="col">Résilience & points d’attention</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            <td><strong>Bourbon</strong></td>
+            <td>Coffea arabica</td>
+            <td>Altitude élevée</td>
+            <td>Sensible rouille &amp; maladies majeures</td>
+          </tr>
+          <tr>
+            <td><strong>Typica</strong></td>
+            <td>Coffea arabica</td>
+            <td>Altitude élevée</td>
+            <td>Faible rendement, sensible aux maladies</td>
+          </tr>
+          <tr>
+            <td><strong>KR 3 (NARO-Kituza Robusta 3)</strong></td>
+            <td>Coffea canephora (robusta)</td>
+            <td>Basse à moyenne altitude</td>
+            <td>Résistant au flétrissement du caféier (CWD)</td>
+          </tr>
+          <tr>
+            <td><strong>Caturra</strong></td>
+            <td>Coffea arabica</td>
+            <td>Moyenne à haute altitude</td>
+            <td>Sensible à la rouille, densité de plantation élevée</td>
+          </tr>
+          <tr>
+            <td><strong>Catuaí</strong></td>
+            <td>Coffea arabica</td>
+            <td>Moyenne à haute altitude</td>
+            <td>Sensible à la rouille, bonne tenue aux vents</td>
+          </tr>
+          <tr>
+            <td><strong>SL28</strong></td>
+            <td>Coffea arabica</td>
+            <td>Altitude élevée</td>
+            <td>Bonne tolérance à la sécheresse, sensible à la rouille et CBD</td>
+          </tr>
+          <tr>
+            <td><strong>Gesha (Geisha)</strong></td>
+            <td>Coffea arabica</td>
+            <td>Très haute altitude</td>
+            <td>Sensible à la rouille, faible rendement</td>
+          </tr>
+          <tr>
+            <td><strong>Pacamara</strong></td>
+            <td>Coffea arabica</td>
+            <td>Altitude élevée</td>
+            <td>Sensible à la rouille, grandes fèves</td>
+          </tr>
+          <tr>
+            <td><strong>Bourbon Pointu (Laurina)</strong></td>
+            <td>Coffea arabica</td>
+            <td>Altitude élevée</td>
+            <td>Très faible rendement, fragile</td>
+          </tr>
+          <tr>
+            <td><strong>Coffea liberica (dont Excelsa)</strong></td>
+            <td>Coffea liberica</td>
+            <td>Basse altitude tropicale humide</td>
+            <td>Robuste face à la chaleur et à l’humidité</td>
+          </tr>
+          <tr>
+            <td><strong>Coffea stenophylla</strong></td>
+            <td>Coffea stenophylla</td>
+            <td>Basse altitude (chaleur tropicale)</td>
+            <td>Forte tolérance thermique, profil sensoriel étudié</td>
+          </tr>
+          <tr>
+            <td><strong>Coffea eugenioides</strong></td>
+            <td>Coffea eugenioides</td>
+            <td>Moyenne à haute altitude</td>
+            <td>Très faible rendement, très faible caféine</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <details class="acc">
+      <summary>Lire ces fiches, leurs limites et avant de choisir un matériel végétal</summary>
+      <div class="acc-body">
+        <p>Les informations d’un catalogue décrivent des caractères observés dans certains contextes. Le sol, le climat, l’altitude et les pratiques de culture peuvent modifier les performances. Une indication de potentiel n’est donc pas une promesse de rendement ou de qualité pour une parcelle donnée.</p>
+        <p>Aucune des informations présentées ici n’établit que ces variétés ou clones sont actuellement cultivés au Bénin ou disponibles localement. Vérifiez l’identité du matériel végétal, la pression parasitaire locale et l’avis d’un organisme agronomique compétent avant toute plantation.</p>
+        <p><a href="chapitre-botanique.html">Retour au chapitre Botanique</a> · <a href="schemas.html">Voir les 26 schémas techniques</a></p>
+      </div>
+    </details>
+  </div>
+  <div class="container cb-revision"><p>Révision éditoriale : <time datetime="2026-12-28">2026-12-28</time>. Les dates et limites des données restent celles indiquées dans leurs sources.</p></div>
+</main>
+<script>
+(function(){
+  var bar = document.querySelector('.cb-filter-bar');
+  var cards = [].slice.call(document.querySelectorAll('.cb-var-card'));
+  var count = document.getElementById('var-count');
+  if (!bar) return;
+  bar.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-var-filter]');
+    if (!btn) return;
+    var f = btn.getAttribute('data-var-filter');
+    [].slice.call(bar.querySelectorAll('button')).forEach(function(b){
+      var active = b === btn;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    var visible = 0;
+    cards.forEach(function(c){
+      var cats = (c.getAttribute('data-var-cat') || '').split(/\s+/);
+      var match = f === 'all' || cats.indexOf(f) >= 0;
+      c.hidden = !match;
+      if (match) visible++;
+    });
+    if (count) count.textContent = visible + (visible > 1 ? ' fiches affichées.' : ' fiche affichée.');
+  });
+})();
+</script>
 <div id="search-modal" class="search-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Recherche globale"><div class="search-panel"><div class="search-head"><span id="search-title">⌕</span><input aria-controls="search-results" aria-label="Recherche dans Café Bénin" id="global-search" name="global-search" placeholder="Rechercher dans Café Bénin…" type="search"/><button aria-label="Fermer la recherche" class="icon-btn" id="search-close" type="button">×</button></div><div aria-live="polite" class="search-results" id="search-results"></div></div></div><div aria-live="polite" class="toast" id="toast" role="status"></div>
 <footer class="footer cb-r-full-footer" id="site-footer"><div class="container"><div class="cb-r-footer-head"><a href="index.html">Café Bénin</a><small>© <span id="year"></span> Café Bénin</small></div><nav aria-label="Pied de page" class="cb-r-footer"><details class="cb-footer-group" name="cb-footer-groups"><summary>Portes</summary><ul><li><a href="apprendre.html">Apprendre</a></li><li><a href="benin-afrique.html">Bénin et Afrique</a></li><li><a href="donnees.html">Données</a></li><li><a href="pratiquer.html">Pratiquer</a></li></ul></details><details class="cb-footer-group" name="cb-footer-groups"><summary>Ressources</summary><ul><li><a href="explorer.html">Encyclopédie</a></li><li><a href="dictionnaire.html">Dictionnaire</a></li><li><a href="outils.html">Outils</a></li><li><a href="observatoire.html">Observatoire</a></li><li><a href="sources.html">Sources</a></li><li><a href="varietes.html">Variétés</a></li><li><a href="lecture.html#lire">Comment lire cette encyclopédie</a></li><li><a href="benin.html">Dossier Bénin</a></li></ul></details><details class="cb-footer-group" name="cb-footer-groups"><summary>Projet et transparence</summary><ul><li><a href="projet.html">Le projet</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="politique-editoriale.html">Politique éditoriale</a></li><li><a href="proposer-une-correction.html">Proposer une correction</a></li><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="cgu.html">CGU</a></li><li><a href="confidentialite.html">Confidentialité</a></li><li><a href="rgpd.html">RGPD</a></li><li><a href="registre-donnees.html">Registre des données</a></li><li><a href="propriete-intellectuelle.html">Propriété intellectuelle</a></li><li><a href="conservation-securite.html">Conservation et sécurité</a></li></ul></details><details class="cb-footer-group" name="cb-footer-groups"><summary>Suivre et réutiliser</summary><ul><li><a href="nouveautes.html">Nouveautés</a></li><li><a href="feed.xml">Flux RSS</a></li><li><a href="https://github.com/cafebenin/cafe-benin-info">Code source</a></li><li><a href="credits-images.html">Crédits des images</a></li><li><a href="donnees-reutilisation.html">Réutiliser les données</a></li><li><a href="https://www.tiktok.com/@cafedubenin">TikTok Café Bénin</a></li><li><a href="en.html">English</a></li><li><a href="sitemap.xml">Sitemap XML</a></li></ul></details></nav><div class="cb-r-footer-actions"><a href="plan-du-site.html">Plan du site</a><button class="cookie-preferences cb-r-cookie" id="cookie-reset" type="button">Préférences cookies</button></div><details class="cb-r-footer-local"><summary>Autres liens et informations</summary><div><p class="muted">Encyclopédie numérique francophone du café ; informations locales publiées avec méthode et sources.</p><ul><li><a href="compagnons-du-cafe.html">Les compagnons du café</a></li><li><a href="sources.html#contribuer">Contribuer</a></li><li><a href="debuter.html">Débuter</a></li><li><a href="questions.html">Questions fréquentes</a></li></ul></div></details></div></footer>
 <script defer="" src="app.js?v=restructure-6"></script><script defer="" src="motion.js?v=smooth-1"></script>

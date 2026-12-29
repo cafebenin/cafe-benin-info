@@ -37,5 +37,21 @@ if (!/navigator\.serviceWorker\.register/.test(app) || !/setupPWA\(\)/.test(app)
 if (!/<link rel="manifest" href="site\.webmanifest">/.test(home)) fail('Manifest non lié depuis la page d’accueil.');
 if (!/id="mobile-nav"/.test(home) || !/id="search-modal"/.test(home)) fail('Navigation mobile ou recherche globale absente de la page d’accueil.');
 if (!exists('sw.js')) fail('sw.js absent du dépôt.');
+const shellMatch = worker.match(/const shellFiles = \[([\s\S]*?)\];/);
+if (!shellMatch) {
+  fail('Liste shellFiles introuvable dans sw.js.');
+} else {
+  const shellEntries = [...shellMatch[1].matchAll(/['"]([^'"]+)['"]/g)].map(m => m[1]);
+  const missingShell = [];
+  for (const entry of shellEntries) {
+    const clean = entry.split(/[?#]/)[0].replace(/^\.\//, '');
+    if (clean && !exists(clean)) missingShell.push(entry);
+  }
+  if (missingShell.length) {
+    fail('Fichiers shellFiles introuvables sur le disque (' + missingShell.length + ') : ' + missingShell.join(', '));
+  } else {
+    ok('Tous les fichiers shellFiles du service worker existent sur le disque (' + shellEntries.length + ' entrées).');
+  }
+}
 if (failures.length) process.exit(1);
 ok('Manifest, raccourcis, installation, cache, navigation hors ligne et mise à jour PWA vérifiés.');

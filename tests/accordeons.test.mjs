@@ -31,7 +31,7 @@ test('Accordéons : motif APG, hash, impression, reduced-motion, tout déplier/r
   assert.match(css, /\.cb-acc-panel\[hidden\]\{display:block!important\}/);
   assert.match(css, /prefers-reduced-motion:reduce/);
   const sw = read('sw.js');
-  assert.match(sw, /cafe-benin-shell-v137/);
+  assert.match(sw, /cafe-benin-shell-v138/);
   assert.ok(sw.includes('./accordeons.css') && sw.includes('./accordeons.js'));
 });
 

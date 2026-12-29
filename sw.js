@@ -1,17 +1,17 @@
 'use strict';
 
-const SHELL_CACHE = 'cafe-benin-shell-v137';
-const RUNTIME_CACHE = 'cafe-benin-runtime-v137';
+const SHELL_CACHE = 'cafe-benin-shell-v138';
+const RUNTIME_CACHE = 'cafe-benin-runtime-v138';
 const MAX_RUNTIME_ENTRIES = 140;
 const scopeUrl = new URL(self.registration.scope);
 const shellFiles = [
   './', './index.html', './site.webmanifest', './favicon.svg', './404.html',
   './styles.css', './v4.css', './motion.css', './theme.css', './polish.css',
   './portal.css', './atlas.css', './fonts.css', './fonts/dm-sans-latin.woff2', './fonts/dm-sans-latin-ext.woff2', './fonts/cormorant-garamond-latin.woff2', './fonts/cormorant-garamond-latin-ext.woff2', './app.js', './app.js?v=restructure-6', './dictionary-v4.js', './local-assistant.js', './ask-cafe.js', './ask-cafe.js?v=local-only-109',
-  './experience.css', './premium.css', './print.css', './print-support.js', './content-index.js', './english-tools.js', './lang.js', './lang.js?v=restructure-1', './guide-nav.js', './cookie-consent.js', './cookie-consent.css', './search-fallback.js', './redesign.js', './redesign.css', './menu.css', './menu.css?v=restructure-3', './restructure.css?v=restructure-11', './site-search.js?v=4', './home-navigation.js', './b-86d791fc45.css', './plan-du-site.html', './menu.js', './menu.js?v=restructure-4', './explorer.js', './map.js', './tools.js', './sitemap.xml', './da-traversee.css', './da-traversee.js', './compagnons-du-cafe.html',
+  './experience.css', './premium.css', './print.css', './print-support.js', './content-index.js', './english-tools.js', './lang.js', './lang.js?v=restructure-1', './guide-nav.js', './cookie-consent.js', './cookie-consent.css', './search-fallback.js', './redesign.js', './redesign.css', './menu.css', './menu.css?v=restructure-3', './restructure.css?v=restructure-11', './b-86d791fc45.css', './plan-du-site.html', './menu.js', './menu.js?v=restructure-4', './explorer.js', './map.js', './tools.js', './sitemap.xml', './da-traversee.css', './da-traversee.js', './compagnons-du-cafe.html',
   './guide-parcours-v1.css', './guide-checklist-v1.js',
-  './illustrations-motion.css?v=1', './illustrations-motion.js?v=1', './img/tasse-vapeur-affiche.webp', './carte-benin.html', './benin-atlas-v1.css', './benin-atlas-v1.js', './data/benin-communes-poles-2026.csv',
-  './parcours-7-jours.html', './parcours-7-jours-en.html', './carnet-terrain-benin.html', './serie-video-compagnons.html', './auteur-methode.html', './p1p2.css', './p1p2.js', './accordeons.css', './accordeons.js', './illustrations-plus.css?v=20261220', './motion-plus.css', './motion-plus.js'
+  './carte-benin.html', './benin-atlas-v1.css', './benin-atlas-v1.js', './data/benin-communes-poles-2026.csv',
+  './parcours-7-jours.html', './parcours-7-jours-en.html', './carnet-terrain-benin.html', './serie-video-compagnons.html', './auteur-methode.html', './p1p2.css', './p1p2.js', './accordeons.css', './accordeons.js', './motion-plus.css', './motion-plus.js'
 ];
 
 function isInsideScope(url) {
