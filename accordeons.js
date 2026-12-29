@@ -31,7 +31,7 @@
   };
   const cfg = CONFIG[page] || (/^chapitre-.+\.html$/.test(page)
     ? { mode: 'sections', exclude: '.chapter-hero,.cb-r-print-sheet,.p1p2-share,.cb-extra' }
-    : (page === '404.html' ? null : { mode: 'auto', minText: 180,
+    : (['404.html','schemas.html','schemas-en.html','varietes.html','dictionnaire.html','outils.html'].includes(page) ? null : { mode: 'auto', minText: 180,
         exclude: '[data-no-fold],#hero,.hero,.chapter-hero,.observatory-hero,#da-carte-benin,#newsletter,.p1p2-share,.cb-r-print-sheet' }));
   if (!cfg) return;
   const main = document.querySelector('main');

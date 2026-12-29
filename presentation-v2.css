@@ -1,0 +1,63 @@
+/* Café Bénin — présentation v2 (2026-12-30)
+   Un système, trois gabarits : accueil / chapitre / catalogue.
+   Chargé en dernier, il unifie sans supprimer aucun contenu.
+   DA signature : papier coton, latérite, cerise, feuille, ligne grain-sillon. */
+:root{
+  --pv2-papier:#faf6ee; --pv2-encre:#2b2118; --pv2-laterite:#9a4a1f;
+  --pv2-cerise:#a31621; --pv2-feuille:#3d6b35; --pv2-ligne:#e3d5c0;
+  --pv2-carte:#fffdf8; --pv2-rayon:14px;
+}
+body{background:var(--pv2-papier);color:var(--pv2-encre)}
+/* Typographie unique : serif titres, sans texte, échelle resserrée */
+h1,h2{font-family:Fraunces,Georgia,serif;letter-spacing:-.01em}
+body[data-gabarit="chapitre"] h1,body[data-gabarit="catalogue"] h1{
+  font-size:clamp(1.9rem,4.2vw,2.9rem)!important;line-height:1.08!important;
+  max-width:22ch;margin-block:.35em .3em}
+body[data-gabarit="accueil"] h1{font-size:clamp(2.2rem,5.5vw,3.8rem)!important;line-height:1.05!important}
+.page-intro p,.hero-text p{max-width:62ch}
+/* Header unique, nav directe */
+.nav{background:color-mix(in srgb,var(--pv2-papier) 94%,transparent);
+  border-bottom:2px solid var(--pv2-laterite);backdrop-filter:blur(6px)}
+.nav-links{display:flex;gap:.25rem;align-items:center;flex-wrap:nowrap}
+.nav-links a{padding:.55rem .7rem;border-radius:999px;font-weight:600;white-space:nowrap}
+.nav-links a:hover,.nav-links a[aria-current]{background:var(--pv2-laterite);color:#fff}
+.brand-mark{background:var(--pv2-cerise)!important;color:#fff!important;border-radius:50%}
+/* Accueil : 1 CTA principal, secondaire discret, recherche sobre */
+.hero-cta{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}
+.hero-cta .btn.gold,.hero-cta .btn:first-child{background:var(--pv2-cerise)!important;color:#fff!important;
+  padding:.9rem 1.5rem;border-radius:999px;font-weight:700}
+.hero-cta .btn:not(:first-child){background:transparent!important;color:var(--pv2-laterite)!important;
+  border:1.5px solid var(--pv2-laterite);padding:.8rem 1.2rem;border-radius:999px}
+.hero-search{max-width:34rem;opacity:.92}
+/* Catalogue : grille unique schemas / varietes / dictionnaire / outils */
+body[data-gabarit="catalogue"] .cb-schema-card,
+body[data-gabarit="catalogue"] .cb-var-card{
+  background:var(--pv2-carte);border:1px solid var(--pv2-ligne);
+  border-top:4px solid var(--pv2-feuille);border-radius:var(--pv2-rayon);
+  padding:1rem 1.1rem}
+.cb-schema-figure svg,.cb-schema-raw svg{width:100%;height:auto;background:#fff;border-radius:10px}
+.pv2-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
+.pv2-group-title{grid-column:1/-1;font-size:1.35rem;color:var(--pv2-laterite);
+  border-bottom:2px solid var(--pv2-ligne);padding-bottom:.3rem;margin:.8rem 0 0}
+/* Varietes compact par défaut, fiche complète dépliable (contenu conservé) */
+.cb-var-card.pv2-compact .cb-var-meta,.cb-var-card.pv2-compact .cb-var-limit,
+.cb-var-card.pv2-compact .cb-var-src{display:none}
+.pv2-toggle{margin-top:.6rem;background:var(--pv2-feuille);color:#fff;border:0;
+  padding:.55rem 1rem;border-radius:999px;font-weight:700;cursor:pointer;min-height:44px}
+/* Pilules : seulement pages longues (JS retire catalogue), style sobre */
+.cb-acc-btn{border-radius:999px}
+:focus-visible{outline:3px solid var(--pv2-cerise);outline-offset:2px}
+@media (max-width:760px){
+  .nav-links{overflow-x:auto;scrollbar-width:none;padding-block:.3rem}
+  .nav-links::-webkit-scrollbar{display:none}
+  body[data-gabarit="chapitre"] h1,body[data-gabarit="catalogue"] h1{font-size:1.85rem!important}
+  .pv2-grid{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.nav,.pv2-toggle{display:none!important}.cb-var-card .cb-var-meta,.cb-var-card .cb-var-limit,.cb-var-card .cb-var-src{display:block!important}}
+html,body{overflow-x:clip}
+@media (max-width:760px){
+  .nav-inner{flex-wrap:wrap!important}
+  .nav-links{order:3;flex-basis:100%;max-width:100%}
+}
