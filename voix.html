@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>L’Atlas qui écoute — prototype voix | Café Bénin</title>
-<meta name="description" content="Prototype voix Café Bénin : recherche orale et écrite dans l’encyclopédie, lexique café et communes du Bénin, audio local, transcription TinyASR en préparation.">
+<title>L’Atlas qui écoute — voix locale | Café Bénin</title>
+<meta name="description" content="Posez votre question à voix haute : transcription locale TinyASR dans le navigateur, aucun audio envoyé, recherche dans l’encyclopédie Café Bénin.">
 <meta name="theme-color" content="#f5f0e7">
 <link rel="canonical" href="https://cafe-benin.pages.dev/voix">
-<meta property="og:title" content="L’Atlas qui écoute — prototype voix | Café Bénin">
-<meta property="og:description" content="Recherche orale et écrite dans l’encyclopédie Café Bénin, audio local.">
+<meta property="og:title" content="L’Atlas qui écoute — voix locale | Café Bénin">
+<meta property="og:description" content="Recherche orale et écrite dans l’encyclopédie Café Bénin, transcription locale.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cafe-benin.pages.dev/voix">
 <meta property="og:image" content="https://cafe-benin.pages.dev/img/social-card.jpg">
 <meta property="og:image:alt" content="Visuel éditorial du projet Café Bénin">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="L’Atlas qui écoute — prototype voix | Café Bénin">
-<meta name="twitter:description" content="Recherche orale et écrite dans l’encyclopédie Café Bénin, audio local.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"L’Atlas qui écoute — prototype voix","url":"https://cafe-benin.pages.dev/voix","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Café Bénin","url":"https://cafe-benin.pages.dev/"}}</script>
+<meta name="twitter:title" content="L’Atlas qui écoute — voix locale | Café Bénin">
+<meta name="twitter:description" content="Recherche orale et écrite dans l’encyclopédie Café Bénin, transcription locale.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"L’Atlas qui écoute — voix locale","url":"https://cafe-benin.pages.dev/voix","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Café Bénin","url":"https://cafe-benin.pages.dev/"}}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="voix.css">
 </head>
@@ -25,23 +25,26 @@
 <header class="top"><a class="brand" href="index.html">Café Bénin</a><nav aria-label="Navigation principale"><a href="explorer.html">Explorer</a><a href="benin.html">Bénin</a><a href="varietes.html">Variétés</a><a href="outils.html">Outils</a><a href="dictionnaire.html">Dictionnaire</a></nav></header>
 <button id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button><nav id="mobile-nav" aria-hidden="true" aria-label="Navigation mobile"><a href="index.html">Accueil</a></nav><div id="search-modal" role="dialog" aria-modal="true" aria-label="Recherche globale" hidden><label for="global-search">Rechercher</label><input id="global-search" type="search"></div><main id="accueil">
 <section class="hero">
-<p class="eyebrow">La voix du terrain · prototype</p>
+<p class="eyebrow">La voix du terrain</p>
 <h1>L’Atlas qui écoute</h1>
-<p class="lead">Posez une question sur le café, une variété ou une commune du Bénin. La recherche ci-dessous interroge déjà l’encyclopédie Café Bénin.</p>
+<p class="lead">Posez une question sur le café, une variété ou une commune du Bénin, à voix haute ou au clavier. La transcription tourne dans votre navigateur et la recherche interroge l’encyclopédie Café Bénin.</p>
 <p class="badge">Votre voix reste sur votre appareil. Aucun audio n’est envoyé au serveur.</p>
 <div class="notice" role="note">
-<strong>État honnête du prototype :</strong> l’interface, le micro local, le lexique de correction et la recherche sont actifs. La transcription automatique TinyASR n’est pas encore branchée sur cette page : elle demandera le téléchargement, seulement après votre clic, du modèle français <code>fr-de</code> d’environ 31 Mo depuis la source officielle, puis une transcription locale en WebAssembly. En attendant, écrivez ou utilisez la dictée de votre appareil dans le champ, puis corrigez avant de chercher.
+<strong>Premier usage :</strong> cliquez sur le micro pour télécharger une seule fois le moteur et le modèle français TinyASR, environ 31 Mo, de préférence en Wi-Fi. Le modèle est ensuite gardé dans le cache de votre navigateur et la transcription reste locale. Vous pouvez aussi écrire directement, sans rien télécharger.
 </div>
 </section>
 <section class="panel" aria-labelledby="parler">
 <h2 id="parler">Parler ou écrire</h2>
 <div class="microw">
-<button id="mic" type="button" aria-pressed="false">🎙 Tester mon micro</button>
+<button id="mic" type="button" aria-pressed="false">🎙 Parler</button>
 <button id="stop" type="button" disabled>Arrêter</button>
 <span id="mic-status" role="status" aria-live="polite">Micro non démarré.</span>
 </div>
+<div id="dl" hidden>
+<progress id="dlbar" max="100" value="0" aria-label="Progression du téléchargement du modèle"></progress>
+<span id="dltext" role="status" aria-live="polite"></span>
+</div>
 <canvas id="sillon" width="900" height="120" role="img" aria-label="Ligne grain-sillon animée par le niveau de votre voix"></canvas>
-<audio id="playback" controls hidden></audio>
 <label for="question">Votre question, modifiable avant recherche</label>
 <textarea id="question" rows="3" placeholder="Exemple : où pousse le Robusta à Couffo ?"></textarea>
 <div id="suggestions" aria-live="polite"></div>
@@ -61,14 +64,13 @@
 <div id="results" aria-live="polite"><p>Les pages les plus proches de votre question apparaîtront ici, avec leur lien source.</p></div>
 </section>
 <section class="panel">
-<h2>Comment la transcription locale sera branchée</h2>
+<h2>Comment ça marche</h2>
 <ol>
-<li>Vous cliquez sur le micro et acceptez l’avertissement de téléchargement d’environ 31 Mo, de préférence en Wi-Fi.</li>
-<li>Le modèle français TinyASR est téléchargé une fois depuis la source officielle Hugging Face <em>TelegramMessenger/TinyASR</em>, puis gardé dans le cache du navigateur.</li>
+<li>Vous cliquez sur le micro : le moteur et le modèle français <code>fr-de</code> TinyASR, environ 31 Mo, sont téléchargés une fois depuis les sources officielles, puis gardés dans le cache du navigateur.</li>
 <li>La transcription tourne dans votre navigateur en WebAssembly ; l’audio ne quitte pas l’appareil.</li>
-<li>Le texte reste modifiable, les mots incertains sont signalés, le lexique café et communes propose des corrections.</li>
+<li>Le texte reste modifiable, le lexique café et communes propose des corrections, puis la recherche répond avec les pages sources.</li>
 </ol>
-<p>Crédit prévu : TinyASR, licence Apache 2.0. Français et anglais d’abord ; aucun pack fon ou yoruba n’était publié dans les fichiers vérifiés le 30 décembre 2026.</p>
+<p>Crédit : TinyASR, licence Apache 2.0, modèle <em>TelegramMessenger/TinyASR</em> sur Hugging Face. Français d’abord ; aucun pack fon ou yoruba n’était publié dans les fichiers vérifiés le 30 décembre 2026.</p>
 </section>
 </main>
 <footer><a href="index.html">Accueil</a> · <a href="plan-du-site.html">Plan du site</a> · <a href="confidentialite.html">Confidentialité</a></footer>
