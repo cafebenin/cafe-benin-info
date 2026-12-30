@@ -18,42 +18,41 @@
 <meta name="twitter:description" content="Recherche orale et écrite dans l’encyclopédie Café Bénin, transcription locale.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"L’Atlas qui écoute — voix locale","url":"https://cafe-benin.pages.dev/voix","inLanguage":"fr-FR","isPartOf":{"@type":"WebSite","name":"Café Bénin","url":"https://cafe-benin.pages.dev/"}}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="fonts/cormorant-garamond-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/dm-sans-latin.woff2" crossorigin>
 <link rel="stylesheet" href="voix.css">
 <link rel="stylesheet" href="refonte-pdf.css">
 </head>
 <body>
 <a class="skip-link" href="#accueil">Aller au contenu principal</a>
-<header class="top"><a class="brand" href="index.html">Café Bénin</a><nav aria-label="Navigation principale"><a href="explorer.html">Explorer</a><a href="benin.html">Bénin</a><a href="varietes.html">Variétés</a><a href="outils.html">Outils</a><a href="dictionnaire.html">Dictionnaire</a></nav></header>
-<button id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button><nav id="mobile-nav" aria-hidden="true" aria-label="Navigation mobile"><a href="index.html">Accueil</a></nav><div id="search-modal" role="dialog" aria-modal="true" aria-label="Recherche globale" hidden><label for="global-search">Rechercher</label><input id="global-search" type="search"></div><main id="accueil">
+<header class="top">
+<a class="brand" href="index.html"><span class="grain" aria-hidden="true"></span>Café Bénin</a>
+<nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="explorer.html">Explorer</a><a href="benin.html">Bénin</a><a href="varietes.html">Variétés</a><a href="outils.html">Outils</a><a href="dictionnaire.html">Dictionnaire</a></nav>
+<button id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+</header>
+<nav id="mobile-nav" aria-hidden="true" aria-label="Navigation mobile"><a href="index.html">Accueil</a><a href="explorer.html">Explorer</a><a href="benin.html">Bénin</a><a href="varietes.html">Variétés</a><a href="outils.html">Outils</a><a href="dictionnaire.html">Dictionnaire</a></nav>
+<div id="search-modal" role="dialog" aria-modal="true" aria-label="Recherche globale" hidden><label for="global-search">Rechercher</label><input id="global-search" type="search"></div>
+<main id="accueil">
 <section class="hero">
 <p class="eyebrow">La voix du terrain</p>
 <h1>L’Atlas qui écoute</h1>
-<p class="lead">Posez une question sur le café, une variété ou une commune du Bénin, à voix haute ou au clavier. La transcription tourne dans votre navigateur et la recherche interroge l’encyclopédie Café Bénin.</p>
-<p class="badge">Votre voix reste sur votre appareil. Aucun audio n’est envoyé au serveur.</p>
-<div class="notice" role="note">
-<strong>Premier usage :</strong> cliquez sur le micro pour télécharger une seule fois le moteur et le modèle français TinyASR, environ 31 Mo, de préférence en Wi-Fi. Le modèle est ensuite gardé dans le cache de votre navigateur et la transcription reste locale. Vous pouvez aussi écrire directement, sans rien télécharger.
-</div>
-<ol class="cb-steps" aria-label="Parcours en quatre étapes">
-<li><strong>1. Parler</strong><span>Activez le micro, ou écrivez au clavier.</span></li>
-<li><strong>2. Transcrire</strong><span>La transcription locale affiche votre question en texte.</span></li>
-<li><strong>3. Relire</strong><span>Modifiez le texte avant de lancer la recherche.</span></li>
-<li><strong>4. Consulter</strong><span>Ouvrez les pages sources de l’encyclopédie.</span></li>
-</ol>
-</section>
-<section class="panel" aria-labelledby="parler">
-<h2 id="parler">Parler ou écrire</h2>
+<p class="lead">Votre question café, variété ou commune du Bénin — à voix haute ou au clavier.</p>
+<section class="panel voice-panel" aria-labelledby="parler">
+<h2 id="parler" class="sr-only">Parler ou écrire</h2>
 <div class="microw">
-<button id="mic" type="button" aria-pressed="false">🎙 Parler</button>
+<button id="mic" type="button" aria-pressed="false"><span class="mic-dot" aria-hidden="true"></span>Parler</button>
 <button id="stop" type="button" disabled>Arrêter</button>
-<span id="mic-status" role="status" aria-live="polite">Micro non démarré.</span>
 </div>
+<p class="mic-line"><span id="mic-status" role="status" aria-live="polite">Micro non démarré.</span></p>
 <div id="dl" hidden>
 <progress id="dlbar" max="100" value="0" aria-label="Progression du téléchargement du modèle"></progress>
 <span id="dltext" role="status" aria-live="polite"></span>
 </div>
 <canvas id="sillon" width="900" height="120" role="img" aria-label="Ligne grain-sillon animée par le niveau de votre voix"></canvas>
+<p class="badge">Votre voix reste sur votre appareil. Aucun audio n’est envoyé au serveur.</p>
+<p class="tiny-note"><strong>Premier usage :</strong> modèle TinyASR d’environ 31 Mo téléchargé une seule fois, Wi-Fi conseillé. Écrire au clavier ne télécharge rien.</p>
 <label for="question">Votre question, modifiable avant recherche</label>
-<textarea id="question" rows="3" placeholder="Exemple : où pousse le Robusta à Couffo ?"></textarea>
+<textarea id="question" rows="2" placeholder="Exemple : où pousse le Robusta à Couffo ?"></textarea>
 <div id="suggestions" aria-live="polite"></div>
 <div class="actions">
 <button id="search" type="button" class="primary">Chercher dans Café Bénin</button>
@@ -65,6 +64,22 @@
 <button type="button" data-q="filtre coule trop vite">Filtre trop rapide</button>
 <button type="button" data-q="variétés café Bénin">Variétés du Bénin</button>
 </div></details>
+<details><summary>Premier usage et confidentialité, en détail</summary>
+<p>Posez une question sur le café, une variété ou une commune du Bénin, à voix haute ou au clavier. La transcription tourne dans votre navigateur et la recherche interroge l’encyclopédie Café Bénin.</p>
+<div class="notice" role="note">
+<strong>Premier usage :</strong> cliquez sur le micro pour télécharger une seule fois le moteur et le modèle français TinyASR, environ 31 Mo, de préférence en Wi-Fi. Le modèle est ensuite gardé dans le cache de votre navigateur et la transcription reste locale. Vous pouvez aussi écrire directement, sans rien télécharger.
+</div>
+</details>
+</section>
+<p class="steps-strip" aria-hidden="true"><span>1 Parler</span><i>→</i><span>2 Transcrire</span><i>→</i><span>3 Relire</span><i>→</i><span>4 Consulter</span></p>
+<details class="steps-details"><summary>Le parcours en quatre étapes</summary>
+<ol class="cb-steps" aria-label="Parcours en quatre étapes">
+<li><strong>1. Parler</strong><span>Activez le micro, ou écrivez au clavier.</span></li>
+<li><strong>2. Transcrire</strong><span>La transcription locale affiche votre question en texte.</span></li>
+<li><strong>3. Relire</strong><span>Modifiez le texte avant de lancer la recherche.</span></li>
+<li><strong>4. Consulter</strong><span>Ouvrez les pages sources de l’encyclopédie.</span></li>
+</ol>
+</details>
 </section>
 <section class="panel" aria-labelledby="resultats">
 <h2 id="resultats">Résultats</h2>

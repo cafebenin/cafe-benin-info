@@ -205,3 +205,15 @@ onmessage=async(ev)=>{
   mic.addEventListener('click', startMic);
   stop.addEventListener('click', () => stopMic(true));
 })();
+
+/* Menu mobile de la page voix : état ARIA synchronisé. */
+(() => {
+  const t = document.querySelector('#nav-toggle');
+  const n = document.querySelector('#mobile-nav');
+  if (!t || !n) return;
+  t.addEventListener('click', () => {
+    const open = n.classList.toggle('open');
+    t.setAttribute('aria-expanded', String(open));
+    n.setAttribute('aria-hidden', String(!open));
+  });
+})();
