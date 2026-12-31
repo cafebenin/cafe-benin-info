@@ -1,0 +1,242 @@
+/* Café Bénin — refonte 2026, couche de design.
+   S'ajoute à la feuille existante : ne touche ni à la structure du menu, ni aux scripts.
+   Palette conservée (beige / brun). */
+@import url('/fonts/fonts.css');
+
+:root{
+  --cb-cream:#faf7f2; --cb-paper:#fffdf9; --cb-ink:#221610; --cb-soft:#f2e9db;
+  --cb-line:#e4d8c6; --cb-accent:#8a5125; --cb-accent-2:#b9793c; --cb-muted:#5d5145;
+  --cb-serif:'Fraunces',"Cormorant Garamond",Georgia,serif;
+  --cb-sans:'Inter',system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
+}
+
+/* 1. Typographie */
+body, button, input, select, textarea{font-family:var(--cb-sans)!important; letter-spacing:-.003em}
+body{font-size:17px; line-height:1.68; color:var(--cb-ink)}
+h1,h2,h3,.hero h1,.band h2{font-family:var(--cb-serif)!important; font-weight:600; letter-spacing:-.015em}
+h1{line-height:1.04}
+h2{line-height:1.14}
+h3{line-height:1.25; font-weight:700}
+p, li{max-width:68ch}
+
+/* 2. Héros : plus grand, plus lisible sur la photo */
+.hero h1{font-size:clamp(2.35rem,5.6vw,4rem)!important; max-width:22ch; text-wrap:balance}
+.hero.hero-photo h1{text-shadow:0 2px 24px rgba(20,12,6,.45)}
+.hero p, .hero .lead{font-size:clamp(1.02rem,1.5vw,1.16rem)}
+.hero.hero-photo p, .hero.hero-photo .lead{text-shadow:0 1px 16px rgba(20,12,6,.5)}
+.hero{position:relative; isolation:isolate}
+.hero.hero-photo::after{content:""; position:absolute; inset:0; pointer-events:none; z-index:-1;
+  background:linear-gradient(100deg,rgba(24,14,8,.55) 0%,rgba(24,14,8,.26) 55%,rgba(24,14,8,.04) 100%)}
+.hero .container, .hero .hero-text{position:relative; z-index:2}
+
+/* 3. Rythme des sections */
+.band, .da-section, section.container{padding-block:clamp(2.1rem,4.2vw,3.4rem)}
+h2 + p, h2 + .lead{margin-top:.5rem}
+.eyebrow, .hero .eyebrow{letter-spacing:.15em; text-transform:uppercase; font-size:.72rem; font-weight:700; color:var(--cb-accent)}
+
+/* 4. Cartes et tuiles : bord net, sans ombre lourde */
+.pm-door, .pm-pillars > *, .tile, .da-carte-zone > *{
+  border-radius:14px!important; border:1px solid var(--cb-line)!important;
+  background:var(--cb-paper)!important; transition:transform .16s ease, border-color .16s ease}
+.pm-door:hover, .pm-pillars > *:hover, .tile:hover{transform:translateY(-2px); border-color:var(--cb-accent-2)!important}
+
+/* 5. Blocs repliables (page courte) */
+.cb-fold{width:calc(100% - 2.5rem); max-width:1180px; margin-inline:auto;
+  border:1px solid var(--cb-line); border-radius:14px; background:var(--cb-paper); margin-block:.7rem; overflow:hidden}
+@media (min-width:1240px){.cb-fold{width:100%}}
+.cb-fold > summary{cursor:pointer; padding:1rem 1.15rem; font-weight:650; font-family:var(--cb-sans);
+  list-style:none; display:flex; justify-content:space-between; align-items:center; gap:1rem; font-size:1.02rem}
+.cb-fold > summary::-webkit-details-marker{display:none}
+.cb-fold > summary::after{content:"+"; color:var(--cb-accent); font-weight:700; font-size:1.25rem; line-height:1}
+.cb-fold[open] > summary::after{content:"–"}
+.cb-fold > *:not(summary){padding-inline:1.15rem}
+.cb-fold > *:last-child{padding-bottom:1.1rem}
+
+/* 6. Mouvement discret */
+@media (prefers-reduced-motion:no-preference){
+  .pm-door, .tile{will-change:transform}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important; transition-duration:.001ms!important}
+}
+
+/* 7. Mouvement — inspiré des références X de Kevin : apparition au défilement,
+   en-tête qui se compacte, ouverture fluide des blocs, parallaxe douce de l'accueil */
+@media (prefers-reduced-motion:no-preference){
+  .cb-rv{opacity:0; transform:translateY(14px); transition:opacity .55s cubic-bezier(.22,.61,.36,1), transform .55s cubic-bezier(.22,.61,.36,1)}
+  .cb-rv.cb-in{opacity:1; transform:none}
+  .cb-rv-d1{transition-delay:.07s}.cb-rv-d2{transition-delay:.14s}.cb-rv-d3{transition-delay:.21s}
+  header.site-header, .site-header{transition:box-shadow .25s ease, padding .25s ease, background-color .25s ease}
+  .cb-scrolled .site-header{box-shadow:0 6px 22px rgba(74,42,24,.10); background-color:rgba(250,246,238,.94); backdrop-filter:blur(8px)}
+  .hero::after{transition:transform .6s ease-out}
+  .cb-fold > summary::after{transition:transform .2s ease}
+  .cb-fold[open] > summary::after{transform:rotate(180deg)}
+  .cb-fold > summary:hover{background:rgba(140,74,42,.05)}
+  a:hover{text-decoration-thickness:2px}
+}
+
+/* 8. Lisibilité du sur-titre sur la photo sombre de l'accueil */
+.hero.hero-photo .eyebrow, .hero.hero-photo .hero-eyebrow{color:#f6dcae!important; text-shadow:0 1px 3px rgba(24,12,4,.65)}
+.hero:not(.hero-photo) .eyebrow{color:var(--cb-accent)!important; text-shadow:none}
+.hero.hero-photo h1{text-shadow:0 2px 18px rgba(24,12,4,.35)}
+
+/* 9. Tableaux, figures, listes, encadrés : traitement éditorial unifié */
+.table-wrap, .table-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch; border-radius:14px}
+table{width:100%; border-collapse:collapse; font-size:.94rem; margin:1.2rem 0; background:var(--cb-paper);
+  border:1px solid var(--cb-line); border-radius:14px; overflow:hidden}
+thead th{background:var(--cb-soft); color:var(--cb-ink); font-family:var(--cb-sans); font-weight:700;
+  font-size:.78rem; letter-spacing:.06em; text-transform:uppercase; text-align:left; padding:.7rem .85rem;
+  border-bottom:1px solid var(--cb-line); white-space:nowrap}
+tbody td, tbody th{padding:.62rem .85rem; border-bottom:1px solid var(--cb-line); vertical-align:top}
+tbody tr:last-child td, tbody tr:last-child th{border-bottom:0}
+tbody tr:nth-child(even){background:rgba(178,140,98,.06)}
+tbody tr:hover{background:rgba(185,121,60,.09)}
+table caption, .table-note{caption-side:bottom; text-align:left; color:var(--cb-muted); font-size:.82rem; padding:.5rem .85rem}
+@media (max-width:640px){
+  table{font-size:.86rem}
+  thead th, tbody td, tbody th{padding:.5rem .6rem}
+}
+
+figure{margin:1.6rem 0}
+figure img, figure picture img{border-radius:14px; border:1px solid var(--cb-line)}
+figcaption{color:var(--cb-muted); font-size:.84rem; line-height:1.5; margin-top:.5rem; max-width:70ch}
+
+.band ul, .band ol, section.container ul, section.container ol{padding-left:1.15rem}
+.band li, section.container li{margin-block:.35rem}
+.band li::marker, section.container li::marker{color:var(--cb-accent-2)}
+
+.tech-note, .note, .encadre, .callout{border-left:3px solid var(--cb-accent-2); background:var(--cb-soft);
+  padding:.9rem 1.05rem; border-radius:0 12px 12px 0; margin:1.2rem 0; font-size:.94rem; color:var(--cb-ink)}
+.tech-note strong, .note strong{color:var(--cb-accent)}
+
+hr{border:0; height:1px; background:var(--cb-line); margin:2.2rem 0}
+
+/* 10. Héros à fond sombre (observatoire, chapitres) : texte clair, contraste vérifié */
+.observatory-hero h1, .chapter-hero h1{color:#fff7ec}
+.observatory-hero h1 span, .chapter-hero h1 span{color:#f6c995}
+.observatory-hero .eyebrow, .chapter-hero .eyebrow{color:#f6dcae!important; text-shadow:0 1px 3px rgba(24,12,4,.55)}
+.observatory-hero .lead, .chapter-hero .lead{color:#f4e9db}
+
+/* 11. Héros Observatoire : palette beige/brun, pas de vert (consigne Kevin) */
+.observatory-hero{background:linear-gradient(135deg,#3b2417 0%,#5c3a22 58%,#a9713f 100%)!important}
+
+/* 12. Sommaire de page : rend visible ce que la page contient */
+.cb-toc{
+  border:1px solid var(--cb-line); background:var(--cb-paper); border-radius:16px;
+  padding:clamp(16px,1.8vw,22px); margin:1.4rem 0 1.8rem;
+}
+.cb-toc-title{
+  font-family:var(--cb-sans); font-size:.72rem; font-weight:700; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--cb-accent); margin:0 0 .7rem;
+}
+.cb-toc ol{list-style:none; margin:0; padding:0; counter-reset:cbtoc;
+  display:grid; gap:.35rem 1.6rem}
+@media (min-width:900px){ .cb-toc ol{grid-template-columns:1fr 1fr} }
+.cb-toc li{counter-increment:cbtoc; margin:0}
+.cb-toc a{display:flex; gap:.6rem; align-items:baseline; text-decoration:none; color:var(--cb-ink);
+  padding:.34rem .1rem; border-bottom:1px solid transparent; transition:color .15s ease, border-color .15s ease}
+.cb-toc a::before{content:counter(cbtoc,decimal-leading-zero); font-size:.74rem; font-weight:700;
+  color:var(--cb-accent-2); font-variant-numeric:tabular-nums; flex:0 0 auto}
+.cb-toc a:hover{color:var(--cb-accent); border-bottom-color:var(--cb-line)}
+.cb-toc-more a::before{content:"+"}
+.cb-toc-more a{font-weight:600}
+
+/* 12b. Sommaires existants dans les héros sombres : contraste */
+.observatory-hero .cb-r-toc h2, .observatory-hero .cb-r-toc a, .chapter-hero .cb-r-toc h2, .chapter-hero .cb-r-toc a{color:#f6e7d5}
+.observatory-hero .cb-r-toc a:hover, .chapter-hero .cb-r-toc a:hover{color:#fff}
+
+/* 13. Barre de sections collante sur les pages longues */
+.cb-subnav{position:sticky; top:var(--cb-header-h,64px); z-index:30; background:rgba(250,247,242,.94);
+  backdrop-filter:blur(8px); border-bottom:1px solid var(--cb-line)}
+.cb-subnav-inner{display:flex; gap:.4rem; overflow-x:auto; padding:.5rem clamp(.9rem,3vw,1.6rem);
+  scrollbar-width:none; -webkit-overflow-scrolling:touch}
+.cb-subnav-inner::-webkit-scrollbar{display:none}
+.cb-subnav a{flex:0 0 auto; font-size:.82rem; font-weight:600; text-decoration:none; color:var(--cb-muted);
+  border:1px solid var(--cb-line); background:var(--cb-paper); border-radius:999px; padding:.34rem .7rem;
+  transition:color .15s ease, border-color .15s ease, background .15s ease}
+.cb-subnav a:hover{color:var(--cb-accent); border-color:var(--cb-accent-2)}
+.cb-subnav a[aria-current="true"]{color:#fffdf9; background:var(--cb-accent); border-color:var(--cb-accent)}
+@media (max-width:640px){ .cb-subnav a{font-size:.78rem} }
+
+/* 14. En-têtes de page intérieure : hiérarchie lisible, titre contenu */
+.page-intro{gap:clamp(14px,2.6vw,36px); align-items:end}
+@media (min-width:900px){ .page-intro{display:grid; grid-template-columns:1.15fr 1fr} }
+.page-intro h1{font-size:clamp(1.85rem,3.3vw,2.85rem)!important; line-height:1.1; max-width:24ch}
+.page-intro > p{color:var(--cb-muted); font-size:clamp(.98rem,1.2vw,1.08rem); max-width:52ch; margin:0}
+
+/* 15. Illustrations de repères : rendues à leur taille native, centrées,
+   pour que le contenu réel de la page reste visible dès le premier écran. */
+figure img[src$=".svg"],
+img[src$="varietes-reperes.svg"] {
+  display: block;
+  width: 100%;
+  max-width: 660px;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* 16. En-tête : la barre de navigation débordait sur les commandes à partir de
+   1400 px (les libellés passaient sous « Français »). On resserre les espacements
+   avant de masquer quoi que ce soit. */
+@media (max-width:1440px){
+  .nav-links{gap:.6rem}
+  .nav-links > a, .nav-group > button{font-size:.84rem; padding-left:.4rem; padding-right:.4rem}
+}
+@media (max-width:1240px){
+  .nav-links{gap:.35rem}
+  .nav-links > a, .nav-group > button{font-size:.79rem; padding-left:.3rem; padding-right:.3rem}
+}
+
+/* 16b. Les entrées de menu sont des <details>/<summary>, pas des boutons :
+   on cible les bons éléments et on empêche tout débordement. */
+@media (max-width:1440px){
+  .nav-links{gap:.55rem; flex-wrap:nowrap; min-width:0}
+  .nav-links > a, .nav-links summary{font-size:.84rem; padding-left:.4rem; padding-right:.4rem}
+}
+@media (max-width:1240px){
+  .nav-links{gap:.3rem}
+  .nav-links > a, .nav-links summary{font-size:.78rem; padding-left:.28rem; padding-right:.28rem}
+}
+
+/* 16c. Les entrées de menu se compressaient et leur texte débordait sous les
+   commandes. On interdit la compression et on resserre jusqu'à ce que ça tienne. */
+.nav-links > a, .nav-links > details, .nav-links summary{flex:0 0 auto}
+@media (max-width:1440px){
+  .nav-links{gap:.45rem}
+  .nav-links > a, .nav-links summary{font-size:.8rem; padding-left:.32rem; padding-right:.32rem}
+  .nav-actions{gap:.35rem}
+  .nav-actions a, .nav-actions button{font-size:.78rem; padding-left:.5rem; padding-right:.5rem}
+}
+@media (max-width:1280px){
+  .nav-links{gap:.2rem}
+  .nav-links > a, .nav-links summary{font-size:.76rem; padding-left:.22rem; padding-right:.22rem}
+}
+
+/* 16d. chrome.css impose la taille du menu avec !important et un identifiant :
+   on reprend la même spécificité pour que la barre tienne réellement. */
+@media (max-width:1440px){
+  #site-nav .nav-links{gap:.3rem!important}
+  #site-nav .nav-links > a,
+  #site-nav .nav-links > details > summary{padding:0 .26rem!important; font-size:.79rem!important}
+  #site-nav .nav-actions{gap:.3rem!important}
+}
+@media (max-width:1300px){
+  #site-nav .nav-links{gap:.15rem!important}
+  #site-nav .nav-links > a,
+  #site-nav .nav-links > details > summary{padding:0 .2rem!important; font-size:.75rem!important}
+}
+
+/* ===== 17. En-tete uniforme : marque identique sur toutes les pages ===== */
+#site-nav .brand,
+#site-nav .brand span,
+#site-nav .brand span:not(.brand-mark){
+  font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;
+  font-weight:700!important;
+  letter-spacing:-.01em!important;
+}
+#site-nav .brand span:not(.brand-mark){font-size:1rem!important}
+#site-nav .brand-mark{
+  font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;
+  font-weight:700!important; font-size:1rem!important;
+  width:32px!important; height:32px!important; border-radius:10px!important;
+}

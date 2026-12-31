@@ -29,3 +29,239 @@ nav a[aria-current="page"]{font-weight:800;text-decoration:underline;text-underl
 
 html,body{overflow-x:clip}
 img,video,canvas,svg{max-width:100%}
+
+/* =========================================================================
+   Refonte 2026-12-31 — couche de finition éditoriale (additive).
+   Aucun contenu retiré : uniquement hiérarchie, lisibilité, navigation,
+   états interactifs, accessibilité et tenue sur mobile.
+   ========================================================================= */
+:root{
+  --cb-gap:clamp(1rem,2.2vw,1.9rem);
+  --cb-radius:16px;
+  --cb-shadow:0 10px 28px rgb(30 18 10 / 10%);
+  --cb-shadow-lg:0 22px 50px rgb(30 18 10 / 16%);
+  --cb-ring:0 0 0 3px color-mix(in srgb,var(--cb-focus) 45%,transparent);
+}
+:root[data-theme="dark"]{--cb-shadow:0 10px 28px rgb(0 0 0 / 45%);--cb-shadow-lg:0 22px 50px rgb(0 0 0 / 55%)}
+
+/* --- 1. Navigation : plus aucun chevauchement de 1024 à 1920 --- */
+.nav-inner{flex-wrap:nowrap;gap:.75rem;min-width:0}
+.brand{min-width:0}
+.nav-links{flex-wrap:nowrap;align-items:center;flex:0 0 auto}
+.nav-actions{flex-shrink:0}
+.lang-switch{display:flex;align-items:center;min-width:0}
+.lang-switch select{max-width:8.5rem;text-overflow:ellipsis}
+.lang-switch label,.lang-switch span{white-space:nowrap}
+@media (min-width:1280px){
+  .nav-links{gap:.7rem;font-size:.9rem}
+  .lang-switch select{max-width:5.6rem}
+  .nav-actions{gap:.35rem}
+}
+@media (min-width:1280px){
+  .nav-links>details>summary,.nav-links>a{font-size:.95rem}
+}
+#site-nav{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.3) blur(12px)}
+.nav-links>a,.nav-links>details>summary{min-height:44px;display:inline-flex;align-items:center}
+.menu-toggle{min-width:44px;min-height:44px}
+.search-trigger,.theme-toggle{min-height:44px}
+.search-trigger>span{white-space:nowrap}
+
+/* --- 2. Lecture : échelle, mesure et respiration --- */
+body{text-rendering:optimizeLegibility}
+main :is(p,li){max-width:74ch}
+.lead,.hero .lead{max-width:62ch}
+:is(h1,h2,h3,h4){text-wrap:balance}
+h2{margin-top:0}
+.band,.band.alt{padding-block:clamp(1.8rem,3.2vw,3rem)}
+.chapter-body section+section{margin-top:clamp(1.6rem,2.6vw,2.4rem)}
+.eyebrow{letter-spacing:.14em}
+
+/* --- 3. Composants : boutons, cartes, liens --- */
+.btn,button.btn,.chip.big,.support-link{min-height:48px}
+.btn{border-radius:999px;transition:transform .16s ease,box-shadow .16s ease,background-color .16s ease,border-color .16s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:var(--cb-shadow)}
+.btn:active{transform:translateY(0);box-shadow:none}
+.btn:disabled,.btn[aria-disabled="true"],button:disabled{opacity:.55;cursor:not-allowed;transform:none;box-shadow:none}
+:is(.tile,.more,.chapter-card,.pm-card,.row,.pager a,.search-result){transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease,background-color .16s ease}
+:is(.tile,.chapter-card,.pager a):hover{box-shadow:var(--cb-shadow-lg)}
+main a:not(.btn):not(.tile):not(.chip):not(.more):not(.row):not(.pager a){text-underline-offset:.18em;text-decoration-thickness:.06em}
+main a:not(.btn):hover{text-decoration-thickness:.12em}
+
+/* --- 4. Accordéons : repérables, animés, accessibles --- */
+:is(details,.acc){border-radius:var(--cb-radius)}
+main :is(details,.acc)>summary{position:relative;gap:.6rem;font-weight:700}
+main :is(details,.acc)>summary:hover{color:var(--cb-cerise)}
+main :is(details,.acc)[open]>summary{margin-bottom:.35rem}
+main :is(details,.acc)>summary::after{content:"";width:.55em;height:.55em;margin-left:auto;flex:none;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .18s ease}
+main :is(details,.acc)[open]>summary::after{transform:rotate(-135deg)}
+.acc>summary::after{content:none}
+.acc>summary{display:flex;align-items:center}
+
+/* --- 5. Formulaires et états --- */
+:is(input,textarea,select){border-radius:12px}
+:is(input,textarea,select):focus-visible{outline:3px solid var(--cb-focus);outline-offset:2px}
+textarea{min-height:7.5rem;line-height:1.55}
+label{font-weight:650}
+:is(input,textarea)[aria-invalid="true"]{border-color:#a1261d;box-shadow:0 0 0 3px rgb(161 38 29 / 18%)}
+:is(#results,#orientation,[role="status"]){scroll-margin-top:6rem}
+#results p:first-child,#orientation p:first-child{color:var(--text-2)}
+
+/* --- 6. Page « L'Atlas qui écoute » (/voix) --- */
+.voice-panel{padding:clamp(1rem,2.4vw,1.6rem)}
+.voice-panel .microw{display:flex;gap:.6rem;flex-wrap:wrap}
+.voice-panel :is(#mic,#stop){min-height:52px;border-radius:999px;font-weight:800}
+#mic[aria-pressed="true"]{box-shadow:0 0 0 6px color-mix(in srgb,var(--cb-cerise) 22%,transparent)}
+.mic-line{margin:.55rem 0 .2rem}
+.badge{display:block;border-radius:12px}
+.voice-panel textarea{margin-top:.35rem}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+.actions .primary{flex:1 1 16rem}
+.steps-strip{opacity:.9}
+.steps-details{margin-top:.6rem}
+
+/* --- 7. Détails de finition --- */
+::selection{background:color-mix(in srgb,var(--cb-gold) 45%,transparent)}
+html{scroll-padding-top:5.5rem}
+img{background-color:color-mix(in srgb,var(--cb-line) 35%,transparent)}
+@media (prefers-reduced-motion:reduce){
+  .btn:hover,:is(.tile,.chapter-card,.pager a):hover{transform:none}
+}
+@media print{
+  #site-nav,.nav-actions,.mobile-nav,.search-modal,.back-to-top{display:none!important}
+  main :is(p,li){max-width:none}
+}
+
+/* Chevron propre pour les menus de navigation (remplace le glyphe ▾) */
+.nav-links .nav-group>summary::after{content:"";display:inline-block;width:.42em;height:.42em;margin-left:.45em;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-.08em);transition:transform .18s ease}
+.nav-links .nav-group[open]>summary::after{transform:rotate(-135deg) translateY(.08em)}
+.mobile-group>summary::after{content:"";display:inline-block;width:.42em;height:.42em;margin-left:.45em;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg)}
+.mobile-group[open]>summary::after{transform:rotate(-135deg)}
+/* Le bouton de recherche garde une loupe nette sur petit écran */
+@media (max-width:640px){
+  .search-trigger{font-size:0;min-width:44px;padding-inline:.6rem}
+  .search-trigger::before{content:"";display:block;width:13px;height:13px;border:2px solid currentColor;border-radius:50%;position:relative;top:-1px;left:-1px}
+  .search-trigger>span{display:none}
+}
+/* 1280–1400 px : la barre tient sans chevauchement (libellé de recherche en icône) */
+@media (min-width:1280px){
+  .nav-actions .search-trigger{font-size:0;min-width:44px;padding-inline:.7rem}
+  .nav-actions .search-trigger::before{content:"⌕";font-size:1.2rem;line-height:1}
+  .nav-actions .search-trigger>span{display:none}
+}
+@media (min-width:1620px){
+  .nav-actions .search-trigger{font-size:inherit;min-width:0;padding-inline:.9rem}
+  .nav-actions .search-trigger::before{content:none}
+  .nav-actions .search-trigger>span{display:inline}
+}
+
+
+/* --- 8. Icônes dessinées (indépendantes de la police) et barre mobile --- */
+.search-trigger{position:relative}
+.search-trigger::before{content:none!important}
+.search-trigger::after{
+  content:"";position:absolute;width:18px;height:18px;top:calc(50% - 9px);left:.85rem;
+  background-color:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' d='M10.5 3.2a7.3 7.3 0 1 0 0 14.6 7.3 7.3 0 0 0 0-14.6zM15.8 15.8l4.6 4.6'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' d='M10.5 3.2a7.3 7.3 0 1 0 0 14.6 7.3 7.3 0 0 0 0-14.6zM15.8 15.8l4.6 4.6'/%3E%3C/svg%3E") center/contain no-repeat;
+  pointer-events:none;
+}
+.search-trigger{padding-left:2.4rem}
+@media (max-width:640px){.search-trigger{min-width:44px;padding:.45rem;font-size:0}.search-trigger::after{left:calc(50% - 9px)}}
+@media (min-width:1280px){.nav-actions .search-trigger{font-size:0;min-width:44px;padding:.45rem}.nav-actions .search-trigger::after{left:calc(50% - 9px)}}
+@media (min-width:1620px){.nav-actions .search-trigger{font-size:inherit;min-width:0;padding:.45rem .9rem .45rem 2.4rem}.nav-actions .search-trigger::after{left:.85rem}}
+.theme-toggle>span[aria-hidden]{display:inline-block;width:15px;height:15px;border-radius:50%;font-size:0;line-height:0;overflow:hidden;background:linear-gradient(90deg,currentColor 0 50%,transparent 50% 100%);border:1.5px solid currentColor;vertical-align:-2px}
+.theme-toggle{display:inline-flex;align-items:center;gap:.45rem}
+/* La barre d'outils « Explorer en pilules » respire sur petit écran */
+.cb-pilules-head{display:flex;flex-wrap:wrap;gap:.35rem .9rem;align-items:baseline}
+.cb-pilules-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.cb-pilules-search{min-height:44px;flex:1 1 14rem;min-width:0}
+.cb-pilules-actions>button{min-height:44px;flex:0 1 auto}
+@media (max-width:600px){
+  .cb-pilules-actions{gap:.45rem}
+  .cb-pilules-search{flex:1 1 100%}
+  .cb-pilules-actions>button{flex:1 1 calc(50% - .45rem)}
+  .cb-pilules-rail{gap:.4rem;padding-bottom:.35rem}
+}
+/* Le sélecteur de langue redevient lisible (texte et contour visibles) */
+.lang-switch select{color:var(--text);background-color:var(--surface);border:1px solid var(--border);border-radius:999px;min-height:40px;padding:.25rem .5rem;font:inherit;font-size:.9rem;max-width:9rem}
+.lang-switch select:focus-visible{outline:3px solid var(--cb-focus);outline-offset:2px}
+@media (max-width:640px){.lang-switch select{max-width:4.6rem;font-size:.85rem}}
+
+.lang-switch select,.lang-switch option{color:var(--text)!important;opacity:1!important}
+.lang-switch select{color:#221912!important;-webkit-text-fill-color:#221912!important;opacity:1!important}
+:root[data-theme="dark"] .lang-switch select{color:#f6eee2!important;-webkit-text-fill-color:#f6eee2!important}
+
+/* --- 9. Corrections mobile 360–390 px et lisibilité sur l'accueil --- */
+@media (max-width:1279px){
+  .nav-inner{justify-content:space-between}
+  .nav-actions{margin-left:auto;flex-shrink:0}
+}
+@media (max-width:640px){
+  .lang-switch select{max-width:5.8rem;font-size:.82rem;padding:.2rem .3rem}
+  .brand{font-size:1.08rem}
+  .nav-actions{gap:.3rem}
+}
+@media (max-width:400px){
+  .lang-switch select{max-width:5.2rem;font-size:.78rem}
+  .brand{font-size:1rem;gap:.4rem}
+  .brand-mark{width:30px;height:30px}
+  .nav-actions{gap:.25rem}
+}
+/* Liens de l'accueil lisibles sur le visuel sombre */
+.hero a:not(.btn):not(.chip):not(.tile){color:#f7d3a6;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:.06em}
+.hero a:not(.btn):not(.chip):not(.tile):hover{color:#fff3e0}
+.hero .btn.primary{background:#e9b47a;color:#2a1608;box-shadow:0 8px 20px rgb(0 0 0 / 28%)}
+.hero .btn.primary:hover{background:#f2c68f;color:#2a1608}
+.hero-meta{color:#f3e8d6}
+.hero-meta strong{color:#f0cf9c}
+@media (max-width:640px){
+  .lang-switch select{width:6.6rem;max-width:6.6rem;min-width:0}
+}
+/* Le sélecteur de langue garde sa largeur naturelle (flèche native) */
+.lang-switch{flex:0 0 auto}
+.lang-switch select{flex:none;appearance:auto;-webkit-appearance:auto;width:auto;min-width:0;text-overflow:clip}
+@media (max-width:640px){.lang-switch select{width:auto;max-width:7rem;min-width:0}}
+
+/* --- 10. Sélecteur de langue lisible (remplace la version tronquée) --- */
+#site-nav .lang-switch{display:inline-flex;align-items:center;gap:0}
+#site-nav .lang-switch #lang-select{
+  inline-size:auto;max-inline-size:none;appearance:auto;-webkit-appearance:auto;
+  color:var(--text,#221912)!important;background:var(--surface,#fffdf8)!important;
+  border:1px solid var(--border,#d9cbb7)!important;border-radius:999px;
+  padding:.3rem .45rem;min-height:40px;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;
+}
+:root[data-theme="dark"] #site-nav .lang-switch #lang-select{color:#f6eee2!important;background:#1f1711!important;border-color:#4a3a2d!important}
+@media (max-width:640px){
+  #site-nav .lang-switch #lang-select{font-size:.82rem;padding:.25rem .35rem}
+}
+@media (max-width:410px){
+  /* Sur très petit écran, la marque garde son logo et le sélecteur reste entier */
+  #site-nav .brand>span:last-child{display:none}
+  #site-nav .lang-switch #lang-select{font-size:.8rem;padding:.2rem .3rem}
+}
+
+/* --- 11. Mode sombre : contraste de la barre et des boutons d'accueil --- */
+:root[data-theme="dark"] .nav-links .nav-group,
+:root[data-theme="dark"] .nav-links .nav-group>summary{
+  background:transparent!important;background-color:transparent!important;
+  box-shadow:none!important;color:#f6eee2!important;border-color:transparent!important;
+}
+:root[data-theme="dark"] .nav-links .nav-group[open]>summary,
+:root[data-theme="dark"] .nav-links .nav-group>summary:hover{border-bottom-color:#e0a06a!important}
+:root[data-theme="dark"] .nav-links>a{color:#f6eee2}
+:root[data-theme="dark"] .hero .btn:not(.primary){
+  background:rgba(255,255,255,.16)!important;color:#fff8ee!important;border-color:rgba(255,255,255,.5)!important;
+}
+:root[data-theme="dark"] .hero .btn.gold{
+  background:#e9b47a!important;color:#2a1608!important;border-color:#e9b47a!important;
+}
+:root[data-theme="dark"] .hero .btn:not(.primary):hover{background:rgba(255,255,255,.26)!important}
+
+/* Boutons secondaires de l'accueil : lisibles sur le visuel, dans les deux thèmes */
+.hero .btn:not(.primary):not(.gold){
+  background:rgba(255,255,255,.18);color:#fff8ee;border-color:rgba(255,255,255,.55);
+  backdrop-filter:blur(2px);
+}
+.hero .btn:not(.primary):not(.gold):hover{background:rgba(255,255,255,.3);color:#fff}
+.hero .btn.gold{background:#e9b47a;color:#2a1608;border-color:#e9b47a}
+.hero .btn.gold:hover{background:#f2c68f;color:#2a1608}

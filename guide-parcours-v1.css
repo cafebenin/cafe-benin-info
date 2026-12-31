@@ -1,11 +1,18 @@
-/* Parcours et listes de contrôle des quatre guides Café Bénin. */
-.cb-guide-route{margin-block:1.5rem}
-.cb-guide-route figure{margin:1rem 0}
-.cb-guide-route figure img{display:block;width:min(100%,548px);height:auto;margin:auto}
-.cb-guide-route figcaption{font-size:.82rem;color:var(--text-2,#746b60);margin-top:.5rem}
-.cb-guide-route details{border-top:1px solid var(--border,#ddd);padding-top:.75rem}
-.cb-guide-route summary{cursor:pointer;font-weight:650}
-.cb-r-checklist{margin-block:1.5rem}
-.cb-r-checklist li{padding-block:.25rem}
-.cb-r-checklist input:focus-visible{outline:3px solid #b8862b;outline-offset:3px}
-@media print{.cb-guide-route details{display:block}.cb-guide-route summary{display:none}}
+.cb-guide-route{margin-block:2rem;padding:clamp(1rem,3vw,2rem);border:1px solid #b9884a;border-radius:18px;background:#fffdf8;color:#221912}
+html[data-theme=dark] .cb-guide-route{background:#221912;color:#f9f4ea}
+.cb-guide-route h2{margin:0 0 .8rem}
+.cb-guide-route figure{margin:0;max-width:34.25rem}
+.cb-guide-route figure img{display:block;max-width:100%;height:auto}
+.cb-guide-route figcaption{margin:.6rem 0;font-size:.9rem}
+.cb-guide-route summary,.cb-guide-progress button{min-height:44px;padding:.5rem .75rem}
+.cb-guide-route summary{text-decoration:underline;cursor:pointer}
+.cb-guide-route a{color:#733917;text-decoration:underline;text-underline-offset:.15em}
+html[data-theme=dark] .cb-guide-route a{color:#ffe6bd}
+.cb-guide-progress{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin:.7rem 0 1.2rem}
+.cb-guide-progress p{flex-basis:100%;margin:0}
+.cb-guide-progress p:first-child{font-weight:700}
+.cb-guide-progress button{border:1px solid #c2a376;background:#24473a;color:#fffaf2;border-radius:.65rem;cursor:pointer;text-align:left}
+.cb-guide-progress button[hidden]{display:none}
+.cb-guide-progress button:focus-visible,.cb-guide-route summary:focus-visible,.cb-guide-route a:focus-visible{outline:3px solid #b9884a;outline-offset:3px}
+.cb-r-checklist li>label{display:flex;min-height:44px;gap:.65rem;align-items:flex-start;padding-block:.35rem;cursor:pointer}
+.cb-r-checklist input[type=checkbox]{margin:0}

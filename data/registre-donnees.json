@@ -1,5 +1,5 @@
 {
-  "etat": "2026-12-28",
+  "etat": "2026-11-30",
   "avertissement": "Aucune source de ce registre ne nourrit une vente. Licences relevées sur les pages officielles citées, à revérifier avant tout usage commercial.",
   "statuts": [
     "AUTORISÉE",
@@ -74,12 +74,12 @@
     },
     {
       "id": "DATA-0008",
-      "nom": "Anciennes statistiques du site (compteur de pages, votes)",
+      "nom": "Statistiques anonymes de ce site (compteur de pages, votes)",
       "url": "confidentialite.html",
-      "licence": "Sans objet : fonctionnalité désactivée",
-      "statut": "NON COLLECTÉES",
-      "conditions": "Aucun compteur, vote, avis ou signalement n’est actuellement enregistré côté serveur.",
-      "donnees_personnelles": "Non collectées"
+      "licence": "Données propres de l’éditeur, agrégées",
+      "statut": "AUTORISÉE",
+      "conditions": "Seuil de petits effectifs à appliquer avant toute publication fine",
+      "donnees_personnelles": "Non"
     },
     {
       "id": "DATA-0009",

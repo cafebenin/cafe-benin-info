@@ -1,732 +1,3625 @@
-{
-  "schema_version": 1,
-  "generated_from_repository_tree": "audit/production-integrity-2026-12",
-  "note": "Inventaire technique des fichiers image présents. Les crédits et licences doivent être vérifiés dans les notices de sources avant toute réutilisation.",
-  "images": [
-    {
-      "path": "img/afrique-ouest-production.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/afrique-poids-monde.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/afrique-usda-2025.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/agronomie-altitude.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/agronomie-climat-ethiopie.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/agronomie-climat.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/agronomie-pluie.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/agronomie-recolte-4-systemes.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-circuits.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-comptoir.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-credit.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-lumiere-plan.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-lux.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-parcours.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-passants.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-plan.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-population.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-prises.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-puissances.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/amenagement-surfaces.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/arabica-canephora-botany-web-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/arabica-canephora-botany-web.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/atlas-benin-field-notebook-web-700.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/atlas-benin-field-notebook-web.jpg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/atlas-benin-field-notebook-web.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/atlas-brewing-geometry-web-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/atlas-brewing-geometry-web.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/atlas-hero-living-coffee-web-1400.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/atlas-hero-living-coffee-web-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/atlas-hero-living-coffee-web.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/atlas-roast-microscopy-web.jpg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/benin-coffee-dawn.jpg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/benin-production-reperes.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/botanique-especes-menacees.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/botanique-hybridation.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/botanique-rouille-crise.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/botanique-varietes-rouille.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/cafe-scene-generated.jpg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/cafe-scene-hero.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-agronomie-700.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-agronomie.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-botanique-700.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-botanique.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-extraction-700.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-extraction.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-histoire-700.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-histoire.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-postrecolte-700.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-postrecolte.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-professionnels-700.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-professionnels.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-sante-700.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-sante.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-sensoriel-700.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-sensoriel.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-torrefaction-700.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ch-torrefaction.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee-chain-diagram.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee-cherries-generated.jpg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee-cherry-anatomy.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee-cupping-sensory-web-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee-cupping-sensory-web.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee-drying-process-web-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee-drying-process-web.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee-drying-uganda-ccbysa-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee-drying-uganda-ccbysa.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee-flower-cc0-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee-flower-cc0.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee_beans_macro.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/coffee_shop_cotonou.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/cotonou-calendrier.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/cotonou-credits.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/cotonou-demarches.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/cotonou-echelle.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/cotonou-financement.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/cotonou-quartiers.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/cotonou-resultat.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/cotonou-risques.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/cotonou-seuil.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/drum-roaster-ccbysa-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/drum-roaster-ccbysa.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/ethiopian-coffee-ceremony-ccby.jpg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/evidence-ladder.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/extraction-diagnostic.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/extraction-espresso-reperes.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/extraction-flow.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/extraction-golden-cup.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/extraction-golden-limites.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/extraction-methodes.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/extraction-piston-etapes.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/filiere-donnees-oic.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/filiere-prix-oct2026.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/hero-bg.jpg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/histoire-frise.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/icon-192.png",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/icon-512.png",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/manual-brew-generated.jpg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/microbudget-budget.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/microbudget-cup.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/microbudget-day.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/microbudget-ladder.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/microbudget-payback.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/microbudget-profit.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/microbudget-stand.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/moka-pot-ccbysa-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/moka-pot-ccbysa.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/postrecolte-contamination.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/postrecolte-methodes.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/postrecolte-semi-lavee.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/postrecolte-voie-lavee.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/premium_coffee_pour.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/roasting-generated.jpg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/sante-cafeine.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/sante-grossesse-200mg.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/sante-ochratoxine-limites.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/sensoriel-cupping.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/sensoriel-defauts-vert.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/sensoriel-roue-dates.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/shade-coffee-guatemala-pd-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/shade-coffee-guatemala-pd.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/social-card.jpg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/social-card.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-budget.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-calc.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-days.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-flux.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-gonogo.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-landed.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-legal.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-levels.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-road.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-smig.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-trip.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/terrain-zones.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/torrefaction-degazage.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/torrefaction-etapes.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/v14_atlas_world.jpg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/v60-pourover-ccby-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/v60-pourover-ccby.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/varietes-reperes.svg",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/zagnanado-1930-arachide.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/zagnanado-1930-jeunes-cafeiers-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/zagnanado-1930-jeunes-cafeiers.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/zagnanado-1930-palmeraie-800.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    },
-    {
-      "path": "img/zagnanado-1930-palmeraie.webp",
-      "credit_status": "à vérifier",
-      "license_status": "à vérifier"
-    }
-  ]
-}
+[
+  {
+    "fichier": "img/afrique-ouest-production.svg",
+    "octets": 3220,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-afrique-en.html",
+      "chapitre-afrique.html"
+    ],
+    "alt": [
+      "Diagram: bars of 2024 green coffee production in West Africa, Guinea, Côte d’Ivoire, Togo then the other countries (labels in French)",
+      "Schéma : barres de la production 2024 de café vert en Afrique de l’Ouest, Guinée, Côte d’Ivoire, Togo puis les autres pays"
+    ],
+    "legendes": [
+      "Les mêmes valeurs 2024 en graphique, avec leurs drapeaux FAOSTAT [13] . Les barres sont à l’échelle linéaire : le Bénin (55 t) y est à peine visible, ce qui illustre l’écart de volumes.",
+      "The same 2024 values as a chart, with their FAOSTAT flags [13] . The bars are on a linear scale: Benin (55 t) is barely visible, which illustrates the gap in volumes."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/afrique-poids-monde.svg",
+    "octets": 3352,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-afrique-en.html",
+      "chapitre-afrique.html"
+    ],
+    "alt": [
+      "Diagram: Africa's share of world exports: 31 percent 1970s, 24.4 1980s, 19.1 1990s, 11.4 of value in 2013; 25 million bags produced in 2025/26",
+      "Schéma : part de l Afrique dans les exportations mondiales : 31 pour cent années 1970, 24,4 années 1980, 19,1 années 1990, 11,4 de la valeur en 2013 ; 25 millions de sacs produits en 2025/26"
+    ],
+    "legendes": [
+      "Le recul de la part africaine dans les exportations mondiales et le poids actuel du continent [5] [2] . Schéma réalisé pour le site.",
+      "The decline of the African share in world exports and the continent's current weight [5] [2] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/afrique-usda-2025.svg",
+    "octets": 2272,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-afrique-en.html",
+      "chapitre-afrique.html"
+    ],
+    "alt": [
+      "Diagram: 2025/26 production estimated by the USDA: Ethiopia 11,560, Uganda 7,095, Tanzania 1,450, Côte d’Ivoire 1,300, Kenya 850 thousand bags (labels in French)",
+      "Schéma : production 2025/26 estimée USDA : Éthiopie 11 560, Ouganda 7 095, Tanzanie 1 450, Côte d Ivoire 1 300, Kenya 850 milliers de sacs"
+    ],
+    "legendes": [
+      "Les cinq producteurs africains du tableau USDA de juillet 2026 [4] . Schéma réalisé pour le site.",
+      "The five African producers in the USDA table of July 2026 [4] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/agronomie-altitude.svg",
+    "octets": 1419,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-agronomie-en.html",
+      "chapitre-agronomie.html"
+    ],
+    "alt": [
+      "Diagram: robusta from sea level to 800 m, Arabica better at altitude (labels in French)",
+      "Schéma : robusta du niveau de la mer à 800 m, arabica meilleur en altitude"
+    ],
+    "legendes": [
+      "Les étages de culture du robusta et de l arabica [1] . Schéma réalisé pour le site.",
+      "The growing altitudes of robusta and Arabica [1] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/agronomie-climat-ethiopie.svg",
+    "octets": 2648,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-agronomie-en.html",
+      "chapitre-agronomie.html"
+    ],
+    "alt": [
+      "Diagram: Ethiopia: up to 60 percent fewer growing areas with plus 4 degrees (labels in French)",
+      "Schéma : Éthiopie : jusqu à 60 pour cent de zones de culture en moins avec plus 4 degrés"
+    ],
+    "legendes": [
+      "La modélisation climatique de l Éthiopie et sa portée [2] [3] . Schéma réalisé pour le site.",
+      "The climate modelling of Ethiopia and its scope [2] [3] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/agronomie-climat.svg",
+    "octets": 3545,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-agronomie-en.html",
+      "chapitre-agronomie.html"
+    ],
+    "alt": [
+      "Diagram: growing zone between 25 degrees north and south, Arabica and robusta temperatures, annual rainfall (labels in French)",
+      "Schéma : zone de culture entre 25 degrés nord et sud, températures de l’arabica et du robusta, pluie annuelle"
+    ],
+    "legendes": [
+      "Tropical growing zone and temperature and rainfall reference points [1] . Diagram made for the site.",
+      "Zone tropicale de culture et repères de température et de pluie [1] . Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/agronomie-pluie.svg",
+    "octets": 1824,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-agronomie-en.html",
+      "chapitre-agronomie.html"
+    ],
+    "alt": [
+      "Diagram: coffee tree rainfall need: 1,500 to 3,000 mm per year (labels in French)",
+      "Schéma : besoin en pluie du caféier : 1 500 à 3 000 mm par an"
+    ],
+    "legendes": [
+      "Le besoin en eau du caféier et ce qui le fait varier [1] . Schéma réalisé pour le site.",
+      "The coffee tree's water need and what makes it vary [1] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/agronomie-recolte-4-systemes.svg",
+    "octets": 3318,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-agronomie-en.html",
+      "chapitre-agronomie.html"
+    ],
+    "alt": [
+      "Diagram: four harvesting systems recognised by the Codex (labels in French)",
+      "Schéma : quatre systèmes de récolte reconnus par le Codex"
+    ],
+    "legendes": [
+      "Les quatre systèmes de récolte du code d usages du Codex [8] [9] . Schéma réalisé pour le site.",
+      "The four harvesting systems of the Codex code of practice [8] [9] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/amenagement-circuits.webp",
+    "octets": 16404,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Schéma des six circuits électriques depuis le compteur"
+    ],
+    "legendes": [
+      "Schéma unifilaire simplifié. Un électricien agréé dessine et signe le vrai tableau."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 680,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/amenagement-comptoir.webp",
+    "octets": 9174,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Plan du comptoir de 12 m2 : comptoir avec machine, caisse et retrait, quatre tabourets"
+    ],
+    "legendes": [
+      "Plan du comptoir de 12 m². La machine est derrière le comptoir ; le client voit le geste. Hypothèse de plan."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 671,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/amenagement-credit.webp",
+    "octets": 8494,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Barres : mensualité d’un crédit de 1, 2 et 3 millions de FCFA aux taux plafonds"
+    ],
+    "legendes": [
+      "Mensualité d’un crédit au taux plafond (taux constant, hors assurance et frais)."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 493,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/amenagement-lumiere-plan.webp",
+    "octets": 15368,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Plan des 12 points lumineux du café de 36 m2"
+    ],
+    "legendes": [
+      "Points lumineux (12) sur le plan de 36 m². Hypothèse de plan."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 806,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/amenagement-lux.webp",
+    "octets": 5552,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Barres : niveaux de lumière visés en lux par zone"
+    ],
+    "legendes": [
+      "Niveaux de lumière visés par zone (choix de conception à partir des sources)."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 421,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/amenagement-parcours.webp",
+    "octets": 6450,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Schéma du parcours du client : entrée, file, caisse, bar, retrait"
+    ],
+    "legendes": [
+      "Parcours du client : entrée, file, caisse, bar, retrait. Hypothèse de conception."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 374,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/amenagement-passants.webp",
+    "octets": 16010,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Courbes : clients par jour selon le nombre de passants et le taux d’entrée"
+    ],
+    "legendes": [
+      "Clients par jour selon le nombre de passants et le taux d’entrée. Le taux de 1 à 3 % est un ordre de grandeur étranger : à mesurer sur place."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 520,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/amenagement-plan.webp",
+    "octets": 13336,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Plan du café de 36 m2 : caisse, bar, retrait, stock et plonge, 18 places assises"
+    ],
+    "legendes": [
+      "Plan du café de 36 m², vu de dessus. Bar au fond, caisse à gauche, retrait à droite, stock et plonge sur le côté. Hypothèse de plan."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 806,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/amenagement-population.webp",
+    "octets": 8036,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Barres : population de six arrondissements de Cotonou en 2013"
+    ],
+    "legendes": [
+      "Population de six arrondissements (RGPH-4, 2013). Source : INStaD."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 384,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/amenagement-prises.webp",
+    "octets": 16952,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Plan des 18 prises électriques, machine espresso et frigo sur circuits séparés"
+    ],
+    "legendes": [
+      "Positions des prises sur le plan. Rouge : machine espresso. Bleu : frigo. Hypothèse, à valider par l’électricien."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 806,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/amenagement-puissances.webp",
+    "octets": 7798,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Barres : puissance installée et puissance utilisée en même temps par appareil"
+    ],
+    "legendes": [
+      "Puissance installée et puissance utilisée en même temps. Hypothèses, sauf la machine."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 463,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/amenagement-surfaces.webp",
+    "octets": 6340,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Barres : répartition des 36 m2 entre salle, service et stock"
+    ],
+    "legendes": [
+      "Répartition des 36 m² : salle, service, stock. Hypothèse de répartition."
+    ],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 391,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/arabica-canephora-botany-web-800.webp",
+    "octets": 53906,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-botanique-en.html",
+      "chapitre-botanique.html"
+    ],
+    "alt": [
+      "Illustration : deux planches botaniques comparées de caféiers, feuilles, fleurs et cerises",
+      "Illustration: two compared botanical plates of coffee trees, leaves, flowers and cherries"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 534,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/arabica-canephora-botany-web.webp",
+    "octets": 169054,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-botanique-en.html",
+      "chapitre-botanique.html"
+    ],
+    "alt": [
+      "Illustration : deux planches botaniques comparées de caféiers, feuilles, fleurs et cerises",
+      "Illustration: two compared botanical plates of coffee trees, leaves, flowers and cherries"
+    ],
+    "legendes": [
+      "Deux caféiers comparés en planches de type botanique. Illustration générée pour le site, à valeur éditoriale, pas un document botanique de référence.",
+      "Two coffee trees compared in botanical-style plates. Illustration generated for the site, with editorial value, not a reference botanical document."
+    ],
+    "mentions": [],
+    "largeur": 1600,
+    "hauteur": 1067,
+    "type": "Illustration générée (mention de la page)"
+  },
+  {
+    "fichier": "img/atlas-benin-field-notebook-web-700.webp",
+    "octets": 80890,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "benin-afrique.html",
+      "chapitre-afrique-en.html",
+      "chapitre-afrique.html",
+      "index.html"
+    ],
+    "alt": [
+      "Carnet de terrain du Bénin",
+      "Editorial visual of the Benin field notebook (illustration from the site)",
+      "Illustration d’une carte du Bénin et d’un carnet de terrain",
+      "Visuel éditorial du carnet de terrain Bénin (illustration du site)"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 525,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/atlas-benin-field-notebook-web.jpg",
+    "octets": 386305,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1500,
+    "hauteur": 1125,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/atlas-benin-field-notebook-web.webp",
+    "octets": 178634,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-afrique-en.html",
+      "chapitre-afrique.html"
+    ],
+    "alt": [
+      "Editorial visual of the Benin field notebook (illustration from the site)",
+      "Visuel éditorial du carnet de terrain Bénin (illustration du site)"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1200,
+    "hauteur": 900,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/atlas-brewing-geometry-web-800.webp",
+    "octets": 51186,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "outils.html"
+    ],
+    "alt": [
+      "Illustration pédagogique d’une extraction manuelle avec versement d’eau et lit de café"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 600,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/atlas-brewing-geometry-web.webp",
+    "octets": 136708,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "outils.html"
+    ],
+    "alt": [
+      "Illustration pédagogique d’une extraction manuelle avec versement d’eau et lit de café"
+    ],
+    "legendes": [
+      "Illustration générée · composition pédagogique · aucun matériel de marque représenté"
+    ],
+    "mentions": [],
+    "largeur": 1500,
+    "hauteur": 1125,
+    "type": "Illustration générée (mention de la page)"
+  },
+  {
+    "fichier": "img/atlas-hero-living-coffee-1200.webp",
+    "octets": 66596,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "index.html"
+    ],
+    "alt": [
+      "un monde du café, de la plante à la tasse"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1200,
+    "hauteur": 514,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/atlas-hero-living-coffee-480.webp",
+    "octets": 17172,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "index.html"
+    ],
+    "alt": [
+      "un monde du café, de la plante à la tasse"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 480,
+    "hauteur": 206,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/atlas-hero-living-coffee-768.webp",
+    "octets": 36104,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "index.html"
+    ],
+    "alt": [
+      "un monde du café, de la plante à la tasse"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 768,
+    "hauteur": 329,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/atlas-hero-living-coffee-web-1400.webp",
+    "octets": 115850,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "index.html"
+    ],
+    "alt": [
+      "un monde du café, de la plante à la tasse"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1400,
+    "hauteur": 600,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/atlas-hero-living-coffee-web-800.webp",
+    "octets": 43556,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 343,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/atlas-hero-living-coffee-web.webp",
+    "octets": 162130,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "index.html"
+    ],
+    "alt": [
+      "un monde du café, de la plante à la tasse"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 2200,
+    "hauteur": 943,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/atlas-roast-microscopy-web.jpg",
+    "octets": 328359,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-torrefaction-en.html",
+      "chapitre-torrefaction.html"
+    ],
+    "alt": [
+      "Illustration : coupe stylisée d’un grain de café torréfié et détails de structure",
+      "Illustration: stylised cross-section of a roasted coffee bean and structural details"
+    ],
+    "legendes": [
+      "Le grain pendant la torréfaction : couleur, structure et réactions chimiques [2] . Illustration générée pour le site, à valeur éditoriale, pas une micrographie réelle.",
+      "The bean during roasting: colour, structure and chemical reactions [2] . Illustration generated for the site, with editorial value, not a real micrograph."
+    ],
+    "mentions": [],
+    "largeur": 1500,
+    "hauteur": 1125,
+    "type": "Illustration générée (mention de la page)"
+  },
+  {
+    "fichier": "img/benin-coffee-dawn.jpg",
+    "octets": 190824,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/benin-production-reperes.svg",
+    "octets": 3943,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-afrique-en.html",
+      "chapitre-afrique.html"
+    ],
+    "alt": [
+      "Diagram: Beninese production reference points: 3000 tonnes in 1984, about 1980 tonnes per year 1980s, 150 tonnes 1990s, 55 tonnes in 2024 FAO estimate (labels in French)",
+      "Schéma : repères de production béninoise : 3000 tonnes en 1984, environ 1980 tonnes par an années 1980, 150 tonnes années 1990, 55 tonnes en 2024 estimé FAO"
+    ],
+    "legendes": [
+      "Les repères documentés pour la production béninoise, avec leurs drapeaux de qualité [3] [5] . Schéma réalisé pour le site.",
+      "The documented reference points for Beninese production, with their quality flags [3] [5] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/botanique-especes-menacees.svg",
+    "octets": 2382,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-botanique-en.html",
+      "chapitre-botanique.html"
+    ],
+    "alt": [
+      "Diagram: 124 Coffea species, 60 percent threatened with extinction (labels in French)",
+      "Schéma : 124 espèces de Coffea, 60 pour cent menacées d extinction"
+    ],
+    "legendes": [
+      "Le genre Coffea et la part d espèces menacées selon l UICN [1] [2] [6] . Schéma réalisé pour le site.",
+      "The genus Coffea and the share of threatened species according to the IUCN [1] [2] [6] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/botanique-hybridation.svg",
+    "octets": 2419,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-botanique-en.html",
+      "chapitre-botanique.html"
+    ],
+    "alt": [
+      "Diagram: Coffea canephora and Coffea eugenioides hybridise into Coffea arabica, 44 chromosomes (labels in French)",
+      "Schéma : Coffea canephora et Coffea eugenioides s’hybrident en Coffea arabica, 44 chromosomes"
+    ],
+    "legendes": [
+      "Hybrid origin of Arabica [3] [4] . Conceptual diagram made for the site.",
+      "Origine hybride de l’Arabica [3] [4] . Schéma de principe réalisé pour le site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/botanique-rouille-crise.svg",
+    "octets": 2768,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-botanique-en.html",
+      "chapitre-botanique.html"
+    ],
+    "alt": [
+      "Diagram: leaf rust and berry borer: the 2011-2012 crisis and agroforestry management (labels in French)",
+      "Schéma : rouille et scolyte du fruit : crise de 2011-2012 et gestion agroforestière"
+    ],
+    "legendes": [
+      "Leaf rust and berry borer, two closely monitored pests [8] [9] . Diagram made for the site.",
+      "Rouille et scolyte, deux bioagresseurs suivis de près [8] [9] . Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/botanique-varietes-rouille.svg",
+    "octets": 2581,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-botanique-en.html",
+      "chapitre-botanique.html"
+    ],
+    "alt": [
+      "Diagram: World Coffee Research 2025 study: 29 varieties, 15 countries, 23 sites (labels in French)",
+      "Schéma : étude World Coffee Research 2025 : 29 variétés, 15 pays, 23 sites"
+    ],
+    "legendes": [
+      "L essai international de variétés face à la rouille [7] . Schéma réalisé pour le site.",
+      "The international variety trial against leaf rust [7] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/cafe-scene-generated.jpg",
+    "octets": 46756,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 640,
+    "hauteur": 427,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/cafe-scene-hero.webp",
+    "octets": 102722,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "sources.html"
+    ],
+    "alt": [
+      "Illustration générée d’un comptoir fictif"
+    ],
+    "legendes": [
+      "Scène de comptoir fictive Illustration générée pour Café Bénin. Aucun établissement ni territoire réel n’est représenté."
+    ],
+    "mentions": [],
+    "largeur": 1280,
+    "hauteur": 853,
+    "type": "Illustration générée (mention de la page)"
+  },
+  {
+    "fichier": "img/ch-agronomie-700.webp",
+    "octets": 81770,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-agronomie-en.html",
+      "chapitre-agronomie.html",
+      "index.html"
+    ],
+    "alt": [
+      "Illustration générée : plantation de caféiers ombragée à l’heure dorée",
+      "plantation de caféiers ombragée à l’heure dorée"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 394,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-agronomie.webp",
+    "octets": 193210,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-agronomie-en.html",
+      "chapitre-agronomie.html"
+    ],
+    "alt": [
+      "Illustration générée : plantation de caféiers ombragée à l’heure dorée"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1280,
+    "hauteur": 720,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-botanique-700.webp",
+    "octets": 43326,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-botanique-en.html",
+      "chapitre-botanique.html",
+      "index.html"
+    ],
+    "alt": [
+      "Illustration générée : planche botanique d’une branche de caféier avec fleurs, cerises et coupe de la graine",
+      "planche botanique d’une branche de caféier avec fleurs, cerises et coupe de la graine"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 394,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-botanique.webp",
+    "octets": 100834,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-botanique-en.html",
+      "chapitre-botanique.html"
+    ],
+    "alt": [
+      "Illustration générée : planche botanique d’une branche de caféier avec fleurs, cerises et coupe de la graine"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1280,
+    "hauteur": 720,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-extraction-700.webp",
+    "octets": 40608,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html",
+      "index.html",
+      "pratiquer.html"
+    ],
+    "alt": [
+      "Illustration générée : préparation d’un café filtre avec bouilloire à col de cygne",
+      "Illustration éditoriale de l’extraction du café",
+      "préparation d’un café filtre avec bouilloire à col de cygne"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 394,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-extraction.webp",
+    "octets": 96444,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Illustration générée : préparation d’un café filtre avec bouilloire à col de cygne"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1280,
+    "hauteur": 720,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-histoire-700.webp",
+    "octets": 71932,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "apprendre.html",
+      "chapitre-histoire-en.html",
+      "chapitre-histoire.html",
+      "index.html"
+    ],
+    "alt": [
+      "Generated illustration: caravan route, the Red Sea and a coffee branch",
+      "Illustration générée : route caravanière, mer Rouge et branche de caféier",
+      "Illustration éditoriale de l’histoire du café",
+      "route caravanière, mer Rouge et branche de caféier"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 394,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-histoire.webp",
+    "octets": 179102,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-histoire-en.html",
+      "chapitre-histoire.html"
+    ],
+    "alt": [
+      "Generated illustration: caravan route, the Red Sea and a coffee branch",
+      "Illustration générée : route caravanière, mer Rouge et branche de caféier"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1280,
+    "hauteur": 720,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-postrecolte-700.webp",
+    "octets": 76498,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-post-recolte-en.html",
+      "chapitre-post-recolte.html",
+      "index.html"
+    ],
+    "alt": [
+      "Illustration générée : cerises de café en séchage sur lits surélevés",
+      "cerises de café en séchage sur lits surélevés"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 394,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-postrecolte.webp",
+    "octets": 174380,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-post-recolte-en.html",
+      "chapitre-post-recolte.html"
+    ],
+    "alt": [
+      "Illustration générée : cerises de café en séchage sur lits surélevés"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1280,
+    "hauteur": 720,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-professionnels-700.webp",
+    "octets": 62012,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-filiere-en.html",
+      "chapitre-filiere.html",
+      "donnees.html",
+      "index.html"
+    ],
+    "alt": [
+      "Illustration générée : plateaux d’échantillons de café vert, balance et carnet",
+      "Illustration éditoriale de la filière café",
+      "plateaux d’échantillons de café vert, balance et carnet"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 394,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-professionnels.webp",
+    "octets": 133712,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-filiere-en.html",
+      "chapitre-filiere.html"
+    ],
+    "alt": [
+      "Illustration générée : plateaux d’échantillons de café vert, balance et carnet"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1280,
+    "hauteur": 720,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-sante-700.webp",
+    "octets": 42074,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sante-en.html",
+      "chapitre-sante.html",
+      "index.html"
+    ],
+    "alt": [
+      "Generated illustration: a cup of black coffee next to a glass of water and a notebook",
+      "Illustration générée : tasse de café noir à côté d’un verre d’eau et d’un carnet",
+      "tasse de café noir à côté d’un verre d’eau et d’un carnet"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 394,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-sante.webp",
+    "octets": 94256,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sante-en.html",
+      "chapitre-sante.html"
+    ],
+    "alt": [
+      "Generated illustration: a cup of black coffee next to a glass of water and a notebook",
+      "Illustration générée : tasse de café noir à côté d’un verre d’eau et d’un carnet"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1280,
+    "hauteur": 720,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-sensoriel-700.webp",
+    "octets": 45840,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sensoriel-en.html",
+      "chapitre-sensoriel.html",
+      "index.html"
+    ],
+    "alt": [
+      "Generated illustration: a cupping table with cups, spoons and a notebook",
+      "Illustration générée : table de cupping avec tasses, cuillères et carnet",
+      "table de cupping avec tasses, cuillères et carnet"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 394,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-sensoriel.webp",
+    "octets": 98014,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sensoriel-en.html",
+      "chapitre-sensoriel.html"
+    ],
+    "alt": [
+      "Generated illustration: a cupping table with cups, spoons and a notebook",
+      "Illustration générée : table de cupping avec tasses, cuillères et carnet"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1280,
+    "hauteur": 720,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-torrefaction-700.webp",
+    "octets": 60202,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-torrefaction-en.html",
+      "chapitre-torrefaction.html",
+      "index.html"
+    ],
+    "alt": [
+      "Generated illustration: a drum roaster during roasting",
+      "Illustration générée : torréfacteur à tambour en cours de torréfaction",
+      "torréfacteur à tambour en cours de torréfaction"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 700,
+    "hauteur": 394,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ch-torrefaction.webp",
+    "octets": 139302,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-torrefaction-en.html",
+      "chapitre-torrefaction.html"
+    ],
+    "alt": [
+      "Generated illustration: a drum roaster during roasting",
+      "Illustration générée : torréfacteur à tambour en cours de torréfaction"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1280,
+    "hauteur": 720,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/coffee-chain-diagram.svg",
+    "octets": 1556,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-filiere-en.html",
+      "chapitre-filiere.html",
+      "observatoire-schemas.html"
+    ],
+    "alt": [
+      "Diagram: the coffee chain in five steps, from plant to cup (labels in French)",
+      "Schéma : la chaîne du café en cinq étapes, de la plante à la tasse",
+      "Schéma de la chaîne du café, de la plante à la tasse"
+    ],
+    "legendes": [
+      "Chaque étape de la chaîne ajoute des variables et des possibilités de perte ou de valeur. Schéma réalisé pour le site.",
+      "Each step of the chain adds variables and possibilities of loss or value. Diagram made for the site.",
+      "La chaîne du café. Chaque étape ajoute des variables et des possibilités de perte ou de valeur."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/coffee-cherries-generated.jpg",
+    "octets": 48656,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "sources.html"
+    ],
+    "alt": [
+      "Illustration générique de cerises de café"
+    ],
+    "legendes": [
+      "Cerises de café Illustration générée ; espèce, pays et date non déterminés. Ne constitue pas une preuve de culture au Bénin."
+    ],
+    "mentions": [],
+    "largeur": 640,
+    "hauteur": 427,
+    "type": "Illustration générée (mention de la page)"
+  },
+  {
+    "fichier": "img/coffee-cherry-anatomy.svg",
+    "octets": 1770,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-botanique-en.html",
+      "chapitre-botanique.html"
+    ],
+    "alt": [
+      "Diagram: cross-section of a coffee cherry, from skin to seed (labels in French)",
+      "Schéma : coupe d’une cerise de café, de la peau à la graine"
+    ],
+    "legendes": [
+      "Coupe d’une cerise de café : peau, pulpe, mucilage, parchemin, pellicule argentée et graine [11] [12] . Schéma réalisé pour le site, à valeur pédagogique.",
+      "Cross-section of a coffee cherry: skin, pulp, mucilage, parchment, silverskin and seed [11] [12] . Diagram made for the site, for teaching purposes."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/coffee-cupping-sensory-web-800.webp",
+    "octets": 55298,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sensoriel-en.html",
+      "chapitre-sensoriel.html"
+    ],
+    "alt": [
+      "Illustration : table de dégustation avec bols de cupping, cuillères, échantillons et roue des arômes",
+      "Illustration: a tasting table with cupping bowls, spoons, samples and a flavour wheel"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 534,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/coffee-cupping-sensory-web.webp",
+    "octets": 178234,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sensoriel-en.html",
+      "chapitre-sensoriel.html"
+    ],
+    "alt": [
+      "Illustration : table de dégustation avec bols de cupping, cuillères, échantillons et roue des arômes",
+      "Illustration: a tasting table with cupping bowls, spoons, samples and a flavour wheel"
+    ],
+    "legendes": [
+      "A tasting table: samples, bowls, spoons and flavour wheel [1] [2] . Illustration generated for the site, no real place depicted.",
+      "Une table de dégustation : échantillons, bols, cuillères et roue des arômes [1] [2] . Illustration générée pour le site, sans lieu réel représenté."
+    ],
+    "mentions": [],
+    "largeur": 1600,
+    "hauteur": 1067,
+    "type": "Illustration générée (mention de la page)"
+  },
+  {
+    "fichier": "img/coffee-drying-process-web-800.webp",
+    "octets": 87328,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-post-recolte-en.html",
+      "chapitre-post-recolte.html"
+    ],
+    "alt": [
+      "Illustration : claies de séchage de cerises de café en plein soleil",
+      "Illustration: drying beds of coffee cherries in full sun"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 534,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/coffee-drying-process-web.webp",
+    "octets": 209744,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-post-recolte-en.html",
+      "chapitre-post-recolte.html"
+    ],
+    "alt": [
+      "Illustration : claies de séchage de cerises de café en plein soleil",
+      "Illustration: drying beds of coffee cherries in full sun"
+    ],
+    "legendes": [
+      "Drying on raised beds, also used for honey coffees [2] . Illustration generated for the site, no real place depicted.",
+      "Le séchage sur lits surélevés, utilisé aussi pour les cafés honey [2] . Illustration générée pour le site, sans lieu réel représenté."
+    ],
+    "mentions": [],
+    "largeur": 1600,
+    "hauteur": 1067,
+    "type": "Illustration générée (mention de la page)"
+  },
+  {
+    "fichier": "img/coffee-drying-uganda-ccbysa-800.webp",
+    "octets": 100712,
+    "auteur": "Philip Asedri Dradrio",
+    "licence": "CC BY-SA 4.0",
+    "pages": [
+      "chapitre-post-recolte-en.html",
+      "chapitre-post-recolte.html"
+    ],
+    "alt": [
+      "Photograph: red coffee cherries spread on drying beds, two women sorting by hand",
+      "Photographie : cerises de café rouges étalées sur des claies de séchage, deux femmes trient à la main"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 600,
+    "type": "Photo",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Women_drying_coffee.jpg",
+    "date_consultation": "2026-12-15",
+    "collection": "Wikimedia Commons",
+    "url_licence": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "fichier": "img/coffee-drying-uganda-ccbysa.webp",
+    "octets": 197938,
+    "auteur": "Philip Asedri Dradrio",
+    "licence": "CC BY-SA 4.0",
+    "pages": [
+      "chapitre-post-recolte-en.html",
+      "chapitre-post-recolte.html",
+      "credits-images.html"
+    ],
+    "alt": [
+      "Photograph: red coffee cherries spread on drying beds, two women sorting by hand",
+      "Photographie : cerises de café rouges étalées sur des claies de séchage, deux femmes trient à la main",
+      "Séchage du café en Ouganda"
+    ],
+    "legendes": [
+      "Cerises en séchage sur claies (Ouganda) : la voie naturelle sèche le fruit entier [1] . Photographie : Philip Asedri Dradrio, CC BY-SA 4.0, via Wikimedia Commons .",
+      "Cherries drying on beds (Uganda): the natural route dries the whole fruit [1] . Photograph: Philip Asedri Dradrio, CC BY-SA 4.0, via Wikimedia Commons ."
+    ],
+    "mentions": [],
+    "largeur": 1200,
+    "hauteur": 900,
+    "type": "Photo",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Women_drying_coffee.jpg",
+    "date_consultation": "2026-12-15",
+    "collection": "Wikimedia Commons",
+    "url_licence": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "fichier": "img/coffee-flower-cc0-800.webp",
+    "octets": 76560,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-botanique-en.html",
+      "chapitre-botanique.html"
+    ],
+    "alt": [
+      "Photograph: white flowers of Coffea arabica on their branch",
+      "Photographie : fleurs blanches de Coffea arabica sur leur branche"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 1067,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/coffee-flower-cc0.webp",
+    "octets": 137240,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-botanique-en.html",
+      "chapitre-botanique.html"
+    ],
+    "alt": [
+      "Photograph: white flowers of Coffea arabica on their branch",
+      "Photographie : fleurs blanches de Coffea arabica sur leur branche"
+    ],
+    "legendes": [
+      "Arabica coffee flowers (Colombia). Arabica is self-pollinating: it can pollinate itself [5] . Photograph: Roger Burger, CC0, via Wikimedia Commons .",
+      "Fleurs de caféier Arabica (Colombie). L’Arabica est autogame : il peut s’autopolliniser [5] . Photographie : Roger Burger, CC0, via Wikimedia Commons ."
+    ],
+    "mentions": [],
+    "largeur": 1200,
+    "hauteur": 1600,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/coffee_beans_macro.webp",
+    "octets": 119128,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1024,
+    "hauteur": 1024,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/coffee_shop_cotonou.webp",
+    "octets": 187904,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1536,
+    "hauteur": 1024,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/cotonou-calendrier.webp",
+    "octets": 16446,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-cotonou.html"
+    ],
+    "alt": [
+      "Diagramme de Gantt : calendrier de 13 semaines du lancement"
+    ],
+    "legendes": [
+      "Calendrier de 13 semaines avec portes de décision. Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "largeur": 1000,
+    "hauteur": 441,
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/cotonou-credits.webp",
+    "octets": 14528,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-cotonou.html"
+    ],
+    "alt": [
+      "Barres : mensualité d’un crédit de 1,5, 2,7 et 4 millions de FCFA selon le taux"
+    ],
+    "legendes": [
+      "Mensualités à taux constant, hors assurance et frais. Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "largeur": 1000,
+    "hauteur": 485,
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/cotonou-demarches.webp",
+    "octets": 18386,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-cotonou.html"
+    ],
+    "alt": [
+      "Schéma : six étapes de création de l’entreprise et des autorisations"
+    ],
+    "legendes": [
+      "Étapes 1 à 4 en ligne ; étapes 5 et 6 à confirmer par écrit. Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "largeur": 1000,
+    "hauteur": 387,
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/cotonou-echelle.webp",
+    "octets": 29906,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-cotonou.html"
+    ],
+    "alt": [
+      "Barres : capital avant ouverture pour chaque marche de démarrage, de 0,15 à 28,3 millions de FCFA"
+    ],
+    "legendes": [
+      "Du stand au café-torréfacteur : le capital passe de moins de 1 million à plus de 18 millions de FCFA. Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "largeur": 1000,
+    "hauteur": 494,
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/cotonou-financement.webp",
+    "octets": 24824,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-cotonou.html"
+    ],
+    "alt": [
+      "Schéma : échelle de financement, des fonds propres à la banque avec garantie"
+    ],
+    "legendes": [
+      "Du financement le moins risqué au plus risqué. Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "largeur": 1000,
+    "hauteur": 594,
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/cotonou-quartiers.webp",
+    "octets": 16370,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-cotonou.html"
+    ],
+    "alt": [
+      "Carte de chaleur : notes de 1 à 5 de sept quartiers de Cotonou selon loyer, flux, clientèle, effet du plan tourisme et adaptation au démarrage à bas coût"
+    ],
+    "legendes": [
+      "Notes de l’éditeur, à remplacer par des comptages sur place. Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "largeur": 1000,
+    "hauteur": 567,
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/cotonou-resultat.webp",
+    "octets": 29854,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-cotonou.html"
+    ],
+    "alt": [
+      "Courbes : résultat mensuel selon le nombre de clients par jour pour quatre structures de charges"
+    ],
+    "legendes": [
+      "Résultat mensuel avant impôt, selon le nombre de clients par jour. Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "largeur": 910,
+    "hauteur": 609,
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/cotonou-risques.webp",
+    "octets": 10320,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-cotonou.html"
+    ],
+    "alt": [
+      "Matrice des risques : probabilité et gravité de sept risques"
+    ],
+    "legendes": [
+      "Cotation de l’éditeur, hypothèse. Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "largeur": 1000,
+    "hauteur": 635,
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/cotonou-seuil.webp",
+    "octets": 10566,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-cotonou.html"
+    ],
+    "alt": [
+      "Barres : seuil de rentabilité en clients par jour selon sept hypothèses de charges, de 12 à 54"
+    ],
+    "legendes": [
+      "Le seuil dépend surtout des charges fixes comptées. Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "largeur": 689,
+    "hauteur": 576,
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/drum-roaster-ccbysa-800.webp",
+    "octets": 57006,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-torrefaction-en.html",
+      "chapitre-torrefaction.html"
+    ],
+    "alt": [
+      "Photograph: an open drum roaster in a workshop",
+      "Photographie : torréfacteur à tambour ouvert dans un atelier"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 600,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/drum-roaster-ccbysa.webp",
+    "octets": 110046,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-torrefaction-en.html",
+      "chapitre-torrefaction.html"
+    ],
+    "alt": [
+      "Photograph: an open drum roaster in a workshop",
+      "Photographie : torréfacteur à tambour ouvert dans un atelier"
+    ],
+    "legendes": [
+      "Drum roaster (Eugene, Oregon, United States). Displayed temperatures vary with the machine, the load and the sensor [1] . Photograph: Visitor7, CC BY-SA 3.0, via Wikimedia Commons .",
+      "Torréfacteur à tambour (Eugene, Oregon, États-Unis). Les températures affichées varient avec la machine, la charge et le capteur [1] . Photographie : Visitor7, CC BY-SA 3.0, via Wikimedia Commons ."
+    ],
+    "mentions": [],
+    "largeur": 1200,
+    "hauteur": 900,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/ethiopian-coffee-ceremony-ccby.jpg",
+    "octets": 157389,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-histoire-en.html",
+      "chapitre-histoire.html"
+    ],
+    "alt": [
+      "Photograph: coffee being prepared during a traditional ceremony in Ethiopia",
+      "Photographie : préparation du café lors d’une cérémonie traditionnelle en Éthiopie"
+    ],
+    "legendes": [
+      "Coffee ceremony in Ethiopia, the region of origin of Arabica, before the drink spread on the Yemeni side. Photograph: Steve Evans, CC BY 2.0, via Wikimedia Commons .",
+      "Cérémonie du café en Éthiopie, région d’origine de l’Arabica, avant la diffusion de la boisson côté yéménite. Photographie : Steve Evans, CC BY 2.0, via Wikimedia Commons ."
+    ],
+    "mentions": [],
+    "largeur": 960,
+    "hauteur": 640,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/evidence-ladder.svg",
+    "octets": 1325,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "observatoire-schemas.html"
+    ],
+    "alt": [
+      "Échelle de lecture des preuves, de la donnée primaire à l’hypothèse"
+    ],
+    "legendes": [
+      "Lire une preuve. Une belle image ou un chiffre isolé ne remplace pas la source."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/extraction-diagnostic.svg",
+    "octets": 2815,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Diagram: table of measured trends: bitterness, sourness, sweetness according to strength and yield (labels in French)",
+      "Schéma : tableau des tendances mesurées : amertume, acidité, douceur selon force et rendement"
+    ],
+    "legendes": [
+      "Tendances mesurées par l’UC Davis Coffee Center sur torréfaction moyenne [8] . Schéma réalisé pour le site.",
+      "Trends measured by the UC Davis Coffee Center on medium roast [8] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/extraction-espresso-reperes.svg",
+    "octets": 2951,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Diagram: comparison of the historical SCAA definition and real barista practices in 2017 (labels in French)",
+      "Schéma : comparaison définition historique SCAA et pratiques réelles des baristas en 2017"
+    ],
+    "legendes": [
+      "Définition SCAA et pratiques réelles relevées par la Barista Guild of America (2017) [5] . Schéma réalisé pour le site.",
+      "SCAA definition and real practices recorded by the Barista Guild of America (2017) [5] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/extraction-flow.svg",
+    "octets": 1885,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "observatoire-schemas.html"
+    ],
+    "alt": [
+      "Schéma de diagnostic d’extraction par le goût"
+    ],
+    "legendes": [
+      "Diagnostiquer une tasse. Une seule variable à la fois rend l’apprentissage plus lisible."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/extraction-golden-cup.svg",
+    "octets": 2312,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Diagram: strength and yield chart, Golden Cup zone highlighted (labels in French)",
+      "Schéma : graphique force et rendement, zone Golden Cup en surbrillance"
+    ],
+    "legendes": [
+      "Le point de rencontre entre force (1,15–1,35 %) et rendement (18–22 %) [1] [2] . Schéma réalisé pour le site.",
+      "The meeting point between strength (1.15–1.35 %) and yield (18–22 %) [1] [2] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/extraction-golden-limites.svg",
+    "octets": 1818,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Diagram: two cards: what the standard covers, what it does not cover (labels in French)",
+      "Schéma : deux cartes : ce que la norme couvre, ce qu’elle ne couvre pas"
+    ],
+    "legendes": [
+      "Les plages viennent d’un article de 1957 et décrivent le café filtre, pas l espresso [2] . Schéma réalisé pour le site.",
+      "The ranges come from a 1957 article and describe filter coffee, not espresso [2] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/extraction-methodes.svg",
+    "octets": 3546,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Comparison diagram: espresso, filter, French press and moka pot, with their reference points (labels in French)",
+      "Schéma comparatif : espresso, filtre, piston et moka, avec leurs repères"
+    ],
+    "legendes": [
+      "Four methods, four sets of reference points from the cited sources [5] [1] [6] [7] . Diagram made for the site.",
+      "Quatre méthodes, quatre jeux de repères issus des sources citées [5] [1] [6] [7] . Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/extraction-piston-etapes.svg",
+    "octets": 3534,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Diagram: five steps of the French press recipe: preheat, dose, wet, wait, press (labels in French)",
+      "Schéma : cinq étapes de la recette piston : préchauffer, doser, mouiller, attendre, presser"
+    ],
+    "legendes": [
+      "La recette du module de formation ROCC (SCA Training) en cinq étapes [6] . Schéma réalisé pour le site.",
+      "The ROCC (SCA Training) module recipe in five steps [6] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/filiere-donnees-oic.svg",
+    "octets": 2152,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-filiere-en.html",
+      "chapitre-filiere.html"
+    ],
+    "alt": [
+      "Diagram: world trade flows: exports from producing countries, imports by consuming countries, re-exports (labels in French)",
+      "Schéma : flux du commerce mondial : exportations des pays producteurs, importations des pays consommateurs, réexportations"
+    ],
+    "legendes": [
+      "Les trois flux que l OIC publie pour le commerce mondial [3] . Schéma réalisé pour le site.",
+      "The three flows the ICO publishes for world trade [3] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/filiere-prix-oct2026.svg",
+    "octets": 2516,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-filiere-en.html",
+      "chapitre-filiere.html"
+    ],
+    "alt": [
+      "Diagram: chart of ICO prices October 2026: Colombian Milds 357.85, Other Milds 334.99, Brazilian Naturals 294.49, composite 261.26, Robustas 164.19 US cents per pound",
+      "Schéma : graphique des prix OIC octobre 2026 : Colombian Milds 357,85, Other Milds 334,99, Brazilian Naturals 294,49, composite 261,26, Robustas 164,19 cents US par livre"
+    ],
+    "legendes": [
+      "ICO average prices in October 2026, by group of green coffees [1] . Diagram made for the site.",
+      "Les prix moyens de l OIC en octobre 2026, par groupe de cafés verts [1] . Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/hero-bg.jpg",
+    "octets": 266483,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1536,
+    "hauteur": 1024,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/histoire-frise.svg",
+    "octets": 5005,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-histoire-en.html",
+      "chapitre-histoire.html"
+    ],
+    "alt": [
+      "Diagram: timeline of documented landmarks, from the Sufis of Yemen to colonial coffee (labels in French)",
+      "Schéma : frise chronologique des repères documentés, des soufis du Yémen au café des colonies"
+    ],
+    "legendes": [
+      "Frise des repères documentés [2] [4] [1] [5] . Les récits légendaires d’origine ne sont pas retenus comme des faits. Schéma réalisé pour le site.",
+      "Timeline of documented landmarks [2] [4] [1] [5] . Legendary origin stories are not treated as facts. Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/icon-192.png",
+    "octets": 32250,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 192,
+    "hauteur": 192,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/icon-512.png",
+    "octets": 21270,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 512,
+    "hauteur": 512,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/manual-brew-generated.jpg",
+    "octets": 46467,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "outils.html",
+      "sources.html"
+    ],
+    "alt": [
+      "Illustration générée de préparation manuelle du café",
+      "Illustration générée d’une préparation manuelle, sans origine géographique représentée"
+    ],
+    "legendes": [
+      "Préparation manuelle Illustration générée à visée pédagogique. Elle ne documente ni une méthode locale ni un café particulier.",
+      "Préparation manuelle · illustration générée, scène fictive."
+    ],
+    "mentions": [],
+    "largeur": 640,
+    "hauteur": 427,
+    "type": "Illustration générée (mention de la page)"
+  },
+  {
+    "fichier": "img/microbudget-budget.webp",
+    "octets": 9552,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-micro-budget.html"
+    ],
+    "alt": [
+      "Barres : répartition des budgets de 100 000 et 50 000 FCFA par poste"
+    ],
+    "legendes": [
+      "Les deux budgets, poste par poste. Chaque couleur est une ligne du tableau (sections B et C). Hypothèses de prix, sauf le Nescafé."
+    ],
+    "mentions": [],
+    "largeur": 725,
+    "hauteur": 494,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/microbudget-cup.webp",
+    "octets": 9210,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-micro-budget.html"
+    ],
+    "alt": [
+      "Barres : décomposition du prix d’une tasse à 150 FCFA, coûts et marge"
+    ],
+    "legendes": [
+      "Décomposition du prix d’une tasse à 150 FCFA : coût du café, du sucre, du gobelet, de l’énergie, marge."
+    ],
+    "mentions": [],
+    "largeur": 781,
+    "hauteur": 507,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/microbudget-day.webp",
+    "octets": 6050,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-micro-budget.html"
+    ],
+    "alt": [
+      "Frise : journée type du vendeur de café, de 5 h à 20 h"
+    ],
+    "legendes": [
+      "Journée type du vendeur : préparation, deux pics de vente, pauses, nettoyage. Hypothèse."
+    ],
+    "mentions": [],
+    "largeur": 687,
+    "hauteur": 382,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/microbudget-ladder.webp",
+    "octets": 13248,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-micro-budget.html"
+    ],
+    "alt": [
+      "Échelle de croissance du stand à 50 000 FCFA au petit café de 36 m2"
+    ],
+    "legendes": [
+      "Échelle de croissance : du stand à 50 000 FCFA au petit café de 36 m2. Chaque marche est financée par la précédente."
+    ],
+    "mentions": [],
+    "largeur": 600,
+    "hauteur": 420,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/microbudget-payback.webp",
+    "octets": 9566,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-micro-budget.html"
+    ],
+    "alt": [
+      "Barres : jours pour récupérer la mise selon les tasses vendues"
+    ],
+    "legendes": [
+      "Premier jour entier où la mise est récupérée, selon les tasses vendues par jour (>120 = au-delà de la barre). Scénario sur hypothèses, pas un revenu garanti."
+    ],
+    "mentions": [],
+    "largeur": 691,
+    "hauteur": 464,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/microbudget-profit.webp",
+    "octets": 18660,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-micro-budget.html"
+    ],
+    "alt": [
+      "Courbes : bénéfice par jour selon les tasses vendues, scénarios A et B"
+    ],
+    "legendes": [
+      "Bénéfice par jour selon les tasses vendues. La ligne bleue est le SMIG ramené au jour (52 000 / 30). Calcul sur hypothèses."
+    ],
+    "mentions": [],
+    "largeur": 706,
+    "hauteur": 508,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/microbudget-stand.webp",
+    "octets": 14646,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-micro-budget.html"
+    ],
+    "alt": [
+      "Plan du stand de 4 m sur 3 m : table, thermos, réchaud, bâche, file de clients"
+    ],
+    "legendes": [
+      "Plan du stand A vu de dessus : table, thermos, réchaud, bâche, file de clients. Hypothèse de plan."
+    ],
+    "mentions": [],
+    "largeur": 720,
+    "hauteur": 489,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/moka-pot-ccbysa-800.webp",
+    "octets": 12524,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Photograph: a disassembled moka pot, lower chamber, filter and collector",
+      "Photographie : cafetière moka démontée, chambre basse, filtre et collecteur"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 600,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/moka-pot-ccbysa.webp",
+    "octets": 25264,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Photograph: a disassembled moka pot, lower chamber, filter and collector",
+      "Photographie : cafetière moka démontée, chambre basse, filtre et collecteur"
+    ],
+    "legendes": [
+      "Cafetière moka démontée : chambre basse, filtre et collecteur supérieur [7] . Photographie : Coyau, CC BY-SA 3.0, via Wikimedia Commons .",
+      "Disassembled moka pot: lower chamber, filter and upper collector [7] . Photograph: Coyau, CC BY-SA 3.0, via Wikimedia Commons ."
+    ],
+    "mentions": [],
+    "largeur": 1200,
+    "hauteur": 900,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/postrecolte-contamination.svg",
+    "octets": 2330,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-post-recolte-en.html",
+      "chapitre-post-recolte.html"
+    ],
+    "alt": [
+      "Diagram: fermented leftovers from the previous day, contamination, degraded batch (labels in French)",
+      "Schéma : restes fermentés de la veille, contamination, lot dégradé"
+    ],
+    "legendes": [
+      "La chaîne de contamination décrite par le manuel FAO [1] . Schéma réalisé pour le site.",
+      "The contamination chain described by the FAO manual [1] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/postrecolte-methodes.svg",
+    "octets": 4920,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-post-recolte-en.html",
+      "chapitre-post-recolte.html"
+    ],
+    "alt": [
+      "Diagram comparing the natural, semi-washed and washed routes, from fruit to green coffee (labels in French)",
+      "Schéma comparatif des voies naturelle, semi-lavée et lavée, du fruit au café vert"
+    ],
+    "legendes": [
+      "Les trois voies de transformation décrites par le manuel FAO [1] . Schéma réalisé pour le site.",
+      "The three processing routes described by the FAO manual [1] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/postrecolte-semi-lavee.svg",
+    "octets": 2332,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-post-recolte-en.html",
+      "chapitre-post-recolte.html"
+    ],
+    "alt": [
+      "Diagram: pulping then demucilager without fermentation, about 0.5 litre of water per kg (labels in French)",
+      "Schéma : dépulpage puis démucilageur sans fermentation, environ 0,5 litre d’eau par kg"
+    ],
+    "legendes": [
+      "La voie semi-lavée sans fermentation et sa consommation d’eau mesurée [1] . Schéma réalisé pour le site.",
+      "The semi-washed route without fermentation and its measured water use [1] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/postrecolte-voie-lavee.svg",
+    "octets": 2699,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-post-recolte-en.html",
+      "chapitre-post-recolte.html"
+    ],
+    "alt": [
+      "Diagram: four steps of the washed route: pulping, fermentation, washing, drying (labels in French)",
+      "Schéma : quatre étapes de la voie lavée : dépulpage, fermentation, lavage, séchage"
+    ],
+    "legendes": [
+      "Les étapes de la voie lavée selon le manuel FAO [1] . Schéma réalisé pour le site.",
+      "The steps of the washed route according to the FAO manual [1] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/premium_coffee_pour.webp",
+    "octets": 51868,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 853,
+    "hauteur": 1280,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/roasting-generated.jpg",
+    "octets": 50223,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "sources.html"
+    ],
+    "alt": [
+      "Illustration générique de grains après torréfaction"
+    ],
+    "legendes": [
+      "Torréfaction Illustration générée d’une scène fictive, sans atelier ou torréfacteur identifié."
+    ],
+    "mentions": [],
+    "largeur": 640,
+    "hauteur": 427,
+    "type": "Illustration générée (mention de la page)"
+  },
+  {
+    "fichier": "img/sante-cafeine.svg",
+    "octets": 1720,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sante-en.html",
+      "chapitre-sante.html"
+    ],
+    "alt": [
+      "Diagram: bars for the EFSA 2015 reference values, 400 mg per day for adults, 200 mg single dose, 200 mg in pregnancy (labels in French)",
+      "Schéma : barres des repères EFSA 2015, 400 mg par jour adulte, 200 mg dose unique, 200 mg grossesse"
+    ],
+    "legendes": [
+      "Les repères EFSA de 2015 en un coup d’œil [1] [2] . Schéma réalisé pour le site.",
+      "The 2015 EFSA reference values at a glance [1] [2] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/sante-grossesse-200mg.svg",
+    "octets": 1900,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sante-en.html",
+      "chapitre-sante.html"
+    ],
+    "alt": [
+      "Diagram: pregnancy: up to 200 mg of caffeine per day according to EFSA (labels in French)",
+      "Schéma : grossesse : jusqu à 200 mg de caféine par jour selon l EFSA"
+    ],
+    "legendes": [
+      "Le repère de l EFSA pour la grossesse et l allaitement [1] . Schéma réalisé pour le site.",
+      "The EFSA reference value for pregnancy and breastfeeding [1] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/sante-ochratoxine-limites.svg",
+    "octets": 2134,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sante-en.html",
+      "chapitre-sante.html"
+    ],
+    "alt": [
+      "Diagram: ochratoxin A: 3 µg/kg roasted coffee beans and ground, 5 µg/kg soluble coffee (labels in French)",
+      "Schéma : ochratoxine A : 3 µg/kg café torréfié grains et moulu, 5 µg/kg café soluble"
+    ],
+    "legendes": [
+      "Les teneurs maximales du règlement (UE) 2023/915, introduites en 2022 [3] [4] . Schéma réalisé pour le site.",
+      "The maximum levels of Regulation (EU) 2023/915, introduced in 2022 [3] [4] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/sensoriel-cupping.svg",
+    "octets": 2189,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sensoriel-en.html",
+      "chapitre-sensoriel.html"
+    ],
+    "alt": [
+      "Diagram: steps of the cupping protocol, dose, water, crust and tasting (labels in French)",
+      "Schéma : étapes du protocole de cupping, dose, eau, croûte et dégustation"
+    ],
+    "legendes": [
+      "Les étapes du protocole couramment décrit [3] [4] . Schéma réalisé pour le site.",
+      "The steps of the commonly described protocol [3] [4] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/sensoriel-defauts-vert.svg",
+    "octets": 1955,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sensoriel-en.html",
+      "chapitre-sensoriel.html"
+    ],
+    "alt": [
+      "Diagram: definition of a green coffee defect under the SCA standard and FAO classification systems (labels in French)",
+      "Schéma : définition d’un défaut du café vert selon la norme SCA et systèmes de classification FAO"
+    ],
+    "legendes": [
+      "La définition d’un défaut selon la norme SCA et les systèmes de classification présentés par la FAO [5] [6] . Schéma réalisé pour le site.",
+      "The definition of a defect under the SCA standard and the classification systems presented by the FAO [5] [6] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/sensoriel-roue-dates.svg",
+    "octets": 1925,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-sensoriel-en.html",
+      "chapitre-sensoriel.html"
+    ],
+    "alt": [
+      "Diagram: timeline, 1995 publication of the flavour wheel, 2016 update with World Coffee Research (labels in French)",
+      "Schéma : frise 1995 publication de la roue des arômes, 2016 mise à jour avec World Coffee Research"
+    ],
+    "legendes": [
+      "De 1995 à la mise à jour de 2016 avec World Coffee Research [2] . Schéma réalisé pour le site.",
+      "From 1995 to the 2016 update with World Coffee Research [2] . Diagram made for the site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/shade-coffee-guatemala-pd-800.webp",
+    "octets": 129328,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-agronomie-en.html",
+      "chapitre-agronomie.html"
+    ],
+    "alt": [
+      "Photograph: coffee trees grown under dense forest cover",
+      "Photographie : caféiers cultivés sous un couvert forestier dense"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 543,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/shade-coffee-guatemala-pd.webp",
+    "octets": 212292,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-agronomie-en.html",
+      "chapitre-agronomie.html"
+    ],
+    "alt": [
+      "Photograph: coffee trees grown under dense forest cover",
+      "Photographie : caféiers cultivés sous un couvert forestier dense"
+    ],
+    "legendes": [
+      "Caféiers sous ombrage forestier traditionnel (Guatemala) ; l’effet de l’ombrage sur le rendement fait l’objet d’un débat de recherche [4] . Photographie : John Blake, domaine public, via Wikimedia Commons .",
+      "Coffee trees under traditional forest shade (Guatemala); the effect of shade on yield is a matter of research debate [4] . Photograph: John Blake, public domain, via Wikimedia Commons ."
+    ],
+    "mentions": [],
+    "largeur": 1200,
+    "hauteur": 814,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/social-card.jpg",
+    "octets": 56733,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1200,
+    "hauteur": 630,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/social-card.svg",
+    "octets": 2085,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "format": "SVG",
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-budget.webp",
+    "octets": 6664,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Barres : budget de 50 000 FCFA (matériel 37 000, réserve 13 000) et immatriculation de 10 000 FCFA en plus"
+    ],
+    "legendes": [
+      "Le budget de 50 000 FCFA et l’immatriculation de 10 000 FCFA à prévoir en plus."
+    ],
+    "mentions": [],
+    "largeur": 777,
+    "hauteur": 430,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-calc.webp",
+    "octets": 10696,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Courbes : bénéfice par jour selon les tasses vendues, scénarios A et B"
+    ],
+    "legendes": [
+      "Bénéfice par jour selon les tasses vendues (scénarios A et B). Calcul sur hypothèses."
+    ],
+    "mentions": [],
+    "largeur": 705,
+    "hauteur": 444,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-days.webp",
+    "octets": 8306,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Barres : les 30 jours du plan de lancement en six phases"
+    ],
+    "legendes": [
+      "Les 30 jours en six phases : étude, démarches, achats, tests, partenaires, bilan."
+    ],
+    "mentions": [],
+    "largeur": 808,
+    "hauteur": 521,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-flux.webp",
+    "octets": 8262,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Schéma vertical : flux de service de l’eau potable au client puis aux déchets"
+    ],
+    "legendes": [
+      "Flux de service : de l’eau potable au client, puis aux déchets."
+    ],
+    "mentions": [],
+    "largeur": 600,
+    "hauteur": 534,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-gonogo.webp",
+    "octets": 7014,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Schéma vertical : décision go ou no-go après 30 jours"
+    ],
+    "legendes": [
+      "Décision après 30 jours : six critères, GO ou correction."
+    ],
+    "mentions": [],
+    "largeur": 600,
+    "hauteur": 371,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-landed.webp",
+    "octets": 10662,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Courbes : gain net d’un voyage selon les kilos achetés, mission à 80 000 FCFA"
+    ],
+    "legendes": [
+      "Gain net d’un voyage selon les kilos achetés (exemple du manuel : mission à 80 000 FCFA). Illustratif."
+    ],
+    "mentions": [],
+    "largeur": 740,
+    "hauteur": 499,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-legal.webp",
+    "octets": 10986,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Schéma vertical : le chemin légal en six étapes, du concept au premier test"
+    ],
+    "legendes": [
+      "Chemin légal en six étapes, résumé du manuel (sections 4 et 5)."
+    ],
+    "mentions": [],
+    "largeur": 600,
+    "hauteur": 534,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-levels.webp",
+    "octets": 5216,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Cinq niveaux de preuve : vérifié, sourcé, calcul, hypothèse, non vérifié"
+    ],
+    "legendes": [
+      "Les cinq niveaux de preuve utilisés dans ce document."
+    ],
+    "mentions": [],
+    "largeur": 600,
+    "hauteur": 321,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-road.webp",
+    "octets": 10130,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Schéma vertical : feuille de route de 24 mois du test au coffee shop"
+    ],
+    "legendes": [
+      "Feuille de route de 24 mois, du test au coffee shop."
+    ],
+    "mentions": [],
+    "largeur": 600,
+    "hauteur": 551,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-smig.webp",
+    "octets": 6454,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Barres : tasses par jour pour atteindre le SMIG sur 30 ou 26 jours"
+    ],
+    "legendes": [
+      "Tasses nécessaires par jour pour atteindre le SMIG, sur 30 ou 26 jours."
+    ],
+    "mentions": [],
+    "largeur": 675,
+    "hauteur": 425,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-trip.webp",
+    "octets": 10006,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Barres : calendrier de la mission Cotonou Lagos, de J-14 à J+2"
+    ],
+    "legendes": [
+      "Calendrier de la mission : préparation de J-14 à J-1, puis deux jours sur place."
+    ],
+    "mentions": [],
+    "largeur": 860,
+    "hauteur": 476,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/terrain-zones.webp",
+    "octets": 8804,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Plan du poste vu de dessus : zones A préparation, B service, C eau potable, D lavage, E déchets, F caisse"
+    ],
+    "legendes": [
+      "Plan de principe des zones A à F, vu de dessus. HYPOTHÈSE de disposition."
+    ],
+    "mentions": [],
+    "largeur": 590,
+    "hauteur": 479,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/torrefaction-degazage.svg",
+    "octets": 2272,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-torrefaction-en.html",
+      "chapitre-torrefaction.html"
+    ],
+    "alt": [
+      "Diagram: coffee bean: gases released during roasting, some remain trapped (labels in French)",
+      "Schéma : grain de café : gaz libérés pendant la torréfaction, une partie reste piégée"
+    ],
+    "legendes": [
+      "Gases formed during roasting and resting of the bean [3] [4] . Diagram made for the site.",
+      "Gaz formés à la torréfaction et repos du grain [3] [4] . Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/torrefaction-etapes.svg",
+    "octets": 3259,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-torrefaction-en.html",
+      "chapitre-torrefaction.html"
+    ],
+    "alt": [
+      "Diagram: reference stages of roasting, from green bean to second crack (labels in French)",
+      "Schéma : étapes repères de la torréfaction, du grain vert au second crack"
+    ],
+    "legendes": [
+      "Reference stages and indicative mass losses [1] . Diagram made for the site.",
+      "Étapes repères et pertes de masse indicatives [1] . Schéma réalisé pour le site."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "Schéma du site (mention de la page)"
+  },
+  {
+    "fichier": "img/v14_atlas_world.jpg",
+    "octets": 379579,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [],
+    "alt": [],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 1408,
+    "hauteur": 1056,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/v60-pourover-ccby-800.webp",
+    "octets": 26024,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Photograph: wet ground coffee in a V60 filter, seen from above",
+      "Photographie : café moulu mouillé dans un filtre V60, vu du dessus"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 450,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/v60-pourover-ccby.webp",
+    "octets": 53994,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "chapitre-extraction-en.html",
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Photograph: wet ground coffee in a V60 filter, seen from above",
+      "Photographie : café moulu mouillé dans un filtre V60, vu du dessus"
+    ],
+    "legendes": [
+      "Gentle V60 brewing: the initial wetting of the grounds (\"bloom\"). Photograph: Indigo.udm, CC BY 4.0, via Wikimedia Commons .",
+      "Préparation douce en V60 : le mouillage initial de la mouture (« bloom »). Photographie : Indigo.udm, CC BY 4.0, via Wikimedia Commons ."
+    ],
+    "mentions": [],
+    "largeur": 1200,
+    "hauteur": 675,
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/varietes-reperes.svg",
+    "octets": 799,
+    "auteur": "À vérifier",
+    "licence": "À vérifier",
+    "pages": [
+      "varietes.html"
+    ],
+    "alt": [
+      "Schéma distinguant les espèces Arabica et Canephora, puis Bourbon, Typica et le clone KR 3"
+    ],
+    "legendes": [
+      "Schéma pédagogique original. Il ne permet pas d’identifier un cultivar sur photographie."
+    ],
+    "mentions": [],
+    "format": "SVG",
+    "type": "À vérifier"
+  },
+  {
+    "fichier": "img/zagnanado-1930-arachide.webp",
+    "octets": 183962,
+    "auteur": "Jean Duprez",
+    "licence": "Domaine public en France, indiqué par Wikimedia Commons",
+    "pages": [
+      "benin-archives.html",
+      "benin.html",
+      "chapitre-afrique-en.html",
+      "chapitre-afrique.html",
+      "credits-images.html"
+    ],
+    "alt": [
+      "Black-and-white photograph: rows of adult coffee trees and, in the background, a person standing and palm trees",
+      "Caféiers et arachide à Zagnanado",
+      "Photographie en noir et blanc : rangs de caféiers adultes et, au fond, une personne debout et des palmiers"
+    ],
+    "legendes": [
+      "Plantation de caféiers âgés de trois ans, associés à l’arachide (Coffea canephora), Zagnanado, Dahomey. Photographie : Jean Duprez, vers 1930. Bibliothèque nationale de France, domaine public selon Wikimedia Commons .",
+      "Plantation of three-year-old coffee trees, intercropped with groundnut (Coffea canephora), Zagnanado, Dahomey. Photograph: Jean Duprez, around 1930. Bibliothèque nationale de France, public domain according to Wikimedia Commons ."
+    ],
+    "mentions": [],
+    "largeur": 640,
+    "hauteur": 1091,
+    "type": "Archive",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Plantation_de_caf%C3%A9iers_%C3%A2g%C3%A9s_de_trois_ans_en_association_avec_de_l%27arachide_%C3%A0_Zagnanado_au_Dahomey_-_Jean_Duprez_-_btv1b10111071x.jpg",
+    "date_consultation": "2026-12-15",
+    "collection": "Bibliothèque nationale de France / CIRAD"
+  },
+  {
+    "fichier": "img/zagnanado-1930-jeunes-cafeiers-800.webp",
+    "octets": 82390,
+    "auteur": "Jean Duprez",
+    "licence": "Domaine public en France, indiqué par Wikimedia Commons",
+    "pages": [
+      "benin-archives.html",
+      "benin.html",
+      "chapitre-afrique-en.html",
+      "chapitre-afrique.html"
+    ],
+    "alt": [
+      "Black-and-white photograph: a man standing among young coffee trees, with palm trees in the background",
+      "Photographie en noir et blanc : un homme debout parmi de jeunes caféiers, avec des palmiers à l’arrière-plan"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 462,
+    "type": "Archive",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Jeune_plantation_de_caf%C3%A9iers_%C3%A2g%C3%A9s_de_1_an_%C3%A0_Zagnanado_au_Dahomey_-_Jean_Duprez_-_btv1b10111068n.jpg",
+    "date_consultation": "2026-12-15",
+    "collection": "Bibliothèque nationale de France / CIRAD"
+  },
+  {
+    "fichier": "img/zagnanado-1930-jeunes-cafeiers.webp",
+    "octets": 138952,
+    "auteur": "Jean Duprez",
+    "licence": "Domaine public en France, indiqué par Wikimedia Commons",
+    "pages": [
+      "benin-archives.html",
+      "benin.html",
+      "chapitre-afrique-en.html",
+      "chapitre-afrique.html",
+      "credits-images.html"
+    ],
+    "alt": [
+      "Black-and-white photograph: a man standing among young coffee trees, with palm trees in the background",
+      "Jeunes caféiers à Zagnanado",
+      "Photographie en noir et blanc : un homme debout parmi de jeunes caféiers, avec des palmiers à l’arrière-plan"
+    ],
+    "legendes": [
+      "Jeune plantation de caféiers âgés de 1 an, Zagnanado, Dahomey. Photographie : Jean Duprez, vers 1930. Bibliothèque nationale de France, domaine public selon Wikimedia Commons .",
+      "Young plantation of 1-year-old coffee trees, Zagnanado, Dahomey. Photograph: Jean Duprez, around 1930. Bibliothèque nationale de France, public domain according to Wikimedia Commons ."
+    ],
+    "mentions": [],
+    "largeur": 1000,
+    "hauteur": 577,
+    "type": "Archive",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Jeune_plantation_de_caf%C3%A9iers_%C3%A2g%C3%A9s_de_1_an_%C3%A0_Zagnanado_au_Dahomey_-_Jean_Duprez_-_btv1b10111068n.jpg",
+    "date_consultation": "2026-12-15",
+    "collection": "Bibliothèque nationale de France / CIRAD"
+  },
+  {
+    "fichier": "img/zagnanado-1930-palmeraie-800.webp",
+    "octets": 122560,
+    "auteur": "Jean Duprez",
+    "licence": "Domaine public en France, indiqué par Wikimedia Commons",
+    "pages": [
+      "benin-archives.html",
+      "benin.html",
+      "chapitre-afrique-en.html",
+      "chapitre-afrique.html"
+    ],
+    "alt": [
+      "Black-and-white photograph: coffee trees at the foot of oil palms, with people standing in the background",
+      "Photographie en noir et blanc : caféiers au pied de palmiers à huile, avec des personnes debout au fond"
+    ],
+    "legendes": [],
+    "mentions": [],
+    "largeur": 800,
+    "hauteur": 463,
+    "type": "Archive",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Plantation_de_caf%C3%A9iers_sous_palmeraie_naturelle_%C3%A0_Zagnanado_au_Dahomey_-_Jean_Duprez_-_btv1b101110676.jpg",
+    "date_consultation": "2026-12-15",
+    "collection": "Bibliothèque nationale de France / CIRAD"
+  },
+  {
+    "fichier": "img/zagnanado-1930-palmeraie.webp",
+    "octets": 172396,
+    "auteur": "Jean Duprez",
+    "licence": "Domaine public en France, indiqué par Wikimedia Commons",
+    "pages": [
+      "benin-archives.html",
+      "benin.html",
+      "chapitre-afrique-en.html",
+      "chapitre-afrique.html",
+      "credits-images.html"
+    ],
+    "alt": [
+      "Black-and-white photograph: coffee trees at the foot of oil palms, with people standing in the background",
+      "Caféiers sous palmeraie à Zagnanado",
+      "Photographie en noir et blanc : caféiers au pied de palmiers à huile, avec des personnes debout au fond"
+    ],
+    "legendes": [
+      "Coffee plantation under natural palm grove, Zagnanado, Dahomey. Photograph: Jean Duprez, around 1930. Bibliothèque nationale de France, public domain according to Wikimedia Commons .",
+      "Plantation de caféiers sous palmeraie naturelle, Zagnanado, Dahomey. Photographie : Jean Duprez, vers 1930. Bibliothèque nationale de France, domaine public selon Wikimedia Commons ."
+    ],
+    "mentions": [],
+    "largeur": 1000,
+    "hauteur": 579,
+    "type": "Archive",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Plantation_de_caf%C3%A9iers_sous_palmeraie_naturelle_%C3%A0_Zagnanado_au_Dahomey_-_Jean_Duprez_-_btv1b101110676.jpg",
+    "date_consultation": "2026-12-15",
+    "collection": "Bibliothèque nationale de France / CIRAD"
+  },
+  {
+    "fichier": "img/schema-academie.svg",
+    "octets": 947,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "apprendre.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : académie du café"
+    ]
+  },
+  {
+    "fichier": "img/schema-afrique.svg",
+    "octets": 952,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "apprendre.html",
+      "chapitre-afrique.html"
+    ],
+    "alt": [
+      "Schéma : l’Afrique et le Bénin",
+      "Schéma réalisé pour le site : l’Afrique et le Bénin"
+    ]
+  },
+  {
+    "fichier": "img/schema-amenagement.svg",
+    "octets": 821,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "pratiquer.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : aménagement d’un café"
+    ]
+  },
+  {
+    "fichier": "img/schema-anecdotes.svg",
+    "octets": 1082,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "apprendre.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : anecdotes du café"
+    ]
+  },
+  {
+    "fichier": "img/schema-archives.svg",
+    "octets": 819,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "benin-afrique.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : photographie d’archive"
+    ]
+  },
+  {
+    "fichier": "img/schema-atlas.svg",
+    "octets": 833,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "benin-afrique.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : atlas du café africain"
+    ]
+  },
+  {
+    "fichier": "img/schema-benin-donnees.svg",
+    "octets": 806,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : données du Bénin"
+    ]
+  },
+  {
+    "fichier": "img/schema-boutique.svg",
+    "octets": 965,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "pratiquer.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : ouvrir un café"
+    ]
+  },
+  {
+    "fichier": "img/schema-carte-benin.svg",
+    "octets": 1333,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "benin-afrique.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : carte simplifiée du Bénin et ses localités"
+    ]
+  },
+  {
+    "fichier": "img/schema-ch-agronomie.svg",
+    "octets": 1807,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-agronomie.html"
+    ],
+    "alt": [
+      "Schéma : caféiers sous ombrage"
+    ]
+  },
+  {
+    "fichier": "img/schema-ch-botanique.svg",
+    "octets": 1284,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-botanique.html"
+    ],
+    "alt": [
+      "Schéma : la cerise de café et sa fleur"
+    ]
+  },
+  {
+    "fichier": "img/schema-ch-histoire.svg",
+    "octets": 1260,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-histoire.html"
+    ],
+    "alt": [
+      "Schéma : jalons de la diffusion du café"
+    ]
+  },
+  {
+    "fichier": "img/schema-ch-postrecolte.svg",
+    "octets": 1505,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-post-recolte.html"
+    ],
+    "alt": [
+      "Schéma : les étapes après la récolte"
+    ]
+  },
+  {
+    "fichier": "img/schema-ch-sante.svg",
+    "octets": 678,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-sante.html"
+    ],
+    "alt": [
+      "Schéma : équilibre et repères"
+    ]
+  },
+  {
+    "fichier": "img/schema-ch-sensoriel.svg",
+    "octets": 1035,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-sensoriel.html"
+    ],
+    "alt": [
+      "Schéma : roue aromatique de dégustation"
+    ]
+  },
+  {
+    "fichier": "img/schema-ch-torrefaction.svg",
+    "octets": 1005,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-torrefaction.html"
+    ],
+    "alt": [
+      "Schéma : courbe de torréfaction"
+    ]
+  },
+  {
+    "fichier": "img/schema-chantiers.svg",
+    "octets": 772,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "benin-afrique.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : chantiers documentaires en cours"
+    ]
+  },
+  {
+    "fichier": "img/schema-chiffres.svg",
+    "octets": 904,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "benin-afrique.html",
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : chiffres encadrés",
+      "Schéma réalisé pour le site : repères chiffrés du café au Bénin"
+    ]
+  },
+  {
+    "fichier": "img/schema-compagnons.svg",
+    "octets": 977,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "pratiquer.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : compagnons du café"
+    ]
+  },
+  {
+    "fichier": "img/schema-comparer.svg",
+    "octets": 1180,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : comparaison de données"
+    ]
+  },
+  {
+    "fichier": "img/schema-convertir.svg",
+    "octets": 985,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : conversion d’unités"
+    ]
+  },
+  {
+    "fichier": "img/schema-cotonou.svg",
+    "octets": 1030,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "pratiquer.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : ouvrir un café à Cotonou"
+    ]
+  },
+  {
+    "fichier": "img/schema-debuter.svg",
+    "octets": 2120,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "apprendre.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : sept étapes vers la première tasse"
+    ]
+  },
+  {
+    "fichier": "img/schema-dictionnaire.svg",
+    "octets": 942,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "apprendre.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : dictionnaire du café"
+    ]
+  },
+  {
+    "fichier": "img/schema-encyclopedie.svg",
+    "octets": 977,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "apprendre.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : encyclopédie"
+    ]
+  },
+  {
+    "fichier": "img/schema-filiere.svg",
+    "octets": 2473,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "apprendre.html",
+      "chapitre-filiere.html"
+    ],
+    "alt": [
+      "Schéma : la filière café en cinq maillons",
+      "Schéma réalisé pour le site : la filière café en cinq maillons"
+    ]
+  },
+  {
+    "fichier": "img/schema-frise.svg",
+    "octets": 1031,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : frise chronologique"
+    ]
+  },
+  {
+    "fichier": "img/schema-hierarchie.svg",
+    "octets": 1074,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : hiérarchie des données"
+    ]
+  },
+  {
+    "fichier": "img/schema-laboratoire.svg",
+    "octets": 1030,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "apprendre.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : laboratoire scientifique"
+    ]
+  },
+  {
+    "fichier": "img/schema-observatoire.svg",
+    "octets": 823,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : tableau de bord de l’Observatoire"
+    ]
+  },
+  {
+    "fichier": "img/schema-outils.svg",
+    "octets": 1430,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "pratiquer.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : outils pratiques"
+    ]
+  },
+  {
+    "fichier": "img/schema-parcours.svg",
+    "octets": 1014,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "apprendre.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : parcours thématiques"
+    ]
+  },
+  {
+    "fichier": "img/schema-partage.svg",
+    "octets": 894,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : réutilisation des données"
+    ]
+  },
+  {
+    "fichier": "img/schema-pays.svg",
+    "octets": 1098,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : fiches pays"
+    ]
+  },
+  {
+    "fichier": "img/schema-pro.svg",
+    "octets": 819,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "pratiquer.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : espace professionnels"
+    ]
+  },
+  {
+    "fichier": "img/schema-questions.svg",
+    "octets": 1442,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "apprendre.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : questions et réponses"
+    ]
+  },
+  {
+    "fichier": "img/schema-recettes.svg",
+    "octets": 1059,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "pratiquer.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : recettes"
+    ]
+  },
+  {
+    "fichier": "img/schema-registre.svg",
+    "octets": 908,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : registre des données"
+    ]
+  },
+  {
+    "fichier": "img/schema-schemas.svg",
+    "octets": 1225,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : schémas de données"
+    ]
+  },
+  {
+    "fichier": "img/schema-sources.svg",
+    "octets": 697,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : sources et références"
+    ]
+  },
+  {
+    "fichier": "img/schema-suivi.svg",
+    "octets": 1293,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "benin-afrique.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : suivi des annonces 2026"
+    ]
+  },
+  {
+    "fichier": "img/schema-sujets.svg",
+    "octets": 927,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "donnees.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : sujets suivis"
+    ]
+  },
+  {
+    "fichier": "img/schema-terrain.svg",
+    "octets": 990,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "pratiquer.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : édition terrain"
+    ]
+  },
+  {
+    "fichier": "img/schema-varietes.svg",
+    "octets": 1087,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "apprendre.html"
+    ],
+    "alt": [
+      "Schéma réalisé pour le site : variétés et clones"
+    ]
+  },
+  {
+    "fichier": "img/schema-parcours-guide-cotonou.svg",
+    "octets": 1424,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "creer-un-cafe-cotonou.html"
+    ],
+    "alt": [
+      "Dans l’ordre : Comparer les quartiers, puis Recalculer le seuil, puis Vérifier avant de payer."
+    ]
+  },
+  {
+    "fichier": "img/schema-parcours-guide-amenagement.svg",
+    "octets": 1426,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "creer-un-cafe-amenagement.html"
+    ],
+    "alt": [
+      "Dans l’ordre : Relever le local, puis Tracer les circulations, puis Confirmer les contraintes."
+    ]
+  },
+  {
+    "fichier": "img/schema-parcours-guide-micro-budget.svg",
+    "octets": 1408,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "creer-un-cafe-micro-budget.html"
+    ],
+    "alt": [
+      "Dans l’ordre : Choisir une hypothèse, puis Vérifier le lieu, puis Refaire le calcul."
+    ]
+  },
+  {
+    "fichier": "img/schema-parcours-guide-terrain.svg",
+    "octets": 1415,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "creer-un-cafe-terrain.html"
+    ],
+    "alt": [
+      "Dans l’ordre : Observer la demande, puis Vérifier les formalités, puis Suivre la marge."
+    ]
+  },
+  {
+    "fichier": "img/schema-lecture-chapitre-afrique-en.svg",
+    "octets": 1138,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-afrique-en.html"
+    ],
+    "alt": [
+      "Africa / Benin / West Africa"
+    ]
+  },
+  {
+    "fichier": "img/schema-lecture-chapitre-agronomie-en.svg",
+    "octets": 1210,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-agronomie-en.html"
+    ],
+    "alt": [
+      "Where is it grown? / Which species? / Which climate scenario?"
+    ]
+  },
+  {
+    "fichier": "img/schema-lecture-chapitre-botanique-en.svg",
+    "octets": 1192,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-botanique-en.html"
+    ],
+    "alt": [
+      "Genus Coffea / C. canephora + C. eugenioides / C. arabica"
+    ]
+  },
+  {
+    "fichier": "img/schema-lecture-chapitre-extraction-en.svg",
+    "octets": 1176,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-extraction-en.html"
+    ],
+    "alt": [
+      "Strength / Extraction yield / Brewing conditions"
+    ]
+  },
+  {
+    "fichier": "img/schema-lecture-chapitre-extraction.svg",
+    "octets": 1216,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-extraction.html"
+    ],
+    "alt": [
+      "Concentration / Rendement d’extraction / Conditions de préparation"
+    ]
+  },
+  {
+    "fichier": "img/schema-lecture-chapitre-filiere-en.svg",
+    "octets": 1141,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-filiere-en.html"
+    ],
+    "alt": [
+      "Production / Trade / Consumption"
+    ]
+  },
+  {
+    "fichier": "img/schema-lecture-chapitre-histoire-en.svg",
+    "octets": 1144,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-histoire-en.html"
+    ],
+    "alt": [
+      "East Africa / Yemen / Europe"
+    ]
+  },
+  {
+    "fichier": "img/schema-lecture-chapitre-post-recolte-en.svg",
+    "octets": 1146,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-post-recolte-en.html"
+    ],
+    "alt": [
+      "Natural / Semi-washed / Washed"
+    ]
+  },
+  {
+    "fichier": "img/schema-lecture-chapitre-sante-en.svg",
+    "octets": 1245,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-sante-en.html"
+    ],
+    "alt": [
+      "Who was studied? / Single dose or daily intake? / What does the source conclude?"
+    ]
+  },
+  {
+    "fichier": "img/schema-lecture-chapitre-sensoriel-en.svg",
+    "octets": 1160,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-sensoriel-en.html"
+    ],
+    "alt": [
+      "Aroma and flavour / Texture / Aftertaste"
+    ]
+  },
+  {
+    "fichier": "img/schema-lecture-chapitre-torrefaction-en.svg",
+    "octets": 1183,
+    "auteur": "Café Bénin, schéma réalisé pour le site",
+    "licence": "CC BY 4.0, comme les textes du site",
+    "pages": [
+      "chapitre-torrefaction-en.html"
+    ],
+    "alt": [
+      "First crack / Further development / Second crack"
+    ]
+  },
+  {
+    "fichier": "img/tasse-vapeur-affiche.webp",
+    "octets": 6302,
+    "auteur": "Image fixe extraite du clip fourni pour Café Bénin, auteur non renseigné",
+    "licence": "Droits de réutilisation non documentés",
+    "pages": [
+      "index.html"
+    ],
+    "alt": [
+      "Illustration d’une tasse de café avec une branche de caféier."
+    ]
+  }
+]

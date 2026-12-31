@@ -28,8 +28,7 @@
 .da-sillon{position:absolute;right:-30px;top:0;height:100%;width:220px;opacity:.5;pointer-events:none}
 .da-sillon path{stroke:var(--da-ocre);stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:1200;stroke-dashoffset:1200;animation:da-dessiner 2.6s ease .2s forwards}
 @keyframes da-dessiner{to{stroke-dashoffset:0}}
-.hero{position:relative;overflow:hidden}
-.hero .hero-meta strong{font-family:var(--da-mono)}
+
 /* Aujourd'hui dans l'atlas */
 .da-aujourdhui{background:var(--da-nuit);color:#F3E7D3;border-radius:28px;padding:34px;display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:30px;position:relative;overflow:hidden}
 .da-aujourdhui .da-etiquette{color:var(--da-ocre)}
@@ -154,3 +153,65 @@
 html.da-sans-anim .da-reveler{opacity:1;transform:none;transition:none}
 html.da-sans-anim .da-sillon path,html.da-sans-anim .da-carte-svg .da-route,html.da-sans-anim .da-courbe .da-ligne-courbe{animation:none;stroke-dashoffset:0}
 html.da-sans-anim .da-jauge .da-remplissage{transition:none;width:var(--da-niveau,50%)}
+
+/* Fallback: never hide information if enhanced scrolling is unavailable. */
+.da-reveler{opacity:1;transform:none}
+html.da-motion-ready .da-reveler:not(.da-visible){transform:translateY(8px)}
+html.da-sans-anim .da-reveler,.da-reveler:focus-within{transform:none!important}
+.da-etape[aria-pressed="true"]{background:var(--da-encre);border-color:var(--da-encre);color:var(--da-papier)}
+@media(max-width:480px){.da-panneau,.da-fiche-phare{padding:18px}.da-resultat{gap:8px}.da-resultat>div{padding:10px 6px}.da-resultat .da-v{font-size:21px}}
+@media(prefers-reduced-motion:reduce){html.da-motion-ready .da-reveler:not(.da-visible){transform:none}}
+
+/* Use the site's existing reading surfaces, type and colour in both themes. */
+:root[data-theme]{
+  --da-papier:var(--color-bg,var(--bg,#f5f0e7));
+  --da-sable:var(--color-surface-muted,var(--surface-2,#eee4d6));
+  --da-carte:var(--color-surface,var(--surface,#fffcf6));
+  --da-encre:var(--color-text,var(--text,#231a14));
+  --da-encre2:var(--color-text-secondary,var(--muted,#6a5e54));
+  --da-ligne:var(--color-border,var(--line,#ddcfbd));
+  --da-laterite:var(--color-accent,#9c4f27);
+  --da-laterite-fonce:var(--color-accent-hover,#773815);
+  --da-feuille:var(--color-focus,#315c4b);
+  --da-serif:var(--font-display,"Cormorant Garamond",Georgia,serif);
+  --da-sans:var(--font-body,"DM Sans",system-ui,sans-serif);
+  --da-mono:var(--da-sans);
+}
+.da-section,.da-titre,.da-intro{color:var(--da-encre)}
+.da-carte-zone,.da-panneau,.da-fiche,.da-fiche-phare,.da-compagnon,.da-aujourdhui{border:1px solid var(--da-ligne);border-radius:20px;box-shadow:none;min-width:0}
+.da-aujourdhui{background:var(--da-carte);color:var(--da-encre)}
+.da-aujourdhui h2,.da-aujourdhui .da-bloc h3{color:var(--da-encre)}
+.da-aujourdhui p{color:var(--da-encre2)}
+.da-aujourdhui a,.da-aujourdhui .da-etiquette{color:var(--da-laterite)}
+.da-aujourdhui .da-bloc{border-color:var(--da-ligne)}
+.da-bouton{background:var(--da-carte);color:var(--da-encre);border:1px solid var(--da-ligne);border-radius:14px}
+.da-bouton:hover,.da-bouton.da-contour:hover{background:var(--da-sable);color:var(--da-encre)}
+.da-bouton.da-contour{border-color:var(--da-ligne)}
+.da-duo,.da-compagnons-teaser{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:820px){.da-duo,.da-compagnons-teaser{grid-template-columns:minmax(0,1fr)}}
+:root[data-theme="dark"]{--da-laterite:#e5ad6c;--da-laterite-fonce:#f0c58e}
+:root[data-theme="dark"]{--da-feuille:#a9d7c0}
+
+/* North-up reference map. Native buttons keep the tightly clustered coastal places easy to select. */
+.da-carte-zone{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(18px,4vw,40px)}
+.da-carte-svg{max-width:324px;border-radius:16px;background:var(--da-carte)}
+.da-carte-svg .da-mer{fill:var(--da-carte)}
+.da-carte-svg .da-voisin{fill:var(--da-sable);stroke:var(--da-ligne);stroke-width:1}
+.da-carte-svg .da-pays{fill:var(--da-laterite);fill-opacity:.16;stroke:var(--da-laterite);stroke-width:1.5}
+.da-carte-svg text{font-family:var(--da-sans);fill:var(--da-encre);font-weight:700;paint-order:stroke;stroke:var(--da-carte);stroke-width:1.8;stroke-linejoin:round}
+.da-carte-svg .da-noms-pays text,.da-carte-svg .da-nord text{font-size:8.8px;letter-spacing:.075em}
+.da-carte-svg .da-nord path{fill:var(--da-encre)}
+.da-repere text{font-size:11px}
+.da-repere path{stroke:var(--da-encre2);stroke-width:.85;fill:none}
+.da-repere circle{fill:var(--da-encre);stroke:var(--da-carte);stroke-width:.9}
+.da-repere.da-actif circle{fill:var(--da-laterite);stroke:var(--da-carte);stroke-width:1.25;r:5px}
+.da-repere.da-actif text{fill:var(--da-laterite)}
+.da-repere.da-actif path{stroke:var(--da-laterite);stroke-width:1.35}
+.da-credit{max-width:324px;margin:10px auto 0;font-size:.75rem;line-height:1.5;color:var(--da-encre2)}
+.da-credit a{text-decoration:underline;text-underline-offset:2px}
+.da-lieux{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.da-lieu{border:1px solid var(--da-ligne);background:var(--da-carte);color:var(--da-encre);padding:.45rem .7rem;border-radius:12px;min-height:44px;font:600 .88rem var(--da-sans);cursor:pointer}
+.da-lieu[aria-pressed="true"]{background:var(--da-encre);color:var(--da-papier);border-color:var(--da-encre)}
+.da-lieu:focus-visible{outline:3px solid var(--da-feuille);outline-offset:2px}
+@media(max-width:820px){.da-carte-zone{grid-template-columns:minmax(0,1fr)}.da-carte-svg,.da-credit{max-width:285px}}
+@media(max-width:480px){.da-carte-zone{padding:14px}.da-lieux{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}

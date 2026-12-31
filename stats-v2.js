@@ -24,11 +24,11 @@
     u.setAttribute('data-domains', 'cafe-benin.pages.dev');
     u.setAttribute('data-do-not-track', 'true');
     document.head.appendChild(u);
-    // Les compteurs, votes, avis et signalements serveur sont désactivés : aucune API EdgeOne n'est appelée.
+    const b=document.createElement('script');b.defer=true;b.src='blob-features.js?v=2';document.head.appendChild(b);
   };
   window.cbLoadStats = load;
   load();
 })();
-// Mesure d’audience chargée uniquement après consentement, dans load().
+// Compteur de vues chargé uniquement après consentement, dans load().
 // Animations décoratives (désactivées si « réduire les animations »).
 (() => { const s = document.createElement('script'); s.defer = true; s.src = 'animations.js?v=1'; document.head.appendChild(s); })();

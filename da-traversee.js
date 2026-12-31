@@ -15,6 +15,7 @@
       if (isNaN(cible)) return;
       if (sansAnim()) { el.textContent = cible; return; }
       var debut = null;
+      if (el.textContent.trim() === String(cible)) return;
       var pas = function (t) {
         if (!debut) debut = t;
         var p = Math.min(1, (t - debut) / 1100);
@@ -25,6 +26,7 @@
     });
   };
   if ('IntersectionObserver' in window) {
+    document.documentElement.classList.add('da-motion-ready');
     var io = new IntersectionObserver(function (entrees) {
       entrees.forEach(function (e) {
         if (!e.isIntersecting) return;
@@ -39,10 +41,18 @@
     compteurs(document);
   }
 
+  try { if (localStorage.getItem('cb-da-reduced-motion') === 'true') document.documentElement.classList.add('da-sans-anim'); } catch (_) {}
+
   /* Interrupteur d'animations */
   document.querySelectorAll('[data-da-anim-toggle]').forEach(function (bouton) {
+    try { if (localStorage.getItem('cb-da-reduced-motion') === 'true') {
+      document.documentElement.classList.add('da-sans-anim');
+      bouton.setAttribute('aria-pressed', 'true');
+      bouton.textContent = 'Animations : réduites';
+    } } catch (_) {}
     bouton.addEventListener('click', function () {
       var off = document.documentElement.classList.toggle('da-sans-anim');
+      try { localStorage.setItem('cb-da-reduced-motion', String(off)); } catch (_) {}
       bouton.setAttribute('aria-pressed', off ? 'true' : 'false');
       bouton.textContent = off ? 'Animations : réduites' : 'Réduire les animations';
       if (off) document.querySelectorAll('.da-reveler').forEach(function (el) { el.classList.add('da-visible'); });
@@ -51,7 +61,7 @@
 
   /* Carte du Bénin : fiches par lieu */
   var lieux = {
-    atacora: ['Lieu · Nord-Ouest', 'Atacora', 'Reliefs, saison sèche marquée, cultures de montagne : le dossier y examine ce que le climat permet — et ce qu’il interdit — preuves à l’appui.'],
+    natitingou: ['Ville · Atacora', 'Natitingou', 'Chef-lieu du département de l’Atacora, dans le nord-ouest. Ce repère situe le département ; il ne signale pas de production de café.'],
     parakou: ['Lieu · Borgou', 'Parakou', 'Carrefour du nord et du sud. Le dossier suit les flux de marchandises et la place du café dans les échanges régionaux.'],
     abomey: ['Lieu · Zou', 'Abomey', 'Capitale historique du Danxomè. Archives et mémoire des cultures de rente : distinguer ce qu’on sait de ce qu’on raconte.'],
     ganvie: ['Lieu · Lac Nokoué', 'Ganvié', 'La cité lacustre rappelle que le Bénin du café est aussi un Bénin de l’eau, des pirogues et des marchés flottants.'],
@@ -63,8 +73,11 @@
   var ficheTexte = document.getElementById('da-fiche-texte');
   if (ficheTitre && ficheTexte) {
     var choisirLieu = function (id) {
-      document.querySelectorAll('.da-point').forEach(function (p) {
-        p.classList.toggle('da-actif', p.getAttribute('data-da-lieu') === id);
+      document.querySelectorAll('[data-da-lieu]').forEach(function (p) {
+        p.setAttribute('aria-pressed', String(p.dataset.daLieu === id));
+      });
+      document.querySelectorAll('[data-da-pin]').forEach(function (pin) {
+        pin.classList.toggle('da-actif', pin.dataset.daPin === id);
       });
       var lieu = lieux[id];
       if (!lieu) return;
@@ -72,12 +85,10 @@
       ficheTitre.textContent = lieu[1];
       ficheTexte.textContent = lieu[2];
     };
-    document.querySelectorAll('.da-point').forEach(function (p) {
-      p.addEventListener('click', function () { choisirLieu(p.getAttribute('data-da-lieu')); });
-      p.addEventListener('keydown', function (e) {
-        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choisirLieu(p.getAttribute('data-da-lieu')); }
-      });
+    document.querySelectorAll('[data-da-lieu]').forEach(function (p) {
+      p.addEventListener('click', function () { choisirLieu(p.dataset.daLieu); });
     });
+    choisirLieu('cotonou');
   }
 
   /* Laboratoire : calculateur de ratio d'extraction */

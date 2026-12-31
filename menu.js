@@ -57,11 +57,11 @@
    Rien n'est retiré : le contenu reste dans la page (attribut hidden), un lien #ancre ou l'impression le rouvre. Sans JS, tout reste visible. */
 (()=>{if(!matchMedia('(max-width:767px)').matches)return;
 if(/\/(confidentialite|mentions-legales|rgpd|conditions)(\.html)?\/?$/.test(location.pathname))return;
-const main=(document.getElementById('main')||document.getElementById('accueil'));if(!main)return;
-const secs=[...main.querySelectorAll(':scope > section')];if(secs.length<4)return;
+const main=(document.getElementById('main')||document.getElementById('accueil'));if(!main)return;const home=/(?:^|\/)(?:index\.html)?$/.test(location.pathname);
+const secs=[...main.querySelectorAll(':scope > section')].filter(s=>s.hasAttribute('data-fold')||(!s.hasAttribute('data-no-fold')&&!s.querySelector('.da-filtres,.da-compagnons-teaser,.da-carte-zone')));if(secs.length<(home?2:4))return;
 const en=document.documentElement.lang==='en';const T=en?['Show this section','Hide this section']:['Afficher cette section','Masquer cette section'];
 let n=0;const groups=[];
-const KS=main.getBoundingClientRect().height>6500?1:2;
+const KS=home?0:(main.getBoundingClientRect().height>6500?1:2);
 secs.forEach((s,i)=>{if(i<KS)return;const c=s.querySelector(':scope > .container')||s;const h=c.querySelector('h2');if(!h)return;
 let head=h;while(head.parentElement&&head.parentElement!==c)head=head.parentElement;
 let keepTo=head;const nx=head.nextElementSibling;if(nx&&nx.tagName==='P')keepTo=nx;
@@ -85,9 +85,9 @@ if(location.hash.length>1)try{openFor(document.getElementById(decodeURIComponent
 if(/\/(confidentialite|mentions-legales|rgpd|conditions)(\.html)?\/?$/.test(location.pathname))return;
 const main=(document.getElementById('main')||document.getElementById('accueil'));if(!main)return;const en=document.documentElement.lang==='en';let n=0;const btns=[];
 const vis=e=>e.getBoundingClientRect().height>0;
-const KEEP0=4;const run=()=>{const cands=[...main.querySelectorAll('div,ul,ol,section,dl')].filter(e=>!e.closest('[data-sf-body],[data-tl-body],[hidden],details,nav,header,footer,aside,[role=dialog]')&&!e.dataset.tl&&(([...e.children].filter(vis).length>=KEEP0+2&&e.getBoundingClientRect().height>1500)||([...e.children].filter(vis).length>=5&&e.getBoundingClientRect().height>1200&&e.getBoundingClientRect().height/e.children.length>200)));
+const KEEP0=4;const run=()=>{const cands=[...main.querySelectorAll('div,ul,ol,section,dl')].filter(e=>!e.closest('[data-sf-body],[data-tl-body],[hidden],details,nav,header,footer,aside,[role=dialog],.da-atlas,[data-no-fold]')&&!e.dataset.tl&&(([...e.children].filter(vis).length>=KEEP0+2&&e.getBoundingClientRect().height>1500)||([...e.children].filter(vis).length>=5&&e.getBoundingClientRect().height>1200&&e.getBoundingClientRect().height/e.children.length>200)));
 const deep=cands.filter(e=>!cands.some(o=>o!==e&&e.contains(o)));
-const arts=[...main.querySelectorAll('article')].filter(e=>!e.dataset.tl&&!e.closest('[data-sf-body],[data-tl-body],[hidden],details')&&e.getBoundingClientRect().height>1000&&[...e.children].filter(vis).length>=5);
+const arts=[...main.querySelectorAll('article')].filter(e=>!e.dataset.tl&&!e.closest('[data-sf-body],[data-tl-body],[hidden],details,.da-compagnons-teaser')&&e.getBoundingClientRect().height>1000&&[...e.children].filter(vis).length>=5);
 [...deep.filter(e=>!arts.includes(e)),...arts].forEach(e=>{const KEEP=arts.includes(e)?3:([...e.children].filter(vis).length>=6?4:3);e.dataset.tl='1';const kids=[...e.children].filter(k=>k instanceof HTMLElement&&!k.hasAttribute('data-sf-wrap')&&vis(k));const rest=kids.slice(KEEP);if(rest.length<2)return;n++;const id='tl'+n;
 rest.forEach(k=>{k.setAttribute('data-tl-body',id);k.hidden=true});
 const w=document.createElement('div');w.setAttribute('data-sf-wrap','1');w.className='sf-wrap';const b=document.createElement('button');b.type='button';b.className='sf-btn';b.setAttribute('aria-expanded','false');
@@ -104,7 +104,7 @@ const go=()=>{run()};setTimeout(go,900);setTimeout(go,2500);
 })();
 
 /* Pied de page : replié sur téléphone derrière un bouton (liens conservés dans la page). */
-(()=>{if(!matchMedia('(max-width:767px)').matches)return;const f=document.querySelector('footer');if(!f)return;
+(()=>{if(!matchMedia('(max-width:767px)').matches)return;const f=document.querySelector('footer');if(!f||f.classList.contains('cb-r-full-footer'))return;
 const run=()=>{if(f.dataset.sf)return;const c=f.querySelector(':scope > .container')||f;const kids=[...c.children].filter(k=>k.getBoundingClientRect().height>0);if(kids.length<2||f.getBoundingClientRect().height<700)return;f.dataset.sf='1';
 const en=document.documentElement.lang==='en';const rest=kids.slice(1);rest.forEach(k=>{k.setAttribute('data-sf-body','foot');k.hidden=true});
 const w=document.createElement('p');w.setAttribute('data-sf-wrap','1');w.className='sf-wrap';const b=document.createElement('button');b.type='button';b.className='sf-btn';b.setAttribute('aria-expanded','false');
@@ -114,7 +114,7 @@ w.appendChild(b);kids[0].insertAdjacentElement('afterend',w);addEventListener('b
 setTimeout(run,1200)})();
 
 /* Langues (fr, en, fon, yoruba) : voir lang.js */
-(()=>{const s=document.createElement('script');s.src='lang.js';document.head.appendChild(s)})();
+(()=>{const s=document.createElement('script');s.src='lang.js?v=restructure-1';document.head.appendChild(s)})();
 
 /* Guides pratiques : navigation "Aller à" par besoin (guide-nav.js) */
 (()=>{if(!document.querySelector("section.cv-sec"))return;const s=document.createElement("script");s.src="guide-nav.js";document.head.appendChild(s)})();
@@ -156,3 +156,10 @@ setTimeout(run,1200)})();
     if (pending.size && !frame) frame = requestAnimationFrame(replay);
   }).observe(main, { childList: true, characterData: true, subtree: true });
 })();
+
+/* Apparition douce des cartes et schémas, inactive si l'utilisateur réduit les animations. */
+(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+const t=[...document.querySelectorAll('.cb-r-card,figure.cb-schema')];if(!t.length)return;
+t.forEach(e=>e.classList.add('cb-reveal'));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('cb-reveal-in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
+t.forEach(e=>io.observe(e));})();

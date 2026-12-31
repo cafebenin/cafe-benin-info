@@ -3,6 +3,7 @@
 
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const english = document.documentElement.lang === 'en';
   const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   const safeStore = {
     get(key, fallback = null) { try { return localStorage.getItem(key) ?? fallback; } catch { return fallback; } },
@@ -65,9 +66,9 @@
       const themeMeta = $('meta[name="theme-color"]');
       if (themeMeta) themeMeta.content = theme === 'dark' ? '#15110e' : '#f5f0e7';
       toggle.setAttribute('aria-pressed', String(theme === 'dark'));
-      toggle.setAttribute('aria-label', 'Mode sombre');
+      if (english) toggle.setAttribute('aria-label', 'Dark mode');
       const label = $('.theme-toggle-label', toggle);
-      if (label) label.textContent = theme === 'dark' ? 'Clair' : 'Sombre';
+      if (label) label.textContent = english ? (theme === 'dark' ? 'Light' : 'Dark') : (theme === 'dark' ? 'Clair' : 'Sombre');
       if (persist) safeStore.set('cb-theme', theme);
     };
     apply(root.dataset.theme || safeStore.get('cb-theme') || 'light', false);
@@ -85,7 +86,7 @@
       menu.classList.remove('open');
       menu.setAttribute('aria-hidden', 'true');
       trigger.setAttribute('aria-expanded', 'false');
-      trigger.setAttribute('aria-label', 'Ouvrir le menu');
+      trigger.setAttribute('aria-label', english ? 'Open menu' : (document.documentElement.lang === 'yo' ? 'Ṣí àtòjọ ìwé' : 'Ouvrir le menu')); 
       document.body.classList.remove('menu-open');
       if (restoreFocus) opener?.focus();
     };
@@ -95,7 +96,7 @@
       menu.classList.add('open');
       menu.setAttribute('aria-hidden', 'false');
       trigger.setAttribute('aria-expanded', 'true');
-      trigger.setAttribute('aria-label', 'Fermer le menu');
+      trigger.setAttribute('aria-label', english ? 'Close menu' : (document.documentElement.lang === 'yo' ? 'Pa àtòjọ ìwé' : 'Fermer le menu'));
       document.body.classList.add('menu-open');
       focusables()[0]?.focus();
     };
@@ -118,6 +119,7 @@
       try { target = document.getElementById(decodeURIComponent(targetId)); } catch { return; }
       if (!target) return;
       event.preventDefault();
+      if (link.classList.contains('skip-link')) target.focus({preventScroll:true});
       target.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' });
       if (history.replaceState) history.replaceState(null, '', link.getAttribute('href'));
     }));
@@ -162,15 +164,42 @@
       title: $('h1, h2', section)?.textContent?.replace(/\s+/g, ' ').trim() || section.id,
       description: section.textContent.replace(/\s+/g, ' ').trim().slice(0, 190)
     }));
+    const filters = document.createElement('div');
+    filters.className = 'cb-search-filters';
+    const field = (label, values, selected) => {
+      const wrap = document.createElement('label'); wrap.textContent = label + ' ';
+      const control = document.createElement('select'); control.className = 'cb-search-filter';
+      values.forEach(([value, title]) => { const option = new Option(title, value); control.add(option); });
+      control.value = selected; wrap.append(control); filters.append(wrap); return control;
+    };
+    const locale = field(english ? 'Result language' : 'Langue des résultats', [
+      ['', english ? 'All languages' : 'Toutes les langues'], ['fr', 'Français'], ['en', 'English']
+    ], english ? 'en' : 'fr');
+    const area = field(english ? 'Section' : 'Porte', [
+      ['', english ? 'All sections' : 'Toutes les portes'], ['apprendre', english ? 'Learn' : 'Apprendre'],
+      ['benin-afrique', english ? 'Benin and Africa' : 'Bénin et Afrique'], ['donnees', english ? 'Data' : 'Données'],
+      ['pratiquer', english ? 'Practice' : 'Pratiquer'], ['projet', english ? 'Project' : 'Projet']
+    ], '');
+    locale.id = 'cb-search-language'; area.id = 'cb-search-section';
+    resultBox.before(filters);
+    let corpusState = 'idle';
+    const loadCorpus = () => {
+      if (corpusState === 'loading' || corpusState === 'ready') return;
+      corpusState = 'loading';
+      loadScript('site-search.js?v=4').then(() => {
+        if (!Array.isArray(window.CAFE_SITE_SEARCH)) throw Error('missing search corpus');
+        corpusState = 'ready'; searchIndex = null; draw();
+      }).catch(() => { corpusState = 'failed'; searchIndex = null; draw(); });
+    };
     const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-    const makeResult = item => {
+    const makeResult = (item, snippet) => {
       const link = document.createElement('a');
       link.className = 'search-result';
       link.href = item.href || `#${item.id}`;
       link.dataset.searchResult = 'true';
       const type = document.createElement('small'); type.textContent = item.type;
       const title = document.createElement('b'); title.textContent = item.title;
-      const description = document.createElement('span'); description.textContent = item.description;
+      const description = document.createElement('span'); description.textContent = snippet || item.description;
       link.append(type, title, description);
       link.addEventListener('click', close);
       return link;
@@ -179,7 +208,7 @@
     // auparavant, pages, sections, records et vocabulaire étaient reconstruits à chaque frappe.
     const stemToken = token => token.length > 4 ? token.replace(/(es|s|e|er|ant|ent|tion)$/, '') : token;
     const escapeRe = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const STOPWORDS = new Set(['le', 'la', 'les', 'de', 'des', 'du', 'un', 'une', 'et', 'ou', 'en', 'au', 'aux', 'ce', 'cette', 'pour', 'sur', 'avec', 'sans', 'est', 'sont', 'comment', 'pourquoi', 'quelle', 'quel', 'quoi', 'combien']);
+    const STOPWORDS = new Set(['le', 'la', 'les', 'de', 'des', 'du', 'un', 'une', 'et', 'ou', 'en', 'au', 'aux', 'ce', 'cette', 'pour', 'sur', 'avec', 'sans', 'est', 'sont', 'comment', 'pourquoi', 'quelle', 'quel', 'quoi', 'combien', 'the', 'an', 'of', 'in', 'on', 'to', 'and', 'or', 'is', 'how', 'why', 'with', 'what']);
     const distance1 = (a, b) => {
       if (a === b) return true;
       const la = a.length, lb = b.length;
@@ -203,58 +232,57 @@
     };
     let searchIndex = null;
     const buildSearchIndex = () => {
-      const pages = [
-        { id: 'chapitre-histoire', href: 'chapitre-histoire.html', type: 'Chapitre', title: "Histoire du café", description: 'Chapitre de l’encyclopédie avec sources.' },
-        { id: 'chapitre-botanique', href: 'chapitre-botanique.html', type: 'Chapitre', title: "Botanique et diversité", description: 'Chapitre de l’encyclopédie avec sources.' },
-        { id: 'chapitre-agronomie', href: 'chapitre-agronomie.html', type: 'Chapitre', title: "Culture et agronomie", description: 'Chapitre de l’encyclopédie avec sources.' },
-        { id: 'chapitre-post-recolte', href: 'chapitre-post-recolte.html', type: 'Chapitre', title: "Post-récolte", description: 'Chapitre de l’encyclopédie avec sources.' },
-        { id: 'chapitre-torrefaction', href: 'chapitre-torrefaction.html', type: 'Chapitre', title: "Torréfaction", description: 'Chapitre de l’encyclopédie avec sources.' },
-        { id: 'chapitre-extraction', href: 'chapitre-extraction.html', type: 'Chapitre', title: "Extraction et préparation", description: 'Chapitre de l’encyclopédie avec sources.' },
-        { id: 'chapitre-sensoriel', href: 'chapitre-sensoriel.html', type: 'Chapitre', title: "Dégustation et sensoriel", description: 'Chapitre de l’encyclopédie avec sources.' },
-        { id: 'chapitre-sante', href: 'chapitre-sante.html', type: 'Chapitre', title: "Santé et qualité", description: 'Chapitre de l’encyclopédie avec sources.' },
-        { id: 'chapitre-filiere', href: 'chapitre-filiere.html', type: 'Chapitre', title: "Filière et marché", description: 'Chapitre de l’encyclopédie avec sources.' },
-        { id: 'chapitre-afrique', href: 'chapitre-afrique.html', type: 'Chapitre', title: "Afrique et Bénin", description: 'Chapitre de l’encyclopédie avec sources.' },
-        { id: 'explorer', href: 'explorer.html', type: 'Parcours', title: 'Explorer les chapitres', description: 'Parcours guidé : histoire, botanique, Arabica, culture, transformation, torréfaction, extraction, dégustation, santé et filière.' },
-        { id: 'benin', href: 'benin.html', type: 'Dossier', title: 'Dossier Bénin', description: 'Repères historiques, sources institutionnelles, limites des données et priorités de documentation.' },
-        { id: 'outils', href: 'outils.html', type: 'Outils', title: 'Outils pratiques', description: 'Calculateur, guide, diagnostic de tasse, roue aromatique et carnet local.' },
-        { id: 'dictionnaire', href: 'dictionnaire.html', type: 'Dictionnaire', title: 'Dictionnaire du café', description: '310 termes classés en 24 catégories, avec recherche, filtres et favoris.' },
-        { id: 'sources', href: 'sources.html', type: 'Sources', title: 'Sources et contribuer', description: 'Méthode éditoriale, crédits visuels et formulaire de contribution.' },
-        { id: 'professionnels', href: 'professionnels.html', type: 'Professionnels', title: 'Espace professionnel', description: 'Bulletin de veille, annuaire vérifié, données agrégées, formation et mise en relation consentie.' },
-        { id: 'politique-editoriale', href: 'politique-editoriale.html', type: 'Transparence', title: 'Politique éditoriale', description: 'Règles de preuve, corrections, fiches, sponsoring et indépendance éditoriale.' },
-        { id: 'confidentialite', href: 'confidentialite.html', type: 'Confidentialité', title: 'Politique de confidentialité', description: 'Données réellement utilisées, collecte actuelle, droits et limites du site statique.' },
-        { id: 'mentions-legales', href: 'mentions-legales.html', type: 'Transparence', title: 'Mentions légales', description: 'Statut actuel du projet et informations à compléter avant toute commercialisation.' }
+      const home = [
+        {href:'en.html',title:'Café Bénin in English',description:'Coffee chapters, Benin and the practical tools.',lang:'en',hub:'index',type:'Page'},
+        {href:'plan-du-site.html',title:'Plan du site',description:'Retrouver toutes les pages de Café Bénin.',lang:'fr',hub:'index',type:'Page'},
+        {href:'dictionnaire.html',title:'Dictionnaire du café',description:'Termes, catégories et définitions.',lang:'fr',hub:'apprendre',type:'Dictionnaire'}
       ];
-      pages.push({id:'debuter',href:'debuter.html',type:'Parcours',title:'Débuter dans le café',description:'Première tasse : sept étapes, sans achat imposé.'},{id:'questions',href:'questions.html',type:'Questions',title:'Questions fréquentes',description:'Dix-huit réponses courtes sur le café, les outils et les sources.'},{id:'varietes',href:'varietes.html',type:'Botanique',title:'Variétés et clones',description:'Bourbon, Typica et KR 3 : premières fiches documentées.'},{id:'nouveautes',href:'nouveautes.html',type:'Projet',title:'Nouveautés et RSS',description:'Suivre les révisions sans inscription.'});
-      const records = [...pages, ...sectionRecords(), ...glossary.map(item => ({ ...item, id: 'dictionnaire', href: 'dictionnaire.html?q=' + encodeURIComponent(item.term), type: item.category || 'Dictionnaire', title: item.term, description: item.definition }))];
+      const pages = (Array.isArray(window.CAFE_SITE_SEARCH) ? window.CAFE_SITE_SEARCH : home).map(page => ({
+        ...page, titleNorm: normalize(page.title), summaryNorm: normalize(`${page.title} ${page.description}`),
+        passages: (page.p || []).map(([heading, t, id]) => [heading, t, id, normalize(`${heading} ${t}`)]),
+        type: `${page.lang.toUpperCase()} · ${page.type === 'chapitre' ? english ? 'Chapter' : 'Chapitre' : 'Page'}`
+      }));
+      const local = sectionRecords().map(item => ({ ...item, lang: english ? 'en' : 'fr', hub: '' }));
+      const words = glossary.map(item => ({ ...item, lang: 'fr', hub: 'apprendre', id: 'dictionnaire', href: 'dictionnaire.html?q=' + encodeURIComponent(item.term), type: `FR · ${item.category || 'Dictionnaire'}`, title: item.term, description: item.definition }));
+      const records = [...pages, ...local, ...words];
       const vocabulary = [...new Set(records.flatMap(item => normalize(`${item.title} ${item.type}`).split(/[^a-z0-9]+/).filter(word => word.length >= 5)))];
       return { records, vocabulary };
     };
     const draw = () => {
       const query = normalize(input.value.trim());
       if (!searchIndex) searchIndex = buildSearchIndex();
-      const { records, vocabulary } = searchIndex;
+      const { records: all, vocabulary } = searchIndex;
+      const records = all.filter(item => (!locale.value || item.lang === locale.value) && (!area.value || item.hub === area.value));
       const queryTokens = query.split(/[^a-z0-9]+/).filter(token => token.length >= 2 && !STOPWORDS.has(token));
       // Tolérance de frappe bornée : distance 1 (substitution, ajout, retrait, inversion),
       // uniquement pour un mot d'au moins 5 lettres sans aucune correspondance,
       // et seulement si un seul candidat du vocabulaire de l'index convient.
       const corrections = [];
+      const typoCache = new Map();
       const correctToken = token => {
         if (token.length < 5) return null;
-        const candidates = vocabulary.filter(word => distance1(token, word));
-        return candidates.length === 1 ? candidates[0] : null;
+        if (!typoCache.has(token)) {
+          const candidates = vocabulary.filter(word => distance1(token, word));
+          typoCache.set(token, candidates.length === 1 ? candidates[0] : null);
+        }
+        return typoCache.get(token);
       };
+      const tests = new Map(queryTokens.map(token => [token, new RegExp(`\\b${escapeRe(stemToken(token))}`)]));
       const scoreItem = (item, requireAll, allowTypo) => {
-        const haystack = normalize(`${item.title} ${item.description} ${item.type}`);
-        const titleNorm = normalize(item.title);
+        const haystack = item.summaryNorm || normalize(`${item.title} ${item.description} ${item.type}`);
+        const titleNorm = item.titleNorm || normalize(item.title);
+        let snippet = '';
         const exact = query && titleNorm === query ? 6 : 0;
         const starts = query && titleNorm.startsWith(query) ? 4 : 0;
         if (!queryTokens.length) return { item, score: exact + starts + (query && haystack.includes(query) ? 1 : 0) };
         let score = exact + starts;
         let covered = 0;
         for (const token of queryTokens) {
-          let re = new RegExp(`\\b${escapeRe(stemToken(token))}`);
+          let re = tests.get(token);
           if (re.test(titleNorm)) { score += 3; covered += 1; if (titleNorm === token) score += 2; continue; }
           if (re.test(haystack)) { score += 1; covered += 1; continue; }
+          const passage = item.passages?.find(row => re.test(row[3]));
+          if (passage) { covered += 1; score += .6; if (!snippet) snippet = `${passage[0] ? passage[0] + ': ' : ''}${passage[1]}`; continue; }
           if (allowTypo) {
             const fixed = correctToken(token);
             if (fixed) {
@@ -271,7 +299,7 @@
         }
         if (requireAll && covered < queryTokens.length) return { item, score: exact + starts };
         if (covered) score += covered * 2;
-        return { item, score };
+        return { item, score, snippet };
       };
       let fallbackUsed = false;
       let ranked = records.map(item => scoreItem(item, true, true)).filter(entry => !query || entry.score > 0);
@@ -281,34 +309,40 @@
         ranked = records.map(item => scoreItem(item, false, true)).filter(entry => entry.score > 0);
         fallbackUsed = ranked.length > 0;
       }
-      ranked = ranked.sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title, 'fr')).slice(0, 12);
+      ranked = ranked.sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title, locale.value || (english ? 'en' : 'fr'))).slice(0, 12);
       resultBox.replaceChildren();
       activeIndex = -1;
+      if (corpusState === 'loading' || corpusState === 'failed') {
+        const notice = document.createElement('p'); notice.className = 'search-empty';
+        notice.textContent = corpusState === 'loading' ? (english ? 'Loading the site index…' : 'Chargement de l’index du site…') :
+          (english ? 'The full index is unavailable. Only a few results are shown.' : 'L’index complet est indisponible. Seuls quelques résultats sont affichés.');
+        resultBox.append(notice);
+      }
       if (fallbackUsed) {
         const note = document.createElement('p');
         note.className = 'search-empty';
-        note.textContent = 'Aucun résultat ne contient tous ces mots ; voici les plus proches.';
+        note.textContent = english ? 'No results contain all these words. Here are the closest matches.' : 'Aucun résultat ne contient tous ces mots ; voici les plus proches.';
         resultBox.append(note);
       } else if (corrections.length) {
         const note = document.createElement('p');
         note.className = 'search-empty';
-        note.textContent = 'Recherche ajustée : ' + corrections.map(c => `« ${c.from} » → « ${c.to} »`).join(', ') + '.';
+        note.textContent = (english ? 'Adjusted search: ' : 'Recherche ajustée : ') + corrections.map(c => `« ${c.from} » → « ${c.to} »`).join(', ') + '.';
         resultBox.append(note);
       }
       if (!window.cafeBeninDictionary && document.documentElement.dataset.cbDictLoading === 'true') {
         const loadingNote = document.createElement('p');
         loadingNote.className = 'search-empty';
-        loadingNote.textContent = 'Chargement du dictionnaire…';
+        loadingNote.textContent = english ? 'Loading the French glossary…' : 'Chargement du dictionnaire…';
         resultBox.append(loadingNote);
       }
       if (!ranked.length) {
         const empty = document.createElement('p');
         empty.className = 'search-empty';
-        empty.textContent = 'Aucun résultat. Essayez un terme comme « Arabica », « mouture » ou « fermentation ». ';
+        empty.textContent = english ? 'No results. Try Arabica, grinding or fermentation.' : 'Aucun résultat. Essayez un terme comme « Arabica », « mouture » ou « fermentation ». ';
         resultBox.append(empty);
         return;
       }
-      ranked.forEach(({ item }) => resultBox.append(makeResult(item)));
+      ranked.forEach(({ item, snippet }) => resultBox.append(makeResult(item, snippet)));
     };
     const close = () => {
       modal.classList.remove('open');
@@ -318,7 +352,8 @@
     };
     const open = () => {
       opener = document.activeElement;
-      ensureDictionary();
+      loadCorpus();
+      if (locale.value !== 'en') ensureDictionary();
       modal.classList.add('open');
       modal.setAttribute('aria-hidden', 'false');
       document.body.classList.add('menu-open');
@@ -331,6 +366,8 @@
     document.documentElement.dataset.cbSearchReady = 'true';
     modal.addEventListener('click', event => { if (event.target === modal) close(); });
     input.addEventListener('input', draw);
+    locale.addEventListener('change', () => { if (locale.value !== 'en') ensureDictionary(); draw(); });
+    area.addEventListener('change', draw);
     $('#hero-search-form')?.addEventListener('submit', event => {
       event.preventDefault();
       input.value = $('#hero-search').value;
@@ -351,7 +388,7 @@
     });
     modal.addEventListener('keydown', event => {
       if (event.key !== 'Tab') return;
-      const items = $$('input, button, a[href]', modal).filter(item => !item.hidden);
+      const items = $$('input, select, button, a[href]', modal).filter(item => !item.hidden);
       if (!items.length) return;
       const first = items[0], last = items.at(-1);
       if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
@@ -498,7 +535,7 @@
       const subject = encodeURIComponent(`Contribution Café Bénin — ${name}`);
       const body = encodeURIComponent(`Nom : ${name}\nEmail : ${email}\n\nMessage :\n${message}`);
       const link = document.createElement('a');
-      link.href = `mailto:kevingiscard93@outlook.com?subject=${subject}&body=${body}`;
+      link.href = `mailto:cafebenin@outlook.com?subject=${subject}&body=${body}`;
       link.textContent = 'Ouvrir votre application e-mail';
       link.className = 'btn primary';
       status.replaceChildren(document.createTextNode('Votre message est prêt. '), link);
@@ -535,10 +572,11 @@
     const installButton = document.createElement('button');
     installButton.type = 'button';
     installButton.className = 'pwa-install';
-    installButton.textContent = 'Installer';
-    installButton.setAttribute('aria-label', 'Installer Café Bénin sur cet appareil');
+    installButton.textContent = english ? 'Install' : 'Installer';
+    installButton.setAttribute('aria-label', english ? 'Install Café Bénin on this device' : 'Installer Café Bénin sur cet appareil');
     installButton.hidden = true;
-    actions?.append(installButton);
+    const installSlot = document.querySelector('.cb-r-footer-actions');
+    (installSlot || actions)?.append(installButton);
 
     let installPrompt = null;
     window.addEventListener('beforeinstallprompt', event => {
@@ -621,14 +659,15 @@
 
   function setupChapterAids() {
     // Chapitres : boutons pour déplier / replier toutes les rubriques.
+    const english = /^(en)(?:-|$)/i.test(document.documentElement.lang);
     const accs = $$('details.acc');
     if (accs.length >= 2) {
       const bar = document.createElement('div');
       bar.className = 'acc-actions';
       const openAll = document.createElement('button');
-      openAll.type = 'button'; openAll.className = 'btn'; openAll.textContent = 'Tout déplier';
+      openAll.type = 'button'; openAll.className = 'btn'; openAll.textContent = english ? 'Expand all' : 'Tout déplier';
       const closeAll = document.createElement('button');
-      closeAll.type = 'button'; closeAll.className = 'btn'; closeAll.textContent = 'Tout replier';
+      closeAll.type = 'button'; closeAll.className = 'btn'; closeAll.textContent = english ? 'Collapse all' : 'Tout replier';
       openAll.addEventListener('click', () => accs.forEach(d => { d.open = true; }));
       closeAll.addEventListener('click', () => accs.forEach(d => { d.open = false; }));
       bar.append(openAll, closeAll);
@@ -637,7 +676,7 @@
     // Retour en haut de page, sans gêner le bouton Préférences cookies.
     const top = document.createElement('button');
     top.type = 'button'; top.className = 'back-to-top'; top.textContent = '↑';
-    top.setAttribute('aria-label', 'Retour en haut de page');
+    top.setAttribute('aria-label', english ? 'Back to top' : 'Retour en haut de page');
     const footer = $('.footer');
     if (footer) footer.after(top); else document.body.append(top);
     const onScroll = () => top.classList.toggle('show', window.scrollY > window.innerHeight * 1.5);
@@ -666,7 +705,7 @@
     openFromHash();
   }
 
-  function setYear() { const year = $('#year'); if (year) year.textContent = new Date().getFullYear(); }
+  function setYear() { for (const year of $$('#year, [data-cb-year]')) year.textContent = new Date().getFullYear(); }
 
   const init = () => {
     if (document.documentElement.dataset.cbAppReady === 'true') return;
@@ -690,8 +729,8 @@
   else init();
 })();
 
-;(function(){var s=document.createElement("script");s.src="dessins.js?v=2";s.defer=true;document.head.appendChild(s)})();
-;(function(){function m(){var f=document.querySelector("footer");if(f&&!document.getElementById("footer-contact")){var d=document.createElement("div");d.className="container contact-row";d.id="footer-contact";d.innerHTML='<p class="contact-title">Contact</p><p class="contact-links"><a class="contact-mail" data-u="kevingiscard93" data-d="outlook.com" href="sources.html#contact">kevingiscard93 [arobase] outlook.com</a><a href="https://www.instagram.com/kevin48life/" target="_blank" rel="noopener noreferrer">Instagram @kevin48life</a><a href="https://www.tiktok.com/@cafedubenin" target="_blank" rel="noopener noreferrer">TikTok @cafedubenin</a><a href="sources.html#contact">Page Contact</a></p>';var r=f.querySelector(".support-row");if(r)f.insertBefore(d,r);else f.appendChild(d)}var c=document.getElementById("contribuer");if(c&&!document.getElementById("contact")){var t=document.createElement("section");t.id="contact";t.className="page-section";t.innerHTML='<h2>Contact</h2><p>Pour une question, une correction ou une proposition de partenariat, écrivez à l’équipe Café Bénin. Réponse selon disponibilité, sans délai garanti.</p><ul class="contact-list"><li>E-mail : <a class="contact-mail" data-u="kevingiscard93" data-d="outlook.com" href="#contact">kevingiscard93 [arobase] outlook.com</a></li><li>Instagram : <a href="https://www.instagram.com/kevin48life/" target="_blank" rel="noopener noreferrer">@kevin48life</a></li><li>TikTok : <a href="https://www.tiktok.com/@cafedubenin" target="_blank" rel="noopener noreferrer">@cafedubenin</a></li></ul><p class="small-note">Aucune donnée personnelle n’est collectée par ce bloc : ce sont de simples liens.</p>';c.parentNode.insertBefore(t,c);if(location.hash==="#contact")t.scrollIntoView()}document.querySelectorAll("a.contact-mail[data-u]").forEach(function(a){var e=a.dataset.u+"@"+a.dataset.d;a.href="mailto:"+e;a.textContent=e})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",m,{once:true});else m()})();
+;(function(){var s=document.createElement("script");s.src="dessins.js?v=3";s.defer=true;document.head.appendChild(s)})();
+;(function(){function m(){var f=document.querySelector("footer");if(f&&!document.getElementById("footer-contact")){var d=document.createElement("div");d.className="container contact-row";d.id="footer-contact";d.innerHTML='<p class="contact-title">Contact</p><p class="contact-links"><a class="contact-mail" data-u="cafebenin" data-d="outlook.com" href="sources.html#contact">cafebenin [arobase] outlook.com</a><a href="https://www.tiktok.com/@cafedubenin" target="_blank" rel="noopener noreferrer">TikTok @cafedubenin</a><a href="sources.html#contact">Page Contact</a></p>';var r=f.querySelector(".support-row");if(r)f.insertBefore(d,r);else f.appendChild(d)}var c=document.getElementById("contribuer");if(c&&!document.getElementById("contact")){var t=document.createElement("section");t.id="contact";t.className="page-section";t.innerHTML='<h2>Contact</h2><p>Pour une question, une correction ou une proposition de partenariat, écrivez à l’éditeur de Café Bénin. Réponse selon disponibilité, sans délai garanti.</p><ul class="contact-list"><li>E-mail : <a class="contact-mail" data-u="cafebenin" data-d="outlook.com" href="#contact">cafebenin [arobase] outlook.com</a></li><li>TikTok : <a href="https://www.tiktok.com/@cafedubenin" target="_blank" rel="noopener noreferrer">@cafedubenin</a></li></ul><p class="small-note">Aucune donnée personnelle n’est collectée par ce bloc : ce sont de simples liens.</p>';c.parentNode.insertBefore(t,c);if(location.hash==="#contact")t.scrollIntoView()}document.querySelectorAll("a.contact-mail[data-u]").forEach(function(a){var e=a.dataset.u+"@"+a.dataset.d;a.href="mailto:"+e;a.textContent=e})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",m,{once:true});else m()})();
 
 /* ouvre le bloc des références quand on suit un renvoi (#ref-...) */
 (function(){function o(){var h=location.hash;if(!h)return;var e=document.getElementById(h.slice(1));var d=e&&e.closest&&e.closest("details");while(d){d.open=true;d=d.parentElement&&d.parentElement.closest("details")}if(e)e.scrollIntoView()}
@@ -856,4 +895,71 @@ if (document.readyState === "loading") document.addEventListener("DOMContentLoad
     }
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
+
+;(() => {
+  const enable = () => {
+    const trigger = document.querySelector('[data-cb-print]');
+    if (!trigger || !document.querySelector('.cb-r-print-sheet')) return;
+    trigger.hidden = false;
+    trigger.addEventListener('click', () => {
+      document.documentElement.classList.add('cb-r-print-brief');
+      try { window.print(); } finally { document.documentElement.classList.remove('cb-r-print-brief'); }
+    });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', enable, { once:true }); else enable();
+})();
+
+;(() => {
+  const selectDaily = () => {
+    const items = [...document.querySelectorAll('#repere-du-jour li')];
+    if (!items.length) return;
+    const today = new Date();
+    const dayNumber = Math.floor(Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()) / 86400000);
+    items.forEach((item, ix) => { item.hidden = ix !== (dayNumber % items.length); });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', selectDaily, { once: true }); else selectDaily();
+})();
+
+;(() => {
+  const activate = () => {
+    const quiz = document.querySelector('[data-cb-quiz]');
+    if (!quiz) return;
+    const form = quiz.querySelector('form');
+    const feedback = form.querySelector('.cb-r-quiz-status');
+    const key = 'cb-quiz-score:' + quiz.dataset.cbQuiz;
+    const write = text => { feedback.textContent = text; };
+    const source = () => [...form.querySelectorAll('fieldset')];
+    form.querySelectorAll('button').forEach(button => { button.disabled = false; });
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const entries = new FormData(form);
+      const marked = source();
+      if ([...entries].length !== marked.length) { write('Choisissez une réponse pour chaque question.'); return; }
+      let score = 0;
+      marked.forEach((group, i) => {
+        const ok = entries.get(`repere-${i}`) === String(i);
+        group.classList.toggle('cb-r-quiz-correct', ok);
+        group.classList.toggle('cb-r-quiz-retry', !ok);
+        const message = group.querySelector('.cb-r-quiz-mark') || document.createElement('strong');
+        message.className = 'cb-r-quiz-mark';
+        message.textContent = ok ? 'Correct' : 'À relire';
+        group.append(message);
+        if (ok) score++;
+      });
+      let saved = true;
+      try { localStorage.setItem(key, String(score)); } catch { saved = false; }
+      write(`Score : ${score} sur ${marked.length}. ${saved ? 'Score enregistré sur cet appareil.' : 'Le stockage local est indisponible.'}`);
+    });
+    form.addEventListener('reset', () => {
+      try { localStorage.removeItem(key); } catch { /* not available */ }
+      source().forEach(g => { g.classList.remove('cb-r-quiz-correct', 'cb-r-quiz-retry'); g.querySelector('.cb-r-quiz-mark')?.remove(); });
+      write('Réponses et score effacés.');
+    });
+    try {
+      const last = localStorage.getItem(key);
+      if (last !== null && /^[0-3]$/.test(last)) write(`Dernier score sur cet appareil : ${last} sur 3.`);
+    } catch { /* not available */ }
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', activate, { once:true }); else activate();
 })();

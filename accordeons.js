@@ -256,8 +256,31 @@
   const anchor = items.length
     ? (cfg.mode === 'h2' ? items[0].heading : items[0].target)
     : main.querySelector('details');
-  if (anchor) {
-    /* Avant le premier bloc ; si son parent est une grille, avant la section hôte. */
+  /* Place fixe dans l'ossature : la barre vient toujours APRES l'entete de page
+     (fil d'Ariane, sur-titre, titre, resume, sommaire), jamais avant. */
+  const headSels = ['main .cbx-breadcrumb','main .eyebrow','main h1','main .lead','main .page-intro','main .cb-r-toc','main .da-intro'];
+  let headEnd = null;
+  headSels.forEach(sel => {
+    let el = null;
+    try { el = main.querySelector(sel); } catch(e) { el = null; }
+    if (el && (!headEnd || (headEnd.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING))) headEnd = el;
+  });
+  const heroBox = headEnd ? headEnd.closest('.hero, .chapter-hero, .da-hero') : null;
+  if (heroBox && main.contains(heroBox)) {
+    heroBox.after(bar);
+  } else if (headEnd && main.contains(headEnd)) {
+    /* On laisse passer le bloc de tete et ses paragraphes d'introduction. */
+    let after = headEnd, n = 0;
+    while (n < 4) {
+      let nx = after.nextElementSibling;
+      while (!nx && after.parentElement && after.parentElement !== main && after.parentElement.tagName !== 'MAIN') {
+        after = after.parentElement;
+        nx = after.nextElementSibling;
+      }
+      if (nx && nx.tagName === 'P') { after = nx; n++; } else break;
+    }
+    after.after(bar);
+  } else if (anchor) {
     let host = anchor;
     const parentDisplay = anchor.parentElement ? getComputedStyle(anchor.parentElement).display : '';
     if (parentDisplay === 'grid' || parentDisplay === 'flex') {
