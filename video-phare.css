@@ -1,0 +1,59 @@
+/* Café Bénin — vidéo phare de présentation (2026-12-31)
+   Carte portrait dans le hero : grain ouvert sur la carte du Bénin.
+   DA « La Traversée du grain » : latérite, cerise, feuille, or discret. */
+.hero{position:relative}
+.cb-video-phare{
+  position:absolute;z-index:3;
+  right:max(24px,calc((100vw - 1180px)/2 + 24px));
+  top:50%;transform:translateY(-52%);
+  width:min(300px,26vw);margin:0;
+  border-radius:22px;overflow:hidden;
+  border:1px solid rgba(216,164,65,.55);
+  box-shadow:0 24px 60px rgba(20,8,2,.55),0 0 0 6px rgba(20,8,2,.18);
+  background:#2a1408;
+}
+.cb-video-phare video{
+  display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;
+  background:#2a1408;
+}
+.cb-video-phare figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:34px 16px 12px;color:#fff7ea;
+  font-size:.92rem;line-height:1.35;letter-spacing:.01em;
+  background:linear-gradient(to top,rgba(24,10,2,.88),rgba(24,10,2,0));
+  pointer-events:none;
+}
+.cb-video-phare figcaption strong{display:block;font-size:1.02rem}
+.cb-video-phare .cb-video-toggle{
+  position:absolute;top:10px;right:10px;z-index:2;
+  min-width:44px;min-height:44px;padding:8px 12px;
+  border-radius:999px;border:1px solid rgba(255,247,234,.65);
+  background:rgba(24,10,2,.72);color:#fff7ea;
+  font:inherit;font-size:.82rem;cursor:pointer;
+}
+.cb-video-phare .cb-video-toggle:focus-visible{
+  outline:3px solid #d8a441;outline-offset:2px;
+}
+@media (max-width:1100px){
+  .cb-video-phare{width:min(240px,30vw)}
+}
+@media (max-width:760px){
+  /* Premier écran mobile : carte compacte en haut à droite du hero,
+     titre et action principale restent visibles sans scroll. */
+  .cb-video-phare{
+    right:14px;top:14px;transform:none;
+    width:112px;border-radius:16px;
+    box-shadow:0 14px 34px rgba(20,8,2,.5),0 0 0 4px rgba(20,8,2,.16);
+  }
+  .cb-video-phare figcaption{display:none}
+  .cb-video-phare .cb-video-toggle{
+    top:6px;right:6px;min-width:38px;min-height:38px;padding:5px 8px;font-size:.72rem;
+  }
+  .hero .hero-text .eyebrow,
+  .hero .hero-text h1,
+  .hero .hero-text .lead{max-width:calc(100% - 126px)}
+}
+@media (prefers-reduced-motion:reduce){
+  .cb-video-phare{box-shadow:0 10px 28px rgba(20,8,2,.4)}
+}
+@media print{.cb-video-phare{display:none}}
